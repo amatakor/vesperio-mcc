@@ -4034,4 +4034,22 @@ a newer entry if a lesson changes.
   new Anterix/NextNav item's `snr`/`snr_trace`/`category`/`impact` fields and the Rocket Lab item's patched
   `explainer` fields, plus a `jq empty`-equivalent grep sanity check on the touched data files (items,
   state, source_ledger, sources, candidates). `bun run build` was not attempted, per the 2026-09-09
-  CLAUDE.md procedure update.
+
+## Narrow re-check, ~3.5h gap, unfiltered full source list (2026-11-28, third)
+
+- 2026-11-28-G: Several Indian outlets (Inshorts, The Hindu, NewsBytes, thereader.ai) reported ISRO's
+  Human Space Flight Centre "Mission ANTARIKSH" analog-training-facility industry invitation as a fresh
+  November 26 Expression of Interest; the actual document, found via ISRO's own `eproc.isro.gov.in`
+  portal (tender no. HSFC/Group-A/HS202600021801, a readable PDF once WebFetch's "compressed/encoded"
+  response was re-read via the Read-tool-on-local-copy workaround), is dated 05-10-2026 with a bid
+  submission due date of 04-11-2026, already three weeks past by this run. Left undrafted as
+  stale/misdated rather than trust a cluster of secondary outlets' "EoI" framing over the primary
+  document's own dates; worth the reminder that a government e-procurement portal is the fastest way to
+  settle a "fresh government invitation" story's real age when several news write-ups agree on a date
+  that conflicts with the primary record.
+- 2026-11-28-H: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 0
+  updated, 0 held"), 1376 items unchanged (zero-new-item sweep). Confirmed via a direct `jq` read of
+  `state.json`'s new sweep-log entry (summary, signals 14-channel/0 X handles, discovery 8-query matrix)
+  and a `jq empty`-equivalent check on all four touched data files (candidates, source_ledger, sources,
+  state); items and held were untouched. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
