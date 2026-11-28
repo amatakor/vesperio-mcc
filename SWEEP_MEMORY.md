@@ -4053,3 +4053,32 @@ a newer entry if a lesson changes.
   and a `jq empty`-equivalent check on all four touched data files (candidates, source_ledger, sources,
   state); items and held were untouched. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
+
+## Narrow re-check, ~1h20m gap, unfiltered full source list (2026-11-28, fourth)
+
+- 2026-11-28-I: A near-total-junk ~23-candidate queue (SpaceX/Tesla-merger stock chatter, unflown
+  USSF-380/Cygnus NG-25/Kinetica-1 launch previews, the already-published FCC Starmind/Aerospacelab-
+  factory/Anterix-spectrum stories) still yielded two genuine finds, both analyst/credit-market pieces
+  on SpaceX: record CDS spreads (24/7 Wall St. lead, a TIKR piece independently sourcing JPMorgan data
+  via an investor's X post as `corroboration_2plus` despite citing different basis-point figures than
+  the lead, a legitimate metric-mismatch-is-annotated case) and Gary Black's Tesla-merger dilution
+  warning. A Benzinga piece on Black's warning 403'd at its own domain but was readable in full via a
+  Longbridge syndication mirror that explicitly attributed it to Benzinga by byline; led the item on
+  that mirror URL, classed `trade`/"Benzinga (via Longbridge)", same republication-attribution pattern
+  as the 2026-11-01-G Yahoo/Benzinga case. Black's own X post was dated Nov. 24, three days before the
+  Nov. 28 24/7 Wall St. pickup that actually surfaced it in the queue; dated the item on the original
+  Nov. 24 statement per the predates-window chase convention rather than today's pickup date. A thin
+  Musk X remark ("Google is interested in additional SpaceX capacity," no figure or timeline beyond the
+  already-published $920M/month deal) was left undrafted per the standing thin-Musk-tweet-restating-
+  known-facts precedent, as was a one-day-later PhoneArena rewrite of the already-published Nov. 27
+  Anterix/NextNav spectrum item (same URL slug shape, unconfirmable since the page 403'd and the
+  `r.jina.ai` proxy hit a Cloudflare block, so left unattached rather than assume it added anything).
+- 2026-11-28-J: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 0
+  updated, 0 held"), 1378 items up from 1376. Confirmed via a direct read of both new items' `snr`/
+  `snr_trace`/`category`/`impact`/`kind` fields (both SNR 4: trade base 3 plus `corroboration_2plus`)
+  and the sweep log's `signals`/`discovery` blocks (15-channel signals pass, 5 X handles, 8-query
+  discovery matrix). A direct check confirmed all five touched data files (items, state, source_ledger,
+  sources, candidates) parsed and matched expectations; held and registry-candidates were untouched (no
+  held entries; both items' crossfeed facts lists were empty with a note, since a CDS spread and a
+  merger-dilution scenario are neither one a registry-eligible organization fact). `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
