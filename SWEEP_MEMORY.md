@@ -3984,3 +3984,33 @@ a newer entry if a lesson changes.
   (no held entries; the item's crossfeed facts list was empty with a note, since a 13F share count isn't
   a crossfeed-eligible organization field). `bun run build` was not attempted, per the 2026-09-09
   CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h gap, unfiltered full source list (2026-11-29, second)
+
+- 2026-11-29-D: Launch Library's auto-translated "AIRSAT-12 & 13" payload name for a same-day Long March
+  6C launch did not match any Chinese coverage; the actual satellites were reported as "中科卫星12星、13星"
+  (Zhongke-12/13), X-band SAR satellites built by GalaxySpace (银河航天), bringing its cumulative SAR fleet
+  to 20 per Beijing News (via Sina) and Caiwen, confirmed independently by China News Service's generic
+  launch-success wire and the LL2 record itself. Worth remembering LL2's English payload names for Chinese
+  commercial smallsat rideshares are sometimes a rough transliteration (空天 Kongtian/"air-space" → AIRSAT)
+  rather than the name any Chinese outlet actually uses; searching the LL2 name alone misses the story,
+  searching the Chinese designator plus "SAR"/"卫星" finds it.
+- 2026-11-29-E: The same rocket also carried two "天基云技术验证01星、02星" (Tianjicloud Technology
+  Verification 01/02) satellites; every Chinese wire rewrite of the launch (chinanews, thepaper, jiemian,
+  sina) named them but none described their purpose, builder, or operator, despite a surface-level
+  naming resemblance to China's "星云星座计划" (Xingyun/space-cloud constellation plan, unveiled Nov. 9) and
+  a Beijing space-data-center push covered the same week; no source actually ties the two together, so
+  they went undrafted beyond a bare mention rather than assume the connection. Worth re-checking if a
+  later source ever states what these two satellites are for.
+- 2026-11-29-F: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (`draft.coverage: "eo" is
+  not a known category`; coverage must be drawn from the category enum, not from tags) and merged cleanly
+  on the second attempt ("merged 1 new, 0 updated, 0 held"), 1380 items up from 1379. Confirmed via a
+  direct read of the new item's `snr`/`snr_trace`/`category`/`impact`/`tags` fields (SNR 4, mainstream
+  base 3 off Beijing News via Sina, `corroboration_2plus` from 4 distinct sources, no title-collapse
+  triggered despite all four covering one launch) and a `jq empty` parse check on all six touched data
+  files (items, held, state, source_ledger, sources, candidates); held and registry-candidates were
+  untouched (no held entries; the item's crossfeed facts list was empty with a note, since neither
+  GalaxySpace nor the Chinese Academy of Sciences has a registry profile). Signals pass covered 15
+  fetchable channels (one site 403'd, its bluesky substituted) and 6 X-handle searches, all already-known
+  content; discovery pass ran the full 8-query matrix, every candidate already published. `bun run build`
+  was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
