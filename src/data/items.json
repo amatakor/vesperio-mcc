@@ -95977,7 +95977,7 @@
       "source_url": "https://payloadspace.com/canadian-lunar-rovers-ready-for-next-phase-and-an-earlier-launch/",
       "secondary_urls": [],
       "kind": "event",
-      "snr": 2,
+      "snr": 3,
       "snr_trace": {
         "base": {
           "tier": 3,
@@ -95989,10 +95989,23 @@
             "type": "corroboration_none",
             "delta": -1,
             "reason": "corroboration crawl ran and found nothing"
+          },
+          {
+            "type": "persistence",
+            "delta": 1,
+            "reason": "survived uncontested past the persistence window (caps at 4)"
           }
         ],
-        "final": 2,
-        "scorer_version": 2
+        "final": 3,
+        "scorer_version": 2,
+        "history": [
+          {
+            "date": "2026-11-29",
+            "from": 2,
+            "to": 3,
+            "reason": "survived uncontested past the persistence window (caps at 4)"
+          }
+        ]
       },
       "sources": [
         {
@@ -104906,6 +104919,77 @@
         }
       ],
       "image": null
+    },
+    {
+      "id": "2026-11-16-millennium-management-spacex-stake-cut",
+      "date": "2026-11-16",
+      "headline": "Millennium Management cuts SpaceX stake 88.9% in Q3 13F filing",
+      "explainer": {
+        "tagline": "Millennium's Q3 13F shows it cut its SpaceX stake 88.9% to 1.9 million shares while building up options positions.",
+        "what_happened": "Millennium Management's Form 13F-HR, filed with the SEC on Nov. 16 for the quarter ended Sept. 30, reports 1,947,690 SpaceX shares, down 88.9% from 17,604,863 at June 30, valued at about $275.7 million. The same filing shows Millennium's put options on SpaceX shares grew to 3,615,900 from 902,000, and call options grew to 2,183,400 from 349,300, per the filing and 24/7 Wall St.'s reporting.",
+        "why_it_matters": "Unlike several early holders whose share cuts track SpaceX's staggered post-IPO lock-up schedule, Millennium's stake is small enough to have come from the IPO allocation itself, which carries no lock-up, per Equibles Research's analysis of the quarter's 13F filings. The simultaneous growth in both put and call positions complicates any simple bullish-or-bearish read, a data point for anyone pricing SpaceX's secondary-market shares ahead of its pending Tesla merger talks."
+      },
+      "kind": "event",
+      "tags": [],
+      "category": "financial",
+      "impact": "notable",
+      "companies": [
+        "SpaceX",
+        "Millennium Management"
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1273087/000127308726000011/0001273087-26-000011-index.htm",
+      "secondary_urls": [
+        "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/",
+        "https://equibles.com/research/q3-2026-13f-roundup-spacexs-early-holders-cut-as-1-110-filers-bought-in"
+      ],
+      "snr": 5,
+      "snr_trace": {
+        "base": {
+          "tier": 5,
+          "source": "https://www.sec.gov/Archives/edgar/data/1273087/000127308726000011/0001273087-26-000011-index.htm",
+          "reason": "base tier 5 from lead source class \"official_record\" (SEC EDGAR (Millennium Management LLC 13F-HR))"
+        },
+        "modifiers": [],
+        "final": 5,
+        "scorer_version": 2
+      },
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1273087/000127308726000011/0001273087-26-000011-index.htm",
+          "outlet": "SEC EDGAR (Millennium Management LLC 13F-HR)",
+          "class": "official_record",
+          "added": "2026-11-29",
+          "via": "initial"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/",
+          "outlet": "24/7 Wall St.",
+          "class": "trade",
+          "added": "2026-11-29",
+          "via": "corroboration"
+        },
+        {
+          "url": "https://equibles.com/research/q3-2026-13f-roundup-spacexs-early-holders-cut-as-1-110-filers-bought-in",
+          "outlet": "Equibles Research",
+          "class": "informal",
+          "added": "2026-11-29",
+          "via": "corroboration"
+        }
+      ],
+      "publishDate": "2026-11-29T00:12:30.907Z",
+      "entities": [
+        {
+          "name": "SpaceX",
+          "ref": "organizations/spacex"
+        }
+      ],
+      "image": {
+        "src": "/img/items/2026-11-16-millennium-management-spacex-stake-cut.webp",
+        "credit": "Image: 247wallst.com",
+        "origin_url": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/",
+        "width": 1200,
+        "height": 801
+      }
     }
   ]
 }

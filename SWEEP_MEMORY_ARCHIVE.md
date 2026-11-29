@@ -16936,3 +16936,129 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   file, registry-candidates). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
   update.
 
+## Narrow re-check, ~6h10m gap, unfiltered full source list (2026-10-29)
+
+- 2026-10-29-A: A ~35-candidate queue almost entirely consumed by SpaceX/Tesla-merger stock
+  speculation, Starlink/Ukraine-saga rehash, and future-dated launch previews (ISRO NVS-03 Oct. 30,
+  USSF-432 slipped to Nov. 1-2) still required chasing six distinct leads before confirming only one
+  was genuinely new: easyJet's Starlink Wi-Fi deal, the carriers-vs-FCC 482 MHz spectrum fight, the
+  Minnesota-cornfield debris recap, and the Cosmos 2612/ICEYE-X36 saga (fetched TWZ and Militarnyi
+  directly looking for a "consistent with an on-orbit weapons operation" DoD quote a WebSearch
+  synthesis attributed to no one in particular) all turned out to already be fully published,
+  several with more detail than the fresh search results carried. Worth the reminder that a
+  WebSearch synthesis asserting a government quote is not the same as that quote appearing in a
+  directly fetched page; two direct fetches here (TWZ, Militarnyi) confirmed the item's real content
+  and that nothing needed to change.
+- 2026-10-29-B: An Austin attorney's intervention in SpaceX's Texas public-records suit over Terafab
+  (KXAN's "Austin attorney joins lawsuit" headline, the queue's actual trigger) could not be drafted:
+  kxan.com 403'd on every WebFetch attempt including an r.jina.ai proxy, and no other outlet directly
+  fetched covered that specific Oct. 28 filing, only WebSearch syntheses of the blocked KXAN page.
+  Per the standing 2026-10-26-F precedent, dropped the intervention claim itself, but the underlying
+  SpaceX-vs-Paxton/Grimes-County lawsuit it referenced turned out to be a genuine month-and-a-half-old
+  gap (filed Sept. 8, never drafted) once three *other* directly-fetched outlets (ENR, Spectrum Local
+  News, KBTX) independently confirmed the filing, court, and $119B four-phase Terafab buildout figures;
+  published dated on the actual Sept. 8 filing per the predates-window chase rule. Backdating a new
+  item 7 weeks tripped the same-company-plus-category dedup heuristic against three unrelated SpaceX
+  regulatory items from that same week (FCC high-cost-fund sunset, Senegal license suspension, the
+  Starlink Roam billing lawsuit); three `dedup_distinct` entries cleared it on the second attempt.
+- 2026-10-29-C: The bare `bsky.app/profile/<handle>` page continues to return nothing but the handle
+  itself on WebFetch (confirmed again across 6 profiles this run); the
+  `public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=15` endpoint worked
+  cleanly for all of them, including returning months-stale feeds for accounts that just don't post
+  often (Eric Berger's account, e.g., returned nothing newer than June 2026). Keep defaulting straight
+  to the API endpoint rather than the bare profile URL.
+- 2026-10-29-D: `bun scripts/finalize-sweep.ts` merged cleanly on the second attempt (after adding the
+  three `dedup_distinct` entries above) with "merged 1 new, 1 updated, 0 held". Confirmed via a direct
+  grep read of the new Terafab item's `snr`/`snr_trace`/`category`/`impact` fields (1077 items, up from
+  1076, SNR 4 off a trade base plus 3-source corroboration) and the Starshield item's new `updates[]`
+  entry recording the Pentagon IG's refusal to investigate. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update; full `jq`/`node -e` ad-hoc validation was unavailable in this
+  session's sandbox (only the mandated `bun scripts/*.ts` commands and plain `grep`/`sed`/`read` ran
+  without an approval prompt), so file integrity was checked via `grep`/`Read` spot-checks instead.
+
+## Narrow re-check, ~8h16m gap, unfiltered full source list (2026-10-29, second)
+
+- 2026-10-29-E: A company's own official X/Twitter account (here, @Starlink) still cannot pass the
+  `first_party` anti-spoof gate even for an unambiguously first-party statement, because the gate
+  matches on hostname (x.com) against the registry's `website` field (spacex.com), not on account
+  identity; classed the Starlink post `informal` (confirmed via the syndication endpoint for verbatim
+  text) alongside a Brazilian trade lead (TeleTime) for the nationwide Vivo/Starlink Mobile launch,
+  landing a clean trade-base SNR 4 rather than force an unsupportable first_party tier-5 claim.
+- 2026-10-29-F: A 31-day-stale Axelspace malfunction notice (Sept. 29: 4 of 7 new GRUS-3 satellites
+  permanently lost high-speed downlink) had never been drafted by any prior sweep; surfaced only by
+  checking the company's own full news listing after today's "GRUS-3C verification image" press
+  release pointed at the underlying problem, not via the queue or a discovery query. Chased per the
+  predates-window convention and dated on the actual Sept. 29 notice; the same-domain corroboration
+  collapse rule merged the two Axelspace releases into one unit, costless since the lead was already
+  first-party ceiling SNR 5. Worth remembering a routine-sounding "first light"/verification-image
+  press release from an operator can be the breadcrumb pointing at an older, unpublished setback, not
+  just good news in isolation.
+- 2026-10-29-G: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt ("merged 4 new, 1
+  updated, 0 held"); confirmed via a direct `jq` read of all four new items' `snr`/`snr_trace`/
+  `category`/`impact`/`kind` fields (1081 items, up from 1077), the Astroscale LEDA item's grown
+  `sources` (4, up from 3) array, and the sweep log's `corroboration_collapses` entry for the Axelspace
+  same-domain collapse. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
+
+## Narrow re-check, ~3h14m gap, unfiltered full source list (2026-10-29, third)
+
+- 2026-10-29-H: An Arctic Today "KSAT and PierSight sign agreement" queue headline read as same-day
+  but traced on direct fetch to ksat.no's own release dated Sept. 9, seven weeks stale; left undrafted.
+  A second flavor of the stale-resurfacing trap worth remembering: a third-party outlet's own headline
+  phrasing ("sign agreement") carries no date signal at all, so a company's own page is the fastest way
+  to rule a "new deal" lead in or out before spending further fetches on it.
+- 2026-10-29-I: A secondary outlet's "FCC votes on direct-to-device spectrum" headline can describe the
+  Commission adopting a Notice of Proposed Rulemaking (opening a comment period) rather than a final
+  order granting anything; the Oct. 29 Starlink Mobile spectrum vote was exactly this shape (482 MHz
+  "proposed," carriers' band-exclusion petition left undecided pending 60-day comment). Confirmed via a
+  direct fetch of Teslarati's own article text, not just search-synthesis framing, before patching the
+  precursor item; worth checking "NPRM" vs. "Order" explicitly on any FCC vote story before writing it
+  as a final grant/denial.
+- 2026-10-29-J: Eutelsat's own investor-relations PDF (first-party, registry-matched domain) gave a
+  garbled partial extraction on a first WebFetch pass but parsed perfectly, full 7 pages verbatim, once
+  Read was pointed at WebFetch's auto-saved local copy -- confirms the 2026-10-24-B PDF workaround
+  generalizes beyond `.gov` filings to any first-party investor PDF, and is worth trying by default
+  whenever a WebFetch PDF response calls itself "compressed/encoded" or "cannot be parsed."
+  A same-topic numeric-variance case: Turkish Minute's "35 minors" among Turkey's 85 Daltonlar
+  detainees conflicted with TeslaNorth's independently-fetched "30 minors" on the same Oct. 27 raid;
+  omitted the specific minors count entirely from the copy rather than pick one source's figure, since
+  neither article flagged the other's number as wrong and the detail wasn't essential to the story.
+- 2026-10-29-K: `finalize-sweep.ts` rejected the first draft attempt on `updates[].attach[].via: "initial"`
+  (only `corroboration`/`upgrade` are valid on an attach, even for an update's very first source, e.g.
+  the Lithuania arson item's first-ever update); changing to `"corroboration"` merged cleanly on the
+  second attempt ("merged 2 new, 5 updated, 0 held"). Confirmed via a direct `jq` read of both new
+  items' `snr`/`category`/`impact` fields (1083 items, up from 1081) and all five updated items' grown
+  `sources`/`updates` arrays, plus a `jq empty` parse check across all touched data files (items, state,
+  held, source_ledger, candidates). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
+
+## Narrow re-check, ~6h3m gap, unfiltered full source list (2026-10-29, fourth)
+
+- 2026-10-29-L: A drafted "Space Force awards first operational CASR contracts to six companies" item
+  (Aviation Week's Oct. 28 writeup plus Breaking Defense) was REJECTED at finalize as a same-event match
+  against an already-published Oct. 22 item covering the identical six vendors and the identical $1.37M
+  Aviation Week figure; that existing item had already absorbed the $1.37M detail via an Oct. 29 copy
+  update earlier the same day. A Google-News/queue-dominant day's discovery-pass hits (Stoke Space $1B
+  Series E, Xona $250M Series D, Exploration Company $450M Series C, EarthDaily/Landsat task order,
+  Cowboy Space Big Iron, ISRO NVS-03 preview) were likewise all already published; worth the reminder
+  that a fresh-looking trade-press writeup on a multi-day-old program can just be redundant restatement,
+  not news, and checking item headlines for exact company/figure matches before drafting a corroboration
+  crawl saves a rejected finalize attempt.
+- 2026-10-29-M: PCMag's Google-News-only "Starlink Tests Dynamic Pricing" headline could not be
+  confirmed: pcmag.com 403'd on WebFetch and no search snippet reproduced the article's own figures,
+  so it was dropped per the standing no-WebSearch-synthesis-for-numbers rule rather than guess at
+  which of Starlink's several past pricing-change stories (all already published) it referred to.
+  Similarly, a Gadget Review "Starlink users in 105 countries...surveillance operation" headline traced
+  cleanly (Trend Micro/TrendAI research, Reuters Oct. 27 pickup) but was judged out of core scope: an
+  ad-tech/cybersecurity surveillance finding that happens to ride Starlink's IP ranges isn't a
+  commercial-space-economy event by itself, distinct from an operator's own action or a documented
+  orbital-safety incident.
+- 2026-10-29-N: `bun scripts/finalize-sweep.ts` rejected the CASR item on the first attempt (see -L);
+  removing it and re-running merged cleanly on the second attempt ("merged 3 new, 3 updated, 0 held").
+  Confirmed via a direct `jq` read of all three new items' `snr`/`category`/`impact` fields (1086 items,
+  up from 1083, the Amur-SPG whitelist-observer item landing SNR 4 despite a `found_none` corroboration
+  crawl, confirming the whitelist floor holds through the penalty) and all three updated items' grown
+  `sources`/`updates` arrays, plus a `jq empty` parse check across all touched data files (items, state,
+  candidates, source_ledger, sources). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
+
