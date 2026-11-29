@@ -4057,3 +4057,41 @@ a newer entry if a lesson changes.
   registry-eligible organization field). Signals pass covered 12 of 17 fetchable channels (rotating the
   rest) and 5 X-handle searches; discovery pass ran the full 8-query matrix. `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~1h12m gap, unfiltered full source list (2026-11-29, fourth)
+
+- 2026-11-29-K: An X-handle search for Sandra Erwin during the signals pass surfaced an unrelated
+  SpaceNews search hit, "Ford Takes Stake in Revolution Space" (Nov. 23), a legacy automaker with no
+  current space business taking an undisclosed minority stake in spacecraft maker Revolution Space; the
+  queue never carried it and it predates this narrow window by six days, but it is squarely on scope and
+  notable, so it was chased back to its own Nov. 23 announcement date per the predates-window rule rather
+  than dropped as stale. `finalize-sweep` rejects `first_party` for a company with no registry entry even
+  when its own domain (fromtheroad.ford.com) carries the full release verbatim: the anti-spoof check can
+  only verify a domain against a registered entity, so an unprofiled actor's own press page cannot pass as
+  `first_party` no matter how legitimate; leading with the Business Wire copy on Yahoo Finance as `wire_pr`
+  (base tier 4) and reclassifying Ford's own page to `trade` for corroboration cleared it (and
+  correctly wire-rewrite-collapsed against the Business Wire lead at finalize). Worth remembering this is
+  a distinct failure mode from the ESO case (2026-11-27-F, an org whose own domain just isn't in the
+  `official_record` allowlist): here the actor itself (Ford) has no registry profile at all, so
+  `first_party` is categorically unavailable regardless of which exact page or subdomain is cited.
+- 2026-11-29-L: The same-day Cygnus NG-25/CRS-25 ISS cargo launch (Falcon 9 from Cape Canaveral, booster
+  landed at LZ-40, Cygnus XL "Jim Lovell") dominated the queue as a dozen near-identical mirrors; NASA's
+  own blog post had the complete facts (cargo mass, docking time, Canadarm2 capture crew) and served as a
+  clean first-party lead. The gate's coarse same-company+category+7-day dedup heuristic flagged it against
+  TWO unrelated existing SpaceX/launch-category items (the Nov. 22 NROL-136 Vandenberg turnaround-record
+  item, the Nov. 24 Amazon/Falcon-9-after-Vulcan-failure item) purely on shared company and date proximity;
+  both needed `dedup_distinct` attestations before the gate accepted it as a genuinely new, distinct launch
+  event, the same pattern as the 2026-11-29-B/G SpaceX-financial and ISRO-engine-test collisions.
+- 2026-11-29-M: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the two dedup collisions
+  above, plus the Ford `first_party` misclassification); merged cleanly on the second attempt ("merged 2
+  new, 0 updated, 0 held"), 1386 items up from 1384. Confirmed via a direct `jq` read of both new items'
+  `snr`/`snr_trace`/`category`/`impact` fields (Cygnus NG-25: SNR 5, first_party ceiling off nasa.gov;
+  Ford/Revolution Space: SNR 4, wire_pr base off the Business Wire/Yahoo Finance copy, no further lift at
+  the wire_pr ceiling despite three corroboration sources) and the sweep log's wire-rewrite collapse entry
+  (Ford's own page correctly collapsed against the Business Wire lead), plus a `jq empty` parse check on
+  all six touched data files (items, held, state, source_ledger, sources, candidates); held and
+  registry-candidates were untouched (no held entries; neither item's companies, Ford, Revolution Space,
+  Northrop Grumman, SpaceX, nor NASA, had a registry profile with a like-for-like crossfeed metric).
+  Signals pass covered 15 of 17 fetchable channels (rotating out the two duplicate-person URLs) and 4
+  X-handle searches; discovery pass ran the 8-query matrix plus 2 free-slot queries. `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
