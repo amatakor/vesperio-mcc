@@ -4014,3 +4014,46 @@ a newer entry if a lesson changes.
   fetchable channels (one site 403'd, its bluesky substituted) and 6 X-handle searches, all already-known
   content; discovery pass ran the full 8-query matrix, every candidate already published. `bun run build`
   was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## ~10.5h gap, unfiltered full source list (2026-11-29, third)
+
+- 2026-11-29-G: The harvested queue (96 candidates) was almost entirely one WaPo "Iran used Starlink"
+  syndication cluster (a dozen outlets) plus the already-published FCC Starmind authorization being
+  re-rewritten by a second wave of outlets and several Dan Ives/analyst SpaceX-AI-hyperscaler prediction
+  pieces; none of it was new. The only queue-sourced item was an ISRO press release (isro.gov.in itself,
+  first-party, found via the Google News non-US-space feed) on a 200-second LME-1100 gas generator test:
+  worth noting the gate's coarse same-company+category+7-day dedup heuristic flagged it against TWO
+  unrelated existing ISRO engine-test items (a GSLV-F19 cryogenic flight-acceptance test, a PSLV
+  third-stage solid-motor ground test) purely on shared actor/category/date proximity; both needed
+  `dedup_distinct` attestations before the gate accepted it as a genuinely new engine program.
+- 2026-11-29-H: Bluesky profile pages (bsky.app/profile/...) return an empty JS shell via WebFetch, same
+  as the 2026-11-28 note; the public API endpoint
+  (`https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=10`) reliably
+  returns the actual posts with text and createdAt and is the correct mechanism for every bsky-fetchable
+  signals channel, not just a fallback for one failed site.
+  signals.json entries resolve XRPC `actor` best by `.bsky.social`
+  handle, e.g. `jfoust.bsky.social`, not a display name.
+- 2026-11-29-I: Two further candidates surfaced only through the signals pass, both from Andrew
+  Parsonson's European Spaceflight (a whitelisted signals channel, floored as `whitelist`/`observer`
+  since he was reporting on ArianeGroup and HyImpulse as a third party): a 650-worker, 24-hour IG
+  Metall strike at ArianeGroup's Bremen Ariane-6-upper-stage plant (Nov. 24, company says no delivery
+  impact, scored `noise` since the strike's own reporting says it didn't move anything), and HyImpulse's
+  first hot-fire test of its HyPLOX-90 motor with thrust vector control installed (tested Nov. 16,
+  announced Nov. 27, scored `notable` as a late-stage qualification milestone toward SL1's 2027 debut).
+  A discovery-pass search for "FCC spectrum satellite license decision" also surfaced a real,
+  non-duplicate item (an FCC NPRM on satellite market-access reciprocity, announced Nov. 24, vote set for
+  Dec. 17) that the harvested queue never carried at all; its own `docs.fcc.gov` PDF attachment links
+  returned two different WRONG documents (an April 2026 agenda, then a December 2025 agenda) via WebFetch
+  despite search results citing them as the right URL, so the item was sourced to trade coverage
+  (Orbital Wire, Space Law Journal, Benton Institute, Starpath Global) instead; worth remembering that a
+  docs.fcc.gov attachment URL surfaced by search is not reliably the document the search snippet
+  describes, and should be spot-checked against its own dateline before treating it as first-party.
+- 2026-11-29-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the two ISRO dedup
+  collisions above); merged cleanly on the second attempt ("merged 4 new, 0 updated, 0 held"), 1384 items
+  up from 1380. A direct check confirmed all six touched data files (items, held, state, source_ledger,
+  sources, candidates) parsed; held and registry-candidates were untouched (no held entries; all four
+  items' crossfeed facts lists were empty with notes, since none of ISRO's test-subsystem fact,
+  ArianeGroup's site-level strike headcount, the cross-cutting FCC NPRM, or unprofiled HyImpulse touch a
+  registry-eligible organization field). Signals pass covered 12 of 17 fetchable channels (rotating the
+  rest) and 5 X-handle searches; discovery pass ran the full 8-query matrix. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
