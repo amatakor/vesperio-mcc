@@ -93,135 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~8h10m gap, unfiltered full source list (2026-10-30, second)
-
-- 2026-10-30-E: A KSAT/PierSight "ground station support" queue headline looked like the same stale Sept. 9
-  letter-of-intent flagged undraftable on 2026-10-29-H, but tracing it to ksat.no's own news archive showed
-  it is a genuinely distinct, newer Oct. 29 agreement (ground-segment support for launch/early-orbit ops and
-  routine mission support, superseding the September data-evaluation LOI); worth re-checking a company's own
-  news archive by URL pattern before assuming a second "KSAT and PierSight" headline is the same old story.
-  ArcticToday's flag-emoji-prefixed posts (🇳🇴) are KSAT's own press releases verbatim, not independent
-  reporting, consistent with past sweeps; classed `wire_pr` corroboration behind the ksat.no first-party lead.
-- 2026-10-30-F: `uk.finance.yahoo.com` reliably renders UK RNS-wire mirrors (Filtronic's AGM trading update)
-  when the originating `filtronic.com`/`investegate.co.uk`/`advfn.com` pages 403 or render blank; worth
-  trying the Yahoo Finance UK mirror by default for LSE-listed micro-cap RNS announcements.
-- 2026-10-30-G: Telesat's own Q3 2026 earnings PDF (first-party, `telesat.com`) renders as unreadable binary
-  on a direct WebFetch pass but parses cleanly once Read is pointed at WebFetch's auto-saved local copy,
-  confirming the 2026-10-24-B/2026-10-28-B/2026-10-29-J PDF workaround generalizes to Telesat's investor
-  releases too. The PDF itself never states the Dec. 6 deadline or the creditor consortium's rescue-package
-  terms (those facts live only in Payload's own reporting, presumably sourced from a prior 8-K/MD&A); a
-  first-party earnings release and a trade outlet's enrichment piece on the same day can be genuinely
-  complementary, non-overlapping sources rather than one superseding the other.
-- 2026-10-30-H: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt ("merged 5 new, 2
-  updated, 0 held"); confirmed via a direct `jq` read of all five new items' `snr`/`category`/`impact`
-  fields (1093 items, up from 1088) and both updated items' grown `sources` (4 each) arrays, plus a
-  `jq empty` parse check across all six touched data files (items, state, held, source_ledger, sources,
-  candidates). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~5h43m gap, unfiltered full source list (2026-10-30)
-
-- 2026-10-30-A: A near-total-junk 43-candidate queue (SpaceX/Tesla-merger stock-reaction spam, ISRO's
-  still-pending NVS-03 launch preview, routine Bluesky SpaceX-launch chatter) yielded two genuine finds:
-  Argotec's first-ever outside funding round (50 million euros from Nuo, found via the Payload queue
-  entry) and ARK Invest's own Tesla-SpaceX merger profit model ($2.7T 2031 EBIT, found via the Google
-  News: launch feed). Both the China-DIA-spaceplane photo (Vantor/Maxar's own commercial imagery used
-  in a DIA report) and a Keldysh/Amur-SPG methane-engine signals-pass lead traced to ground: the DIA
-  story is a pure military-intelligence disclosure with no stated commercial transaction for Vantor
-  (same institutional-disclosure exclusion as DSP retirement/Space RCO jammers) and the Amur-SPG lead
-  was already published same-day by an earlier sweep.
-- 2026-10-30-B: Two vague stock-pundit soundbites (Keith Fitz-Gerald's "single most undervalued company
-  on the planet," Kevin O'Leary's Anthropic-vs-SpaceX liquidity preference) were left undrafted despite
-  being attributable, on-record CNBC quotes: neither carries a stated figure, valuation thesis, or
-  rationale beyond generic bullishness, failing the inclusion bar's "a director would act on this" test
-  even at commentary's low confirmation bar. Worth the reminder that attribution alone does not clear
-  the bar for commentary; the take itself still needs enough substance to be worth a director's morning
-  read, the same restraint CLAUDE.md asks of event items.
-- 2026-10-30-C: The new ARK Invest commentary item tripped the same-company-plus-category dedup
-  heuristic THREE ways on first submit (Galloway's Oct 26 merger commentary, the Oct 20 committee-
-  formation event, and a previously-unseen Oct 24 PhillipCapital SpaceX-only rating-upgrade item, the
-  last found only from the gate's own rejection message, not a pre-draft grep); three `dedup_distinct`
-  entries cleared it on the second attempt. Confirms the standing heuristic fires on every same-company
-  financial/commentary item in the 7-day window, not just the most obviously related one.
-- 2026-10-30-D: `bun scripts/finalize-sweep.ts` merged cleanly on the second attempt after the dedup fix
-  above ("merged 2 new, 0 updated, 0 held"); confirmed via a direct `jq` read of both new items'
-  `snr`/`snr_trace`/`category`/`impact`/`kind`/`sources` fields (1088 items, up from 1086, both landing
-  an honest SNR 4: Argotec off a trade base plus two mainstream Italian corroborations, ARK Invest off a
-  mainstream base plus one informal corroboration) and the sweep log's `signals`/`discovery` blocks
-  (16-channel signals pass, 11-query discovery matrix) plus one unrelated persistence-bump
-  `snr_movements` entry (ISRO Gaganyaan CM/SM separation test, 2 to 3). `bun run build` was not
-  attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~3h25m gap, unfiltered full source list (2026-10-30, third)
-
-- 2026-10-30-I: `arstechnica.com` is unfetchable directly via WebFetch as usual, but routing the exact
-  same URL through the `r.jina.ai` reader proxy (`https://r.jina.ai/<full arstechnica.com URL>`) returned
-  full verbatim article text, byline and figures this run, succeeding where the same proxy hit a CAPTCHA
-  wall on 2026-10-26-F; worth retrying the proxy on a hard-blocked outlet rather than assuming the prior
-  CAPTCHA result is permanent. Used it to pull Eric Berger's piece citing a Quilty Space (Caleb Henry)
-  launch-capacity-shortfall analysis (150 missions through 2030, doubling with military demand, Space
-  Force Lane 1/2 demand revisions, Blue Origin New Glenn production forecasts), folded into the existing
-  Oct. 22 SpaceX/Falcon 9 retirement item as a no-bump enrichment attach+patch that also raised the
-  item's impact from notable to major, since a quantified industry-wide shortfall through the late 2030s
-  clears the "director briefs the team today" bar the original single-source item alone did not.
-- 2026-10-30-J: A Turkish national space agency "first lunar spacecraft integration completed" milestone
-  (TUBITAK's own Oct. 6 first-party release, recapped in English via a SpaceflightNow feature three
-  weeks later) was left undrafted: "production/integration completed" is not one of the science
-  category's named event types (launch, arrival, orbit insertion, landing, sample return, provider
-  selection, major anomaly/failure), and the Falcon 9 launch vehicle this SpaceflightNow piece named had
-  already been reported in Turkish-language coverage the same week as the integration milestone, so it
-  wasn't a fresh provider-selection fact either. Worth a cleaner precedent if a future sweep needs to
-  decide whether a national space agency's hardware-completion milestone belongs in `science` at all.
-- 2026-10-30-K: A Putin "Musk is a genius" / "close contact on Rassvet so satellites don't interfere"
-  quote (TechCrunch, Oct. 29) and a Fire Point CEO's Reuters interview on completing strike missions
-  without a Starlink link (Oct. 30, "only covers probably 15 to 20%" of full capability) both folded into
-  the Starlink/Ukraine speed-restriction saga (now 80 sources, 33 updates) as no-bump enrichment
-  attach+patches; the saga's dedup window for "is this the same story" keeps absorbing genuinely new
-  named-actor statements weeks after the original item, consistent with the standing practice for this
-  specific saga.
-- 2026-10-30-L: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt ("merged 1 new, 3
-  updated, 0 held"); confirmed via a direct `jq` read of the new EIB/Deutsche Bank €560M item's
-  `snr`/`snr_trace`/`category`/`impact`/`sources` fields (landing a clean first-party SNR 5 off ESA's own
-  commercialisation.esa.int subdomain, which passes the `esa.int` registry-domain anti-spoof check) and
-  all three updated items' grown `sources`/`updates` arrays (1094 items, up from 1093). `bun run build`
-  was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~5h11m gap, unfiltered full source list (2026-10-30, fifth)
-
-- 2026-10-30-M: A near-total-junk ~90-candidate queue (dozens of ISRO GSLV-F18/NVS-03 pre/post-launch
-  pickups across Indian outlets, SpaceX/Tesla-merger stock-reaction spam, off-topic Futurism filler)
-  still yielded six new items: the NVS-03 launch itself (chased past the Google-News-redirect wall via
-  a direct ThePrint fetch, since thehindu.com/hindustantimes.com/ndtv.com/moneycontrol.com/
-  indiatoday.in all failed to fetch directly) restoring NavIC to its 4-satellite minimum operational
-  configuration; an MDA Space/Thales Alenia Space IRIS2 antenna subcontract and a Satellogic/HEO
-  non-Earth-imaging renewal, both from the Via Satellite harvester-queue leg; a Starlink
-  dynamic-residential-pricing-plus-50%-maritime-price-hike story (How-To Geek, resolving the
-  2026-10-29-M "could not be confirmed" PCMag gap via a different, fetchable outlet); and two small
-  wire_pr PWSA/GeoXO component subcontracts (ESI Motion, Rocketdyne) with no stated dollar value.
-  Both PWSA/GeoXO items needed a crossfeed block despite neither company having a registry entity,
-  since their shared customer Lockheed Martin does.
-- 2026-10-30-N: ISRO chairman V Narayanan's own post-launch quote ("with the success of this launch,
-  the NavIC constellation is restored to the minimum operational configuration with four satellites")
-  resolved a live contradiction: a pre-launch WION piece (still showing "countdown... progressing
-  smoothly" language, i.e. written before liftoff) claimed NavIC would still need "at least three
-  more" NVS-series satellites after NVS-03; the pre-launch framing doesn't apply once the chairman's
-  own post-launch count confirms minimum service was reached with just this one. Worth checking
-  whether a search-surfaced piece on a scheduled launch was written before or after the event before
-  trusting its framing of what the launch would or wouldn't achieve.
-- 2026-10-30-O: The standing same-company-plus-category dedup false positive extended to ISRO+`launch`
-  (NVS-03 against the unrelated Oct 25 "four launch pads by 2029" item) and to Thales Alenia
-  Space+`contract` (the MDA/IRIS2 antenna subcontract against the unrelated Oct 27 ESA Galileo G2
-  four-satellite order); two `dedup_distinct` entries cleared both on the second attempt. A third
-  dynamic-pricing item needed three more `dedup_distinct` entries against unrelated SpaceX+`product`
-  items (Verizon's timeline estimate, T-Mobile's MVNO rejection, the Vivo Brazil D2D launch) and
-  passed clean on the first attempt once those were pre-empted.
-- 2026-10-30-P: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on the two
-  same-company-plus-category collisions above; merged cleanly on the second attempt ("merged 6 new,
-  1 updated, 0 held"). Confirmed via a direct `jq` read of all six new items' `snr`/`impact`/`category`
-  fields (1100 items, up from 1094), the sweep log's two `corroboration_collapses` entries (both PWSA/
-  GeoXO items' wire mirrors, correctly collapsed as `wire_rewrite`), and the Florida gas pipeline
-  item's grown `sources` (4, up from 2) and `updates` (1, up from 0) arrays. `bun run build` was not
-  attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~6h18m gap, unfiltered full source list (2026-10-31)
 
 - 2026-10-31-A: A near-total-junk ~88-candidate queue (dozens of ISRO NVS-03/GSLV-F18 congratulatory
@@ -4095,3 +3966,39 @@ a newer entry if a lesson changes.
   Signals pass covered 15 of 17 fetchable channels (rotating out the two duplicate-person URLs) and 4
   X-handle searches; discovery pass ran the 8-query matrix plus 2 free-slot queries. `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~7.5h gap, unfiltered full source list (2026-11-30)
+
+- 2026-11-30-A: SpaceX's on-record, on-the-X denial of a Washington Post report that Iran used Starlink
+  against US forces ("patently false," demanding a retraction) cleared the conflict-analysis/
+  battlefield-OSINT exclusion that left the SAME underlying WaPo scoop and "leaked internal SpaceX
+  reaction" out of scope just one sweep earlier (2026-11-29-A): once the operator's reaction is itself
+  on the record (quoted directly by CNBC, CBS, TechCrunch) rather than reported secondhand, and a
+  government official (Trump: "it's possible") and a House Intel Committee chair (Himes, pressing SpaceX
+  and renewing a funding-threat letter) are also on the record, the CLAUDE.md geopolitical carve-out
+  applies. Kept the item narrowly on the dispute/statements (SpaceX's denial, Trump's comment, Himes'
+  pressure) and did NOT restate the specific battlefield operational detail TechCrunch's fuller piece
+  carried (a named March 1 drone strike, a Kuwait base, a six-service-member death toll, SpaceX's alleged
+  internal reseller-policy tightening): that detail is still an unattributed-to-the-operator operational-
+  use claim and stays out even when the surrounding dispute is in scope. Worth the general principle: an
+  operator's on-record denial of an operational-use claim can itself be the in-scope event without the
+  underlying claim's operational specifics coming along for the ride.
+- 2026-11-30-B: A Chinese Long March 6C launch's second payload pair (Tianjicloud Technology
+  Verification-01/02, already published two sweeps earlier as "not described further in any source" per
+  2026-11-29-E) had its purpose resolved by two follow-up outlets neither in the original draft's search:
+  a Futunn mirror of a Chinese financial-news wire (科创板日报, empty on direct WebFetch, readable via the
+  `r.jina.ai` proxy) named China Academy of Space Technology as the developer and tied the satellites to
+  a "space-based cloud" / "Tianshu Tiansuan" space-computing-power verification program; a second,
+  independently-bylined Indian tech-news outlet (The420, citing Xinhua/CCTV) corroborated the same
+  framing with different wording. Worth re-running a dedicated search for a story's own previously-flagged
+  open question ("what is X for") a sweep or two later rather than assuming the gap is permanent.
+- 2026-11-30-C: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 2
+  updated, 0 held"), 1389 items up from 1386. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact` fields (SpaceX/Iran denial: SNR 4, mainstream base plus
+  `corroboration_4plus`, geopolitical/notable; Astrobase $75M Series A: SNR 2, trade base minus
+  `corroboration_none`, financial/notable; Air New Zealand/Starlink: SNR 4, `wire_pr` base plus
+  mainstream corroboration, partnership/noise) and both updated items' grown `sources`/`updates` arrays
+  (Tesla/SpaceX merger: 15 sources up from 14, 8 updates up from 7; GalaxySpace/Tianjicloud: 6 sources up
+  from 4, 1 update), the sweep log's two unrelated persistence-bump `snr_movements` entries, and a direct
+  parse check on all six touched data files (items, state, source_ledger, sources, candidates, held, the
+  last unchanged). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
