@@ -4036,3 +4036,35 @@ a newer entry if a lesson changes.
   tracked registry field). Signals pass covered 14 of 17 fetchable channels (one substack 403'd,
   substituted with the same person's main site) and 4 X-handle searches; discovery pass ran a 10-query
   matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~10h gap, unfiltered full source list (2026-11-30, third)
+
+- 2026-11-30-H: A still-open science-category gap: NASA's own mission blog (science.nasa.gov) disclosed
+  Nov. 18 that Voyager 1 stopped sending science/engineering data after Nov. 14 (onboard-computer issue,
+  carrier signal only, diagnosis possibly weeks out), overshadowing the probe's Nov. 18 one-light-day
+  milestone; no prior sweep had drafted it despite it recirculating in Jeff Foust's bluesky feed on Nov.
+  30. Dated it on the actual Nov. 14 onset per the predates-window chase convention, led on NASA's own
+  blog (first_party), and used a `r.jina.ai`-proxied Quartz piece (which itself cites CNN/Reuters, not
+  just NASA) for genuine mainstream corroboration with a quote NASA's post didn't carry. Tripped the
+  standing same-company+category+7-day dedup heuristic against the unrelated Nov. 9 ESCAPADE Earth-flyby
+  item purely on shared company NASA + category science; one `dedup_distinct` entry cleared it.
+- 2026-11-30-I: Payload's "Exclusive: ORBITInsure and Sector88..." space-insurance black-box story had
+  several apparent mirrors (Matrix News, orbital-wire.com) in a corroboration search, but orbital-wire.com's
+  own page explicitly credits Payload by name and date in a "Sources" footer; treated as one source
+  (`crawl: "found_none"`), the same outlet-explicitly-credits-another-outlet non-independence check as
+  2026-11-03-G, now seen on an exclusive product scoop rather than a wire/analysis piece.
+- 2026-11-30-J: Three bluesky signals channels (chenryspace, tmfassociates, sciguyspace) again served
+  months-stale cached feeds via the `public.api.bsky.app` endpoint, continuing the exact pattern flagged on
+  2026-11-26-J/2026-11-28-B/2026-11-29-H; it is reliably the same three accounts every run now, worth a
+  standing note rather than re-discovering it each sweep.
+- 2026-11-30-K: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the ESCAPADE dedup
+  collision above); merged cleanly on the second attempt ("merged 5 new, 0 updated, 0 held"), 1395 items
+  up from 1390. Confirmed via a direct `jq` read of all five new items' `snr`/`category`/`impact` fields
+  (Isar Spectrum Super Heavy: SNR 5, first_party ceiling off isaraerospace.com; Kepler $430M Series D: SNR
+  4, trade base plus mainstream pickup, financial/major off the largest-round-to-date stated-value test;
+  ORBITInsure/Sector88: SNR 2, trade base minus `corroboration_none`; OSC SCC application form: SNR 5,
+  official_record ceiling; Voyager 1 data outage: SNR 5, first_party ceiling off nasa.gov) and a `jq empty`
+  parse check on all seven touched data files (items, state, held, source_ledger, sources, candidates,
+  registry-candidates); held and registry-candidates were untouched (no held entries; none of the five
+  items' companies had a registry profile with a like-for-like crossfeed metric). `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
