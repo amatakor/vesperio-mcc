@@ -4002,3 +4002,37 @@ a newer entry if a lesson changes.
   from 4, 1 update), the sweep log's two unrelated persistence-bump `snr_movements` entries, and a direct
   parse check on all six touched data files (items, state, source_ledger, sources, candidates, held, the
   last unchanged). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h gap, unfiltered full source list (2026-11-30, second)
+
+- 2026-11-30-D: The entire 64-entry harvested queue (dominated by SpaceX/Tesla merger wire rewrites,
+  SpaceX/Iran Starlink dispute follow-ups, and Starmind FCC-approval reaction posts) was already fully
+  captured by existing items; nothing in it needed a new item or even an update attach, since the
+  merger and Iran items already carried every fact the new wire pickups repeated. The only genuinely new
+  candidate came from a discovery-pass search on the queue's own top story (SpaceX's USSF-380 launch
+  mentioned only in passing by Bluesky launch-watchers): Falcon 9 booster B1082 flew its 27th mission,
+  extending its own fleet-leading reuse record (set at 26 flights on 2026-10-27) for a classified Space
+  Force Space Data Network payload from Vandenberg. Two independent trade/mainstream sources
+  (Spaceflight Now, KEYT) both stated the exact flight count independently, a clean corroboration.
+- 2026-11-30-E: A discovery-pass hit, "EOS-X Space raises $120M" (Nov. 6, Madrid, $1.2B valuation), is a
+  scope trap worth remembering: EOS-X is a stratospheric-balloon near-space tourism company (a
+  Space-Perspective-style capsule, not an orbital vehicle), so its funding round is a suborbital-tourism
+  routine event, explicitly out of scope per CLAUDE.md (suborbital tourism qualifies only for first
+  flights and incidents). A big dollar figure and a space-sounding name are not enough; check what the
+  company actually flies before drafting a funding item.
+- 2026-11-30-F: The gate's coarse same-company+category+7-day dedup heuristic flagged the USSF-380 item
+  against TWO unrelated existing SpaceX/launch items in one pass (the Nov. 29 Cygnus NG-25/CRS-25 cargo
+  launch, and the Nov. 24 Amazon/Falcon-9-after-Vulcan-failure item): both needed `dedup_distinct`
+  attestations before the gate accepted it, the same pattern now seen on 2026-11-29-B/G/L. Worth no
+  longer being surprised by this: any SpaceX launch item drafted within 7 days of another SpaceX
+  launch-category item should carry `dedup_distinct` preemptively rather than iterating on rejections.
+- 2026-11-30-G: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (missing the Amazon/
+  Vulcan-failure dedup collision above); merged cleanly on the second attempt ("merged 1 new, 0 updated,
+  0 held"), 1390 items up from 1389. Confirmed via a direct `jq` read of the new item's `snr`/
+  `snr_trace`/`category`/`impact`/`tags` fields (SNR 4, trade base off Spaceflight Now,
+  `corroboration_2plus` from KEYT) and a `jq empty` parse check on all six touched data files (items,
+  state, source_ledger, sources, candidates, held); held and registry-candidates were untouched (no held
+  entries; the item's crossfeed facts list was empty with a note, since a per-booster reuse count isn't a
+  tracked registry field). Signals pass covered 14 of 17 fetchable channels (one substack 403'd,
+  substituted with the same person's main site) and 4 X-handle searches; discovery pass ran a 10-query
+  matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
