@@ -3966,3 +3966,42 @@ a newer entry if a lesson changes.
   were untouched (no held entries; none of the four new items' companies had a registry profile with a
   like-for-like crossfeed metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
+
+## Narrow re-check, ~11.8h gap, unfiltered full source list (2026-12-01, second)
+
+- 2026-12-01-F: A GTC Washington DC news day produced NVIDIA's own first-party-shaped "Kyber Galaxy"
+  space-computing launch (in partnership with SpaceX): the same no-registry-entity-means-no-first_party
+  rule from the 2026-11-29-K Ford case applies to NVIDIA too (no `organizations/nvidia.json`), so the
+  item led on the GlobeNewswire wire copy (via a Manila Times mirror, `wire_pr` tier 4) with
+  `nvidianews.nvidia.com` itself reclassified `trade` for corroboration; finalize correctly wire-rewrite
+  collapsed the NVIDIA Newsroom URL against the GlobeNewswire lead since both carry the identical
+  headline. Separately, two Bloomberg-sourced Nov. 30 scoops picked up by this run's queue (SpaceX/Bloom
+  Energy's 4.3GW/$24B Starbase data-center permit, and SpaceX+Firefly's elimination from Golden Dome's
+  first interceptor-prototype milestone) both had a dozen+ mirrors that EVERY ONE explicitly credited
+  Bloomberg as the original reporter, the same non-independence pattern as 2026-11-28-E/2026-11-30-I;
+  both correctly scored `crawl: "found_none"` despite the mirror count.
+- 2026-12-01-G: Three Payload exclusives (K2 Space's Vanguard Mars 2028 reveal, General Galactic's Ark
+  first-flight test, Lockheed Martin Ventures/In-Q-Tel's Proteus Space investment) each had a dozen
+  "pickups" that were all syndication mirrors or wire re-reports explicitly crediting Payload/SpaceNews;
+  none added independent confirmation, so all three correctly scored `crawl: "found_none"` at their
+  trade-tier base despite the apparent mirror count. The exception: Verra Space's $3M pre-seed (also a
+  Payload exclusive) got genuine independent corroboration from UCL Ventures' own portfolio-news page,
+  one of the round's participating investors, which named additional co-investors (Tiny VC, La Ventura,
+  OPRTRS Club) the Payload piece didn't list; worth remembering a participating investor's own site is a
+  legitimate, independent corroboration leg for small funding rounds that otherwise look single-sourced.
+- 2026-12-01-H: Rotated the signals-pass fetchable-channel budget down to 10 of 17 by skipping the three
+  Bluesky accounts (Caleb Henry, Tim Farrar, Eric Berger) that have now served months-stale cached feeds
+  via `getAuthorFeed` for 6 consecutive sweeps (2026-11-26-J through 2026-11-30-J); treating that as an
+  established dead-weight pattern rather than re-fetching them every run freed budget for a genuine find
+  (Marco Langbroek's real-time Bluesky tracking of a Zhuque-2E rocket-stage uncontrolled reentry, which
+  Belgium's Belspo had warned could hit its territory; it actually came down near the Russia-China
+  border, floored `whitelist`/`observer` and drafted as a `noise`-impact incident since no harm resulted).
+- 2026-12-01-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (one tagline at 146
+  chars over the 140 limit); merged cleanly on the second attempt ("merged 10 new, 3 updated, 0 held"),
+  1409 items up from 1399. Confirmed via a direct `jq` read of all ten new items' `snr`/`category`/
+  `impact` fields and the three updated items' appended `updates` entries (Poland Starlink-arson
+  extradition, Stoke Space's SEC-grown round size, Iran's on-record "lawful spoils" statement), the sweep
+  log's wire-rewrite collapse entry, and a `jq empty`-equivalent parse check on all five touched data
+  files (items, state, source_ledger, sources, candidates); held and registry-candidates were untouched
+  (no held entries; none of the ten new items' companies had a registry profile with a like-for-like
+  crossfeed metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
