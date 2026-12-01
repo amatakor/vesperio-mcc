@@ -17191,3 +17191,162 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   item's grown `sources` (4, up from 2) and `updates` (1, up from 0) arrays. `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
 
+## Narrow re-check, ~6h18m gap, unfiltered full source list (2026-10-31)
+
+- 2026-10-31-A: A near-total-junk ~88-candidate queue (dozens of ISRO NVS-03/GSLV-F18 congratulatory
+  reposts already published 2026-10-30, SpaceX/Tesla-merger stock-reaction spam, scheduled-not-yet-flown
+  USSF-432/iQPS Launch 9 Electron previews) still yielded four new items, three sourced from the queue's
+  own Google News/Ars Technica entries once chased past the headline: SpaceflightNow's own live-coverage
+  page named the night's Starlink Group 15-18 flight the 700th Falcon 9 launch to date (a different
+  mission than nextspaceflight.com's own "Group 15-16 was the 700th" claim three days earlier; trusted
+  the directly-fetched, same-night trade source over a conflicting aggregator note rather than reconcile
+  the two); a NASA RFI (Oct. 29, first-party, SNR 5) seeking commercial proposals to reboost, service, or
+  deorbit Hubble, found via an Ars Technica queue headline that itself 404'd (`r.jina.ai` also hit a dead
+  page) but resolved cleanly via NASA's own science.nasa.gov release plus a ua.news mirror explicitly
+  crediting Ars Technica; and a BofA note (via Investing.com, independently confirmed by a Motley Fool
+  writeup) naming China's Shanghai-plant national-security review as the SpaceX-Tesla merger's specific
+  regulatory mechanism, distinct enough from three other same-week SpaceX-financial items (PhillipCapital,
+  Galloway, ARK Invest) to need three `dedup_distinct` entries rather than one. The fourth, Manastu
+  Space's Rs 22 crore Series A extension (India, green propulsion/debris-avoidance), came entirely from a
+  discovery-pass funding query, not the queue.
+- 2026-10-31-B: A SpacePolicyOnline "$42 billion FY2026 civil space spending" report (Oct. 30, 18:46 UTC,
+  fetched directly with full agency breakdown) was judged out of scope despite being within window and
+  genuinely undrafted: a government-wide topline spanning 19 non-defense agencies (NASA 55%, DOE 18%, DHS,
+  NTIA, ...) is the same generic-budget-document shape as the standing Turkey/India-factsheet exclusion
+  (2026-10-22-C), not a commercial-space event with a named actor or contract. A Shotwell personal stock
+  gift to children's "Trump Accounts" ($270M, 2M+ shares) was excluded under the same personal-
+  philanthropy-is-not-a-corporate-event precedent as Musk's earlier SpaceX-share giveaway (2026-10-19-N);
+  a Mississippi NAACP Clean Air Act ruling against "SpaceXAI" was excluded as an energy-infrastructure/
+  environmental-justice lawsuit about gas turbines, not a space-services regulatory matter; and a Fast
+  Company "SpaceX IPO: Stock listing date nears" Google News hit traced to a May 2026 pre-IPO article
+  recirculated via a dated newsletter campaign parameter months after the company's actual June 12 IPO,
+  the same stale-resurfacing shape as 2026-10-28-G.
+- 2026-10-31-C: The Starlink/Ukraine saga (now 82 sources, 34 updates) absorbed a genuine escalation via
+  a queue-adjacent PBS piece: Zelenskyy's Oct. 28 on-record admission to reporters ("civilians were killed
+  during the shutdown of Starlink/Starshield") is more direct than his prior "real consequences" framing
+  and had not been captured by any of the several same-day-28th sweeps; independently confirmed via a
+  direct Censor.NET fetch (citing Ukrinform) with the exact quote, rather than trusted from the PBS
+  piece's paraphrase alone. The specific "German-developed cruise missiles fell out of the sky" claim tied
+  to the same Oct. 14 Lutsk strike was corroborated against several independently-fetched Ukrainian
+  outlets (Meduza, glavnoe.in.ua) confirming the six-killed death toll, before folding the Starlink-link
+  mechanism into the existing item's narrative.
+- 2026-10-31-D: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on the standing
+  same-company-plus-category dedup heuristic (the NASA Hubble RFI item against the unrelated Oct. 22 NASA
+  Science Competition Model 2.0 procurement-reform item, sharing only company NASA + category
+  procurement); one `dedup_distinct` entry cleared it on the second attempt ("merged 4 new, 1 updated, 0
+  held"). Confirmed via a direct `jq` read of all four new items' `snr`/`impact`/`category`/`kind` fields
+  (1104 items, up from 1100), the updated Starlink/Ukraine item's grown `sources`(82)/`updates`(34)
+  arrays, the `registry-candidates.json` `flag_refresh` entry for `falcon-9.flights_total` (628 to 700),
+  and a `jq empty` parse check across all seven touched data files. `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~7h33m gap, unfiltered full source list (2026-10-31, second)
+
+- 2026-10-31-E: A fully clean zero-new-item sweep: the 114-candidate post-filter
+  queue was almost entirely dozens of ISRO NVS-03/GSLV-F18 congratulatory
+  reposts (the launch itself already published 2026-10-30) and SpaceX/
+  Tesla-merger stock-reaction spam; two queue leads that read as fresh
+  (SpaceX's "80,000 cell sites" Crown Castle story, Caleb Henry/Quilty's
+  launch-shortage figures) both traced to facts already folded into
+  existing items (the Oct. 22 Crown Castle item, the Oct. 22 Falcon 9
+  retirement item's Oct. 30 update) once grepped by company name.
+- 2026-10-31-F: Sequoia partner Shaun Maguire's own bottoms-up SpaceX
+  revenue model ($273.8B 2027, $731.1B 2028, published via an X post
+  linking to a longer piece) was left undrafted despite being a genuinely
+  new, substantive named-voice commentary candidate: the only outlet with
+  the actual figures (Dealroom) 403'd on every WebFetch attempt, the X
+  post itself only linked out (no inline text), and no other directly
+  fetchable outlet carried the specific dollar figures, only WebSearch
+  syntheses. A directly-fetched TeslaNorth piece confirmed Musk's own
+  reply quote about orbital-compute timing, but that fact alone was too
+  thin to carry a standalone item. Worth a same-topic re-check if a
+  mainstream/trade outlet picks up the actual figures with a fetchable
+  page.
+- 2026-10-31-G: A forecast reentry from a 3-month-old existing item
+  (two named Rassvet-3 satellites, No. 17 and No. 23, both forecast to
+  reenter around Oct. 29/Nov. 1 per an Oct. 13 UNN report already in the
+  item) resolved into a genuine enrichment: Defense Express (via two
+  directly-fetched mirrors, United24 Media and Fakti.bg, neither
+  fetchable at the original outlet) confirmed No. 17 actually reentered
+  Oct. 30, while No. 23 reportedly began climbing after nearing reentry
+  around Oct. 20. The existing whitelist lead's own page
+  (russianspaceweb.com/buro1440-2026-0719.html), re-fetched directly,
+  had NOT been updated with the reentry and still predicted No. 23's own
+  decay around Nov. 6, a genuine same-satellite status conflict between
+  sources; presented both reads attributed in the copy rather than
+  picking one, per the standing metric-mismatch-is-annotated-not-punished
+  rule, since this lived in item copy, not a crossfeed fact.
+- 2026-10-31-H: A Texas Tribune follow-up (Oct. 31) on the already-published
+  Oct. 20 Boca Chica State Park sale-denial item added a genuine new
+  thread: the Texas Parks and Wildlife Department is fighting an open-records
+  request for the draft commission agenda itself, and SpaceX's Starbase has
+  separately annexed about 7,100 acres around the park. A same-byline KSAT
+  mirror of the identical Tribune piece was left off the sources list as a
+  wire-shaped rewrite rather than double-counted as independent corroboration.
+- 2026-10-31-I: `bun scripts/finalize-sweep.ts` merged cleanly on the first
+  attempt ("merged 0 new, 2 updated, 0 held"); confirmed via a direct `jq`
+  read of both updated items' `snr`/`sources`/`updates` fields (Rassvet:
+  SNR held at 4, 10 sources, 7 updates; Boca Chica: SNR held at 4, 3
+  sources, 1 update) and the sweep log's `signals`/`discovery` blocks
+  (14-channel signals pass, 10-query discovery matrix). `bun run build`
+  was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h gap, unfiltered full source list (2026-10-31, third)
+
+- 2026-10-31-J: A near-total-junk ~30-candidate queue (dozens of ISRO NVS-03 congratulatory
+  reposts already published 2026-10-30, SpaceX/Tesla-merger stock-reaction spam, Halloween/
+  off-topic filler) yielded one genuine find entirely from a discovery-pass query, not the
+  queue or signals: IN-SPACe's second Technology Adoption Fund round (Rs 67.15 crore across
+  Manastu Space, Inspecity, VyomIC, MumbaiSemi). A new numeric-coincidence trap, the mirror
+  image of the usual stale-resurfacing pattern: Manastu's new Oct 31 TAF grant (Rs 22.08
+  crore, government funding for iodine propulsion) landed one day after and ~$0.08 crore
+  different from its own already-published Oct 30 private Series A extension (Rs 22 crore).
+  Same company, same category, suspiciously similar figure, but two genuinely distinct
+  funding mechanisms (government grant vs. private round) confirmed by cross-checking each
+  source's own stated mechanism rather than assuming the close figures meant one event
+  double-counted; cleared with one `dedup_distinct` entry.
+- 2026-10-31-K: The bare `bsky.app/profile/<handle>` page returned zero post content for
+  every one of 9 handles tried this run (still requires the
+  `public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=15` workaround
+  every time); confirms the bare-page failure is now the permanent default, not something to
+  keep re-testing before falling back.
+- 2026-10-31-L: Caleb Henry/Quilty Space's Oct 31 KeepTrack "150-launch gap through 2030"
+  writeup is the same report already folded into the Oct 22 Falcon 9 retirement item via its
+  Oct 30 update (2026-10-30-I); a second outlet restating an analyst report days later with a
+  fresh-looking headline is not new corroboration, worth checking an existing item's own
+  `updates[]` history before treating a quote/figure as unseen.
+- 2026-10-31-M: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt ("merged
+  1 new, 0 updated, 0 held"); confirmed via a direct read of the new item's `snr`/
+  `snr_trace`/`category`/`impact` fields (SNR 4: mainstream base tier 3 plus a 3-source
+  `corroboration_2plus` bump, 1105 items up from 1104) and the sweep log's `signals`/
+  `discovery` blocks (16-channel signals pass, 8-query discovery matrix, 5 X handles
+  searched). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
+
+## Narrow re-check, ~4.5h gap, unfiltered full source list (2026-10-31, fourth)
+
+- 2026-10-31-N: A Google News "Pentagon inspector general declines to investigate Starlink
+  disruptions in Ukraine" entry (Oct 29, nine senators including Shaheen, via ABC
+  News/Meduza/Washington Examiner, none of the three being wire rewrites of each other) was
+  the only genuine find in a 29-candidate queue otherwise all ISRO NVS-03 reposts,
+  SpaceX/Tesla-merger stock chatter, and an already-fully-covered SpaceX/T-Mobile FCC
+  spectrum filing; folded into the Starlink/Ukraine saga item (now 85 sources, 35 updates)
+  as a no-bump enrichment, confirming the item's mainstream-led lead was already at its
+  non-first-party SNR ceiling of 4.
+- 2026-10-31-O: Nearly drafted a duplicate: Andrew Parsonson's bluesky post naming
+  Astroscale's £15M UK MoD LEDA contract read as fresh, but it was the SAME already-published
+  2026-10-26 item; separately, a search for the Pentagon's CASR "first operational contracts"
+  SDA-award story (surfaced via a Main Engine Cutoff tangent) produced a full set of
+  company names and a $1.37M figure before a company-name grep caught that it too was
+  already published (2026-10-22), this time with MORE quote detail (Trimailo's "living
+  program" line, Galindo's "platinum status" line) than the existing item carries. Worth
+  the reminder to grep `items.json` by company name BEFORE spending search budget
+  building out a draft, not just before writing scoring — a signals-pass lead reading as
+  a scoop is not proof it's undrafted when the underlying contract story has been
+  recirculating across trade outlets for a week.
+- 2026-10-31-P: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt
+  ("merged 0 new, 1 updated, 0 held"); confirmed via a direct `jq` read of the updated
+  item's `snr`/`sources`/`updates` fields (SNR held at 4, 85 sources up from 82, 35
+  updates up from 34) and the sweep log's `signals`/`discovery` blocks (13-channel
+  signals pass, 10-query discovery matrix, 4 X handles searched).
+
