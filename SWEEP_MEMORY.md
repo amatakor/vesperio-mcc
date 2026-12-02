@@ -93,138 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~7h15m gap, unfiltered full source list (2026-11-01)
-
-- 2026-11-01-A: A new no-registry-host instance: ReOrbit's own newsroom (reorbit.space)
-  carries no Australia-specific release at all, so its public sales pitch for a sovereign
-  600-1,000-satellite Starlink alternative (made during a Finnish-government press trip)
-  is only reported via the Sydney Morning Herald/The Age, both of which 403'd/were
-  unfetchable directly (same standing paywalled-mainstream pattern as Reuters/FT/Axios).
-  Two separately-fetched aggregator mirrors (Bytes Europe, Head Topics) with genuinely
-  different headlines (not a title-collapse case) both credited the original SMH/Age
-  piece explicitly; counted as `corroboration_2plus` off an `informal` base per the
-  standing mirror-of-an-unfetched-original rule (2026-10-05-H, 2026-10-25-F), landing an
-  honest SNR 2. No contract or government commitment exists yet, just a company exec's
-  stated interest, so impact landed `noise` despite the concrete 600-1,000-satellite
-  figure.
-- 2026-11-01-B: A Musk X reply ("mass driver on the Moon... petawatt/year... exceed the
-  best case value of Earth's economy," Oct 31, verified verbatim via the syndication
-  endpoint) read as a fresh technical announcement but traced via a notateslaapp.com
-  writeup to Musk's own March 24, 2026 TERAFAB-event unveiling of the identical lunar
-  mass-driver/deep-space-compute-satellite concept; left undrafted as a same-number
-  reiteration (standing 2026-09-06-A rule) rather than new news, resolving the angle
-  2026-10-31-F flagged as possibly worth a re-check once a fetchable trade outlet (here,
-  wccftech, which 404'd on a later direct re-fetch but was captured via WebSearch
-  synthesis plus the syndication-endpoint verbatim quote) picked it up. Bill Ackman's
-  "trillion dollars of capital" reaction to the same Musk thread was sourced only via a
-  secondhand @firesidealpha X account relaying an interview/podcast clip, not Ackman's own
-  account; too thin a chain (speculative reply reacting to recycled speculative musing) to
-  draft as commentary.
-- 2026-11-01-C: An ISRO chief quote ("entire constellation best for full service") in a
-  New Indian Express headline pointed at a genuinely new figure (NVS-04/NVS-05 "advanced
-  stage of realisation," one more satellite planned for a seven-satellite NavIC base
-  layer) per a WebSearch synthesis, but newindianexpress.com itself was unfetchable and a
-  directly-fetched ThePrint piece (the existing item's own lead) did not carry the detail
-  at all; left unpatched per rule 2 (never state a fact from a WebSearch synthesis alone)
-  rather than cite an unfetched page's claim.
-- 2026-11-01-D: A government factsheet-shaped PIB.gov.in "Strengthening India's Space
-  Sovereignty" release (India's $9B space economy, SPADEX, Axiom-4, BAS, IN-SPACe policy
-  recap, no new dateable fact) and a CGTN/China.org.cn piece on a two-launch lunar-orbit-
-  rendezvous architecture unveiled at the 7th Manned Space Symposium (Wang Xiang, Nov 1)
-  were both left undrafted: the former as the standing generic-government-factsheet
-  exclusion (2026-10-22-C/2026-10-31-B), the latter as the standing China-crewed-lunar-
-  program-has-no-named-commercial-prime exclusion (2026-10-25-H) even though this one had
-  a genuinely new architecture detail (Lanyue lander + Mengzhou crewed ship separate
-  launches, lunar-orbit docking, crew transfer for descent).
-- 2026-11-01-E: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt
-  ("merged 1 new, 1 updated, 0 held"); confirmed via a direct `jq` read of the new
-  ReOrbit item's `snr`/`snr_trace`/`category`/`impact` fields (1106 items, up from 1105)
-  and the updated Artemis III/IV item's `snr`/`sources`(5)/`updates`(2) fields (SNR held
-  at 5, official_record ceiling unchanged), plus a `jq empty` parse check across all
-  seven touched data files. `bun run build` was not attempted, per the 2026-09-09
-  CLAUDE.md procedure update.
-
-## Narrow re-check, ~8h20m gap, unfiltered full source list (2026-11-01, second)
-
-- 2026-11-01-F: A Tom's Hardware "USAF successfully tests dropping SpaceX Starfall
-  cargo drop pods from space" queue headline (Nov. 1) and shattered.io/tech-insider.org
-  "Rassvet Satellite Burns Up"/"Russian Starlink Rival Already Lost 2 Satellites"
-  headlines were all stale recirculations of already-published facts (the Oct. 20
-  Starfall/AFRL Rocket Cargo Pacific-splashdown test; the already-fully-updated
-  Rassvet-3 No. 17/No. 23 reentry item), confirmed by matching the exact manifest/
-  figure details rather than drafting from the headline shape alone. A KeepTrack
-  "3 Starlink Satellites Near Reentry This Week" headline literally meant Starlink
-  (STARLINK-3306/1327/1478) plus the Swift telescope, not Rassvet, despite reading
-  at a glance like a Rassvet update given the "Starlink" framing elsewhere in the
-  same queue window; worth checking what satellite a reentry-watch headline actually
-  names before assuming it continues an open non-US-constellation thread.
-- 2026-11-01-G: Benzinga itself 403'd on direct WebFetch, but a Yahoo Finance page
-  explicitly describing itself as republishing "an exclusive Benzinga interview"
-  (with William Webb's SpaceX mobile-network cost estimate) was fetchable directly
-  and classed by the true originating outlet (Benzinga, `trade`) per the standing
-  syndication-attribution pattern; 24/7 Wall St.'s independent write-up of the same
-  estimate's stock-price fallout counted as genuine `corroboration_2plus`.
-- 2026-11-01-H: The same-company-plus-category dedup heuristic fired FOUR ways on a
-  new SpaceX financial-commentary item (an analyst's mobile-network buildout cost
-  estimate) against PhillipCapital's rating upgrade, Scott Galloway's and ARK
-  Invest's Tesla-SpaceX merger commentary, and BofA's merger-risk note, all sharing
-  only company SpaceX + category `financial`; four `dedup_distinct` entries (only
-  three were in the first draft) were needed before the gate passed.
-- 2026-11-01-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt for
-  the missing PhillipCapital `dedup_distinct` entry above; merged cleanly on the
-  second attempt ("merged 1 new, 2 updated, 0 held"). Confirmed via a direct read of
-  the new item's `snr`/`snr_trace`/`category`/`impact` fields (1107 items, up from
-  1106) and both updated items' grown `sources`/`updates` arrays (MDA/IRIS2: 3
-  sources, 1 update; Quantum Space SPAC: 3 sources, no SNR change at the
-  official_record ceiling of 5).
-
-## Narrow re-check, ~5h03m gap, unfiltered full source list (2026-11-01, third)
-
-- 2026-11-01-J: A WebSearch synthesis claiming United's Starlink fleet had grown to
-  "720 aircraft, 1,000 by May 2027" (surfaced chasing an insideflyer.com "temporary
-  lead" headline) did not survive a direct fetch: the article itself states only the
-  already-published 635-aircraft figure, the same $1,500-$7,000 status-match
-  thresholds, and the same Jan. 2028 validity window as the existing Oct. 15 United
-  item; the 720/1,000-by-2027 figures traced to nothing in the actual page text. Left
-  unpatched rather than drafted on the search synthesis's numbers, extending the
-  standing WebSearch-fabricates-figures pattern to an aggregate aircraft count, not
-  just a quote or a date.
-- 2026-11-01-K: A follow-up Teslarati piece on Musk's Oct. 31 "terrestrial compute
-  will be peanuts" orbital-compute reply (verbatim-confirmed via a direct X search)
-  added nothing new once checked against the item it would have enriched: the CFO
-  Bret Johnsen payback-period quote it repeats ("pays for itself in under a year...
-  six months next year") is already in the Oct. 20 Q3-earnings item verbatim, and
-  2026-10-31-F already judged the Musk reply itself too thin for a standalone item.
-  Left undrafted; a trade outlet picking up a thin reply-tweet the next day doesn't
-  change that verdict by itself.
-- 2026-11-01-L: A genuinely new, dateable analyst note (Barclays' Dan Levy upgrading
-  Tesla to Overweight, $450 target from $370, Oct. 26, "a key part of the Tesla bull
-  case") surfaced six days stale via a Motley Fool Google News hit; confirmed via two
-  independent direct fetches (Investing.com, TIKR) before drafting, since cnbc.com
-  (the original) is on the standing unfetchable list. Tripped the same-company-plus-
-  category dedup heuristic SEVEN ways (every other SpaceX `financial` item in the
-  window, including the same-day Galloway commentary item); one miss (the same-day
-  Galloway item) cost a rejected first attempt, confirming the heuristic checks the
-  new item's own dated-event day too, not just the sweep's `now`.
-- 2026-11-01-M: The FCC's own Oct. 30 final text of an unrelated 800 MHz drone order
-  (FCC 26-72) added a footnote (absent from the public draft) naming SpaceX's
-  pending Oct. 9 transfer application for the Grain Management spectrum already
-  covered by the existing Oct. 8 item, found only via DroneXL (a drone-industry trade
-  outlet with no prior classification precedent in this file; treated as `trade`).
-  Folded in as a no-bump `updates[].attach`+`patch` rather than a new item, since it
-  is the same underlying spectrum transaction, just a new procedural data point on
-  its FCC approval status; `crawl: "found_none"` (two searches, no second outlet
-  covering this specific footnote) carried no penalty since the lead item is already
-  at its non-first-party ceiling.
-- 2026-11-01-N: `bun scripts/finalize-sweep.ts` rejected the first draft attempt for
-  missing the same-day Galloway `dedup_distinct` entry above; merged cleanly on the
-  second attempt ("merged 1 new, 1 updated, 0 held"). Confirmed via a direct `jq`
-  read of the new Barclays item's `snr`/`snr_trace`/`category`/`impact`/`kind` fields
-  (1108 items, up from 1107) and the updated Grain/800MHz item's grown `sources` (6,
-  up from 5) and `updates` (2, up from 1) arrays, and the sweep log's `signals`
-  (17 channels checked, 4 X handles)/`discovery` (10 queries) blocks. `bun run build`
-  was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~6h39m gap, unfiltered full source list (2026-11-02)
 
 - 2026-11-02-A: The 2026-10-31-F Shaun Maguire SpaceX revenue-model gap (left undrafted
@@ -4005,3 +3873,51 @@ a newer entry if a lesson changes.
   files (items, state, source_ledger, sources, candidates); held and registry-candidates were untouched
   (no held entries; none of the ten new items' companies had a registry profile with a like-for-like
   crossfeed metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~10h gap, unfiltered full source list (2026-12-02)
+
+- 2026-12-02-A: A near-total-junk ~114-candidate queue (SpaceX/Tesla-merger stock chatter, dozens of
+  analyst reaction pieces to the already-published Nov. 25 FCC Starmind authorization and the Dec. 1
+  NVIDIA Kyber Galaxy reveal) still yielded three genuine finds, none of them from the obvious queue
+  entries: a Chinese launch startup's seed round (Space Origin/BlueStar-1, found via one of the
+  non-US-space Google News hits), Starlink's own largest-disclosed controlled-deorbit action (~1,000
+  satellites, found via a discovery-pass-adjacent search on a BASENOR queue entry most agents would
+  discard on sight as a Tesla-accessories retail blog), and a freshly filed Ukrainian-American FCC
+  petition against SpaceX's 800 MHz spectrum deal (found by searching past the queue's "Musk's push to
+  acquire Starlink Mobile spectrum" Google News redirect, not from the redirect itself). Worth the
+  reminder that a retail/accessories site's "news" blog (BASENOR, TeslaNorth) is still an attributable
+  `informal` source under the SNR model, not an automatic discard, when it directly quotes a company's
+  own statement and a second independent blog corroborates the same facts without crediting the first.
+- 2026-12-02-B: Payload's "FCC OKs SpaceX Data Center Plan" restated the already-published Nov. 25
+  Starmind authorization but added one genuinely new fact the original draft didn't carry: the FCC
+  order's staged deployment deadlines (begin by 2033, 100,000+ satellites by 2035, full constellation by
+  2040). Folded in as a no-bump `updates[].attach` + `patch` rather than left unattached, per the
+  standing "attach for reader value even when the score can't move" rule (2026-11-06-J) extended to a
+  pure PR-rewrite-shaped restatement that still happens to carry one new verbatim figure buried in it.
+- 2026-12-02-C: Confirmed two Dealroom-sourced/adjacent rewrites are NOT independent corroboration: an
+  Astrobase Rs 700 crore (India) piece (Trak.in) explicitly credited TechCrunch's original $75M Series A
+  story by name in an image caption, extending the outlet-credits-another-outlet non-independence check
+  to attribution buried in a caption rather than body text; a BlackSky/NRO EOCL Gen-3 Via Satellite piece
+  was a near-verbatim press-release amplification of BlackSky's own already-published first-party release
+  with no new figures, correctly left unattached (first_party ceiling already hit, no reader value added
+  per the 2026-11-05-E precedent). A $44B SpaceX "Saturn Funding Trust" GPU-leasing financing story
+  (CNBC) was judged out of scope despite the eye-catching figure: the article explicitly states the
+  financing is for terrestrial GPU leases, not Starmind/orbital compute, extending the 2026-11-06-H
+  SpaceX-terrestrial-AI-compute-is-out-of-scope precedent to structured debt financing specifically, not
+  just analyst commentary.
+- 2026-12-02-D: Trump's on-the-record "looking at" China's Pentagon-confirmed space-weapon test, and a
+  Korea Daily "China space and deep-sea weapons" military-superiority piece, were both left out of scope
+  as pure military-capability/ASAT reporting with no stated commercial-space angle (distinct from the
+  Iran/Starlink saga precedents, which clear the bar only once an operator's own on-record statement or a
+  direct government statement about commercial service policy is in the mix).
+- 2026-12-02-E: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 1
+  updated, 0 held"), 1412 items up from 1409. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`snr_trace`/`category`/`impact` fields (Space Origin: SNR 4, trade base plus
+  `corroboration_2plus`; Starlink deorbit: SNR 2, informal base plus `corroboration_2plus`; Ukrainian-
+  American petition: SNR 2, mainstream base minus `corroboration_none`) and the updated FCC Starmind
+  item's grown `sources` (8, up from 7) and `updates` (4, up from 3) arrays, plus four unrelated
+  persistence-bump `snr_movements` entries and a `jq empty` parse check on all seven touched data files
+  (items, state, held, source_ledger, sources, candidates, registry-candidates); held and
+  registry-candidates were untouched (no held entries; none of the three new items' companies had a
+  registry profile with a like-for-like crossfeed metric). `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
