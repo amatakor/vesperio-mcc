@@ -3921,3 +3921,45 @@ a newer entry if a lesson changes.
   registry-candidates were untouched (no held entries; none of the three new items' companies had a
   registry profile with a like-for-like crossfeed metric). `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~1h23m gap, unfiltered full source list (2026-12-02, second)
+
+- 2026-12-02-F: A near-total-junk ~20-candidate queue (SpaceX/Tesla merger P/E stock takes, recirculated
+  NVIDIA Kyber Galaxy and FCC Starmind coverage, generic openPR.com "EO market size" filler, a stale
+  Planet-Berlin-factory Bluesky repost of the already-published Sept. 22 story) yielded nothing directly;
+  both new items came from the signals pass instead. Vivienne Machi's Aviation Week author page (a
+  fetchable signals channel, not an X search) surfaced York Space Systems' ReadyNow turnkey
+  spacecraft/launch-slot inventory program same-day; the underlying Business Wire release 403'd directly
+  but a financialcontent.com "bizwire" mirror carried the full verbatim text, numbers, and quotes. Jonathan
+  McDowell's Bluesky fed a genuinely new fact (Russia ending 60 years of UN Registration Convention
+  compliance for military satellites) that was correctly left out: pure military-transparency/ASAT-adjacent
+  reporting with no stated commercial-space angle, the same test applied to the Trump/China-space-weapon
+  story one sweep earlier (2026-12-02-D).
+- 2026-12-02-G: ESA's own commercialisation.esa.int page, reporting the outcome of a mission ESA funded and
+  ran (Tyvak International's LIDE 5G cubesat demo), classified `first_party` and cleared anti-spoof only
+  after adding "European Space Agency" to the item's `companies` list alongside Terran Orbital: the gate
+  checks a `first_party` domain against the item's OWN listed entities, not just the item's main subject,
+  so a funder/operator partner's first-party domain needs its name in `companies` too, not just prose
+  attribution. Worth remembering as the inverse of the Ford/NVIDIA/York no-registry-profile pattern: here
+  the entity (ESA) DOES have a registry profile and its domain DOES match, the only missing piece was
+  listing it as a company.
+- 2026-12-02-H: A Bloomberg-reported ISRO PSLV "January 2027 return to flight" story (found via the
+  discovery pass's launch-matrix query) was deliberately left undrafted despite being new-ish: every
+  mirror found was either paywalled (Bloomberg, Business Standard, newsbytesapp) or a placeholder-only
+  aggregator page that 403'd or returned no real body text, so no source could support new verbatim facts
+  beyond what the existing Nov. 12 PSLV ground-test and Nov. 24 HAL-L&T industry-built-PSLV items already
+  carry (both already state a Q1-2027/early-2027 target). Treated thin/unfetchable mirrors of a paywalled
+  original as insufficient grounds for even a no-bump `updates[].attach`, rather than attaching a source
+  whose exact wording couldn't be verified.
+- 2026-12-02-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (`draft.coverage` used a
+  tag, "connectivity", instead of a category); merged cleanly on the second attempt ("merged 2 new, 1
+  updated, 0 held"), 1414 items up from 1412. Confirmed via a direct `jq` read of both new items' `snr`/
+  `snr_trace`/`category`/`impact` fields (Tyvak LIDE: SNR 4, trade base off SpaceNews plus
+  `corroboration_2plus` from ESA's first-party page; York ReadyNow: SNR 4, `wire_pr` base off the
+  Business Wire mirror, no further lift despite Aviation Week corroboration since wire_pr's ceiling is 4)
+  and the updated Vermilion Parish item's grown `sources` (5, up from 4) and `updates` (2, up from 1)
+  arrays, plus a `jq empty` parse check on all six touched data files (items, state, held, source_ledger,
+  sources, candidates); held and registry-candidates were untouched (no held entries; neither new item's
+  companies, Terran Orbital or York Space Systems, had a registry profile with a like-for-like crossfeed
+  metric; ESA's profile has no like-for-like field either). `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
