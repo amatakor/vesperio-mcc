@@ -3963,3 +3963,48 @@ a newer entry if a lesson changes.
   companies, Terran Orbital or York Space Systems, had a registry profile with a like-for-like crossfeed
   metric; ESA's profile has no like-for-like field either). `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~11.8h gap, unfiltered full source list (2026-12-02, third)
+
+- 2026-12-02-J: A WebSearch-surfaced "Isar Aerospace ΣYNDEO-3 ESA IOD/IOV contract" lead (returned by a
+  plain "Europe ESA space launch contract December 2026" discovery query) traced via a dedicated follow-up
+  search to a December 1, 2025 contract-signing announcement, a full year stale; the FlightGlobal headline
+  in the same result set ("Isar Aerospace to develop heavy-lift launch vehicle") was actually about the
+  already-published Nov. 30 Spectrum Super Heavy reveal, a reminder that one discovery query's result list
+  can silently mix two unrelated Isar stories under similarly-styled headlines. Left undrafted on the stale
+  date alone.
+- 2026-12-02-K: A paywalled SpaceNews piece ("Chinese experimental satellites demonstrate close formation
+  in Starlink-heavy orbit," Andrew Jones byline, Dec. 2) could not be drafted: the only content beyond the
+  headline came from WebSearch's own synthesis, which repeated the identical "two Shiyan satellites...
+  several weeks...150 Starlink satellites" sentence verbatim across three separate queries, and no
+  independently-fetchable mirror or china-in-space.com write-up turned up despite a targeted
+  orbitalradar.com conjunction-data chase (which did confirm a real SHIYAN-33/STARLINK-5712 close approach,
+  but at 3.41 km on Sept. 24, not a formation-flying claim). Left undrafted per the standing
+  never-draft-from-synthesis-of-an-unfetched-page rule; worth a direct SpaceNews re-fetch once the
+  paywall/rate-limit clears, since the underlying story (a genuine incident/geopolitical angle) looks real.
+- 2026-12-02-L: A Reuters wire story (AZSPACE's Haidian-1 commercial-space-station-prototype launch, "Shi Bu
+  and Liz Lee" byline) was syndicated verbatim across a dozen local-radio-affiliate sites (wtaq.com,
+  duke.fm, kfgo.com, wtbx.com) all sharing the identical headline "Chinese firm AZSPACE launches commercial
+  space-station prototype"; used one readable mirror as the lead (`mainstream`) rather than stacking any of
+  the others as corroboration, with Launch Library's own aggregator record as the genuine second source.
+  mlq.ai 403'd on direct fetch for a deeper backgrounder; shattered.io and everythingspace.online (both
+  thin aggregator "launch report" sites, no prior classification precedent in this file) independently
+  confirmed the same facts but were left out of `scoring.sources` since the Reuters mirror plus Launch
+  Library already supported the item cleanly.
+- 2026-12-02-M: A SpaceX GPU-financing-adjacent "SpaceX pays $20 million to Vermilion Parish" BASENOR queue
+  lead traced to the already-known August PILOT upfront payment actually being disbursed; a direct
+  TeslaNorth fetch corrected an earlier WebSearch synthesis's wrong date (Dec. 1) and vague recipient list,
+  giving the real Nov. 24 disbursement date and exact per-recipient figures (Police Jury $8.79M, school
+  board $7.81M, sheriff's office $1.94M, three smaller recipients unspecified). Worth the general reminder
+  that a WebSearch synthesis of a numbers-heavy local story is worth a direct re-fetch even when the
+  underlying gist checks out, since it can still get the date and the breakdown wrong.
+- 2026-12-02-N: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on one tagline at 149
+  chars (Portugal/Santa Maria); merged cleanly on the second attempt ("merged 10 new, 1 updated, 0 held"),
+  1424 items up from 1414. Confirmed via a direct `jq` read of all ten new items' `snr`/`category`/`impact`
+  fields (Planet/Exolaunch: SNR 5 first-party ceiling; the other nine: SNR 4 off `corroboration_2plus`; PSN
+  Indonesia and UK/Rassvet sanctions both landed `major` on the stated-value/market-access test) and the
+  Starbase Louisiana item's grown `sources` (21) and `updates` (13) arrays, plus a `jq empty` parse check on
+  all six touched data files (items, state, held, source_ledger, sources, candidates); held and
+  registry-candidates were untouched (no held entries; none of the ten items' companies had a registry
+  profile with a like-for-like crossfeed metric). `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
