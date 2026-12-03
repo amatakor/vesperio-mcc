@@ -3912,3 +3912,55 @@ a newer entry if a lesson changes.
   the five items' companies had a registry profile with a like-for-like crossfeed metric this run, though
   Thales Alenia Space and Terran Orbital both have profiles with no crossfeed-eligible field stated in their
   articles). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~12.2h gap, unfiltered full source list (2026-12-03, second; retry of a prior failed run)
+
+- 2026-12-03-E: A near-total-junk ~150-candidate queue (dozens more SpaceX/Tesla merger stock-reaction
+  pickups, SpaceX orbital-data-center chatter, launch-watcher Bluesky bot reposts) still yielded four
+  genuine finds, all via WebSearch past the queue's headlines rather than the queue itself: Amazon's own
+  `aboutamazon.com` release of a 120-launch New Glenn contract with Blue Origin (SNR 5, first-party ceiling,
+  widely corroborated by Ars Technica/GeekWire/Bloomberg, impact `major` on the actor's-largest-to-date test
+  even with no dollar figure stated); Bureau 1440's third Rassvet batch, found via a Militarnyi Bluesky
+  repost and confirmed on NBC News, a day after the UK's Dec. 2 sanctions on the same company (routine
+  megaconstellation batch, `noise`); ICEYE's sovereign Gen5 SAR pitch to Spain's Ministry of Defence via a
+  Spanish trade outlet (Infodefensa), single-sourced at `crawl: found_none`, SNR 2; and Aalyria's own
+  Business-Wire-announced Tightbeam laser-link record, which turned out to be genuinely double-sourced
+  (`wire_pr` base 4 via a financialcontent.com bizwire mirror, Business Wire itself unfetchable, plus an
+  independently-quoted Payload exclusive with a different executive and different framing), landing SNR 4.
+- 2026-12-03-F: Several leads traced to stale or out-of-scope material and were correctly left undrafted
+  after a direct fetch, worth remembering as a batch of distinct trap types: an EIB Bluesky post recapping
+  the Aerospacelab/Ectro Charleroi megafactory was a pure restate of the already-published Nov. 24 item
+  (which already covered the Nov. 30 Ectro rebrand); a Germany €6.7bn military-space-budget story (lasers,
+  jamming, ASAT weapons, a GISMO inspector-satellite constellation) was judged primarily ASAT/weapons
+  reporting with no named commercial contractor on the record, extending the 2026-12-02-D China/Pentagon
+  ASAT precedent even though it nominally includes a sovereign reconnaissance constellation; a SpaceX FAA
+  filing claiming 10,000 launches/reentries a year by 2035 was a five-week-old (Oct. 26) comment resurfacing
+  via a blog recap, not fresh news; and an Australian Bluesky post about a "landmark space treaty" clearing
+  the way for a SpaceX Top End launch/recovery hub traced via the `r.jina.ai` proxy to a 2024-vintage
+  Technology Safeguards Agreement story, not anything from this week. Two ISRO "PM Modi congratulates ISRO
+  on NVS-03/GSLV-F18" Google News queue entries were confirmed stale: that launch was already published
+  2026-10-30.
+- 2026-12-03-G: Treated an AT&T FCC filing opposing SpaceX's Grain 800 MHz spectrum deal (via Light Reading,
+  "stalking horse" and nationwide-buildout-risk arguments, found via a Google News redirect plus a direct
+  WebSearch once the redirect itself rendered as a bare "Google News" shell) as a no-new-item update to the
+  existing Dec. 1 Ukrainian-American-groups petition item rather than a separate item, since both are
+  opposition filings in the same FCC proceeding against the same pending acquisition; set
+  `bump: "corroboration_2plus"` to reverse the item's existing `corroboration_none` penalty (SNR 2 to 3),
+  on the judgment that a second independent filer's opposition to the same pending deal counts as
+  corroboration of the story's substance even though the two filers argue different grounds. Separately,
+  Andrew Parsonson's own same-day European Spaceflight piece (ESA's provisional €9bn crew-launch-capability
+  estimate, a possible second Ariane 6 pad, a €260M/€100M funding-redirect breakdown ahead of the Dec. 15
+  Rome ministerial) was folded into the existing Oct. 5 "ESA outlines 10-year, 10 billion euro" item as a
+  no-bump `updates[].attach` (already at its non-first-party SNR ceiling of 4) rather than a new item, since
+  both describe the same program heading to the same Dec. 15 decision point, 59 days apart -- worth noting
+  the literal 7/30-day dedup windows don't cleanly cover a slow-moving institutional program story like this
+  one, and "same decision point, same program" was treated as the operative test instead.
+- 2026-12-03-H: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new, 2
+  updated, 0 held"), 1433 items up from 1429. Confirmed via a direct `jq` read of all four new items'
+  `snr`/`category`/`impact` fields and both updated items' grown `sources`/`updates` arrays (ESA crew plan:
+  4 sources, 1 update; Ukrainian-American FCC petition: 2 sources, 1 update, SNR 2 to 3) plus the sweep log's
+  `snr_movements` entry, and a `jq empty` parse check on all six touched data files (items, state,
+  source_ledger, sources, candidates, held; held was untouched, no held entries this run). Only 3 html-only
+  sources were due for direct fetch this run (Planet Labs, BlackSky, EUSPA procurement per
+  `fetch-list.ts`); all three fetched clean with no new on-scope stories. `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
