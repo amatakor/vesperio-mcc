@@ -3892,3 +3892,43 @@ a newer entry if a lesson changes.
   sources) and the Boca Chica State Park item's grown `updates` array (now 4 entries) reflecting SpaceX's
   formal 1,200-acre offer and the Dec. 11 closed-door briefing. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4.3h gap, unfiltered full source list (2026-12-04, second)
+
+- 2026-12-04-G: A near-total-junk ~70-candidate queue (dozens more SpaceX/Tesla merger stock-reaction
+  pickups, CGTN non-space lifestyle/firefighting-drone pieces, Federal Register airworthiness directives
+  and fishing-permit notices, stale Bluesky launch-schedule bots and jokes) yielded two genuine new items
+  via WebSearch past the queue's thin headlines: Starlink's own on-record statement that it has cleared
+  all of India's security requirements for its Unified License and is now awaiting spectrum allocation
+  (Free Press Journal lead, Telangana Today wire-rewrite corroboration, SNR 4); and a Payload exclusive on
+  ESA's small (200,000 euro each) Orbit Fab UK / deltaVision contracts to study European in-orbit
+  refueling depots ahead of the 2028 ministerial (single-sourced, `crawl: found_none`, SNR 2). A CGTN
+  state-media piece on China's Kuaizhou-11/AZSPACE DEAR-6/DEAR-11 launch (already published Dec. 2 off a
+  Reuters/WTAQ lead) added one new fact, the vehicle's eighth-flight count, folded in as a no-bump attach
+  rather than a new item.
+- 2026-12-04-H: Two single-outlet "wins a contract" leads turned out to be the SAME program reaching a
+  later stage, not new procurements: Hanwha Systems' 335-billion-won ($254.7M) SAR-constellation contract
+  (Korea JoongAng Daily, through Nov. 2031) is the finalized signed value for the Oct. 30 item's 368.5B-won
+  winning BID, a bid-to-signature gap worth attaching but not a new item; and ISRO's Dec. 3-4
+  "NVS-03 now fully operational" announcements (Jitendra Singh quote via Open Magazine) are the completed
+  in-orbit-testing follow-up to the same satellite's Oct. 30 launch item, which had already reported
+  "minimum operational configuration" on launch day. Both folded in as no-bump `updates[].attach`; worth
+  the general reminder that a "X wins Y contract" headline a month after an already-published award is
+  worth checking for a bid-value-vs-signed-value or launch-vs-operational distinction before treating it as
+  new. A Reuters wire story ("Russia expands its rival satellite network to Starlink, with an eye on
+  Ukraine") was confirmed to be the exact same NBC News-sourced story already published as the Dec. 3
+  Bureau 1440 Rassvet third-batch item (identical NBC URL); left untouched, no new fact.
+- 2026-12-04-I: A $50 billion SpaceX "Colossus 3" terrestrial AI data center in Willcox, Arizona (Arizona AG
+  Kris Mayes town hall, hundreds of residents, demands for written guarantees) was left out of scope,
+  extending the standing SpaceX-terrestrial-AI-compute precedent (2026-11-06-H) to a data-center siting
+  fight with no orbital/satellite angle at all. Likewise, "OpenAI reverses Cursor cutoff after new deal
+  with SpaceX" is purely about SpaceX's $60bn Cursor (AI coding tool) acquisition and OpenAI model access
+  inside Grok Build; no space-industry angle, left out.
+- 2026-12-04-J: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 4
+  updated, 0 held"), 1438 items up from 1436. Confirmed via a direct read of both new items' `snr`/
+  `category`/`impact` fields (Starlink India: SNR 4, mainstream base plus `corroboration_2plus`; ESA
+  refueling study: SNR 2, trade base minus `corroboration_none`) and all four updated items' grown
+  `sources`/`updates` arrays, plus a `jq empty` parse check on all five touched data files (items, state,
+  source_ledger, sources, candidates); held and registry-candidates were untouched (no held entries;
+  neither new item's companies had a registry profile with a like-for-like crossfeed metric this run).
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
