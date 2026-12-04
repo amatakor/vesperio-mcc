@@ -17616,3 +17616,127 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   entry for `electron.flights_total` (96 to 99). `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
 
+## Narrow re-check, ~3.6h gap, unfiltered full source list (2026-11-03)
+
+- 2026-11-03-A: A near-total-junk 15-candidate post-filter queue (SpaceX/Boost Mobile mirror
+  pickups, a China lunar-architecture repost already judged out of scope, routine FAA launch-
+  schedule Bluesky posts) still yielded three genuine finds by chasing the Boost Mobile cluster
+  and an xSearch hit past their headlines: AT&T and AST SpaceMobile's first terrestrial-to-
+  satellite cellular handoff (announced Nov. 2, dated on the actual Oct. 21 test per the
+  predates-window convention; att.com 403'd and AST's own ast-science.com didn't carry it, so a
+  financialcontent.com Business Wire mirror led at `wire_pr`, with broadbandbreakfast.com's
+  independently-written piece, different quote/byline, as genuine trade corroboration); Boost
+  Mobile founder Peter Adderton's on-X "pivot, and pivot FAST" call for AST SpaceMobile, plus Tim
+  Farrar's competing read that SpaceX's real target is EchoStar's DISH Wireless network, both
+  relayed via one StockTwits-authored piece (mirrored verbatim across Yahoo Finance/TradingView/
+  Stocktwits/Asianet, so no independent second source existed despite the mirror count) -- drafted
+  as `kind: "commentary"` at an honest informal-base SNR 1, not folded into the existing Boost
+  Mobile/EchoStar talks item, since it is a third-party reaction to that story, not new sourcing
+  of it; and ESA DG Aschbacher's UAE/Gulf-partnership trip (found via an xSearch WebSearch on
+  Weeden's handle, not the queue), which traced to a single Reuters wire piece (byline Florence
+  Loeve) syndicated under an identical headline across a dozen mirrors -- finalize's title-collapse
+  correctly merged the two attached mirrors into one `wire_rewrite` unit, landing a correctly thin
+  SNR 2 (mainstream base 3, `corroboration_none` -1) despite the mirror count.
+- 2026-11-03-B: The new commentary item tripped the standing same-company-plus-category dedup
+  heuristic FIVE ways on first submit (the Boost Mobile/EchoStar talks item itself, ARK Invest,
+  BofA, William Webb, and Maguire's SpaceX revenue model all share company SpaceX + category
+  `financial`), and TWO more were missing from the first draft (Galloway's and Barclays' Tesla-
+  SpaceX merger commentary/upgrade, also company SpaceX + category `financial`) -- seven
+  `dedup_distinct` entries total were needed before the gate passed, confirming a commentary item
+  about an already-crowded company+category combination can collide with more existing items than
+  a typical event item in the same window.
+- 2026-11-03-C: A Nov. 2 evertiq.com "Airbus awarded contract for two additional Galileo
+  satellites" discovery-pass hit recycled the already-published Oct. 27 ESA/Airbus/Thales
+  four-satellite G2 order under a new dateline; caught because the evertiq piece's own
+  atc-network.com citation was byte-identical to a URL already in that item's `sources` array --
+  worth checking a "new" contract headline's own cited links against an existing item's sources
+  list directly, not just the company/figure shape, when the figure (two satellites) is a clean
+  subset of an already-known total (four).
+- 2026-11-03-D: `bun scripts/finalize-sweep.ts` rejected the first draft attempt for the two
+  missing Galloway/Barclays `dedup_distinct` entries above; merged cleanly on the second attempt
+  ("merged 3 new, 1 updated, 0 held"). Confirmed via a direct `jq` read of all three new items'
+  `snr`/`snr_trace`/`category`/`impact` fields (1122 items, up from 1119), the United Starlink-
+  fleet item's grown `sources` (6, up from 5) and `updates` (3, up from 2) arrays (671 aircraft,
+  up from 661, SNR unchanged at 4), the sweep log's `corroboration_collapses` entry (Aschbacher
+  item, Free Malaysia Today/Al-Monitor Reuters-wire collapse), and the `registry-candidates.json`
+  `flag_refresh` confirmation entry for `ast-spacemobile.sats_launched_total` (13, unchanged). A
+  `jq empty` parse check passed on all seven touched data files (items, state, held, source_ledger,
+  sources, candidates, registry-candidates). `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
+
+## Narrow re-check, ~9h gap, unfiltered full source list (2026-11-03, second)
+
+- 2026-11-03-E: `signalsPass.checked` entries must exactly match a `signals-context` fetchable
+  entry's `url` field, not a derived fetch URL: using Andrew Parsonson's substack `rss` value
+  (`https://europeanspaceflight.substack.com/feed`) instead of its `url`
+  (`https://europeanspaceflight.substack.com`) got the whole draft rejected
+  ("not a fetchable whitelisted signal channel"), even though the feed URL is what was actually
+  fetched. List the catalogue URL, not the endpoint used to read it.
+- 2026-11-03-F: NASASpaceflight.com 403'd on direct WebFetch for a specific article (Isaacman on
+  Hubble/Swift) exactly as it has before for other pages; the `r.jina.ai/<url>` proxy (per
+  2026-11-02-A) again returned clean, directly-fetched verbatim quotes, confirming this is a
+  reliable first fallback for a 403 (not just an empty-placeholder "Document" shell) before writing
+  a source off as unfetchable this run.
+- 2026-11-03-G: UNITED24 Media's "secret Rassvet-4 upgrade" piece and a same-day en.defence-ua.com
+  (Defense Express) piece on the identical ITU-filing story are NOT independent corroboration:
+  UNITED24's own article credits Defense Express's analysis as its source. Treated as one source
+  (Defense Express led, UNITED24 in `secondary_urls` only), extending the "outlet explicitly credits
+  another outlet as its source" non-independence check beyond wire-rewrites to analysis pieces.
+- 2026-11-03-H: A near-total-junk queue (dozens of SpaceX/Boost Mobile stock-speculation Google News
+  pickups, all already absorbed into existing items per 2026-11-02-E/2026-11-03-A/B) still yielded
+  seven genuine new items by chasing Payload/SpaceNews/wire items past the queue and running the
+  full discovery matrix cold (all 8 queries surfaced only already-published or stale-dated stories:
+  Meteor 2-7 breakup, Galileo G2, Starcloud, Stoke Space, Starfish Space funding, Leonardo Space
+  Guardian). Two Google-News-sourced items (Leonardo's "Space Guardian" EO constellation bluesky
+  recap, a KeepTrack Vikram-1 retrospective, a Rediff NavIC "new lease of life" piece) traced to
+  announcements from March 2025 and the already-published Jul 18/Oct 30 items respectively once
+  checked for an actual new dateline; a bluesky recap restating an old fact with no new hook is not
+  a fresh candidate even when it surfaces today.
+- 2026-11-03-I: Judged a SpaceX stock-gift-to-Trump-Accounts item (Shotwell donating 2M+ shares,
+  widely covered Nov 2) out of scope despite fitting "financial events of tracked companies" on a
+  narrow reading: the story is about a philanthropic/political distribution program, not a
+  funding round, M&A, bankruptcy, or anything that changes SpaceX's capital structure or a
+  commercial director's plans. Left undrafted; flag for Florian if that line is drawn wrong, since
+  it was widely covered and SpaceX stock is nominally a tracked-company asset.
+- 2026-11-03-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt three times in a
+  row (a 157-char and then a 141-char tagline over the 140 limit on two different items; a missing
+  `dedup_distinct` against an unrelated NASA+incident item, Roscosmos's Zvezda closure, sharing only
+  company NASA and category incident with the new Swift reentry item); merged cleanly on the fourth
+  attempt ("merged 7 new, 2 updated, 0 held"). Confirmed via a direct `jq` read of all seven new
+  items' `snr`/`category`/`impact` fields (1129 items, up from 1122) and the two updated items'
+  grown `sources` arrays (Iridium/FCC item: 4, up from 2; Hubble RFI item: 3, up from 2). A
+  `jq empty` parse check passed on all seven touched data files. `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~2.4h gap, unfiltered full source list (2026-11-03, third)
+
+- 2026-11-03-K: A near-total-junk queue (dozens of SpaceX/Tesla-merger and Boost Mobile stock-
+  reaction pickups, all already absorbed per 2026-11-02-E/2026-11-03-A/B/H) still yielded three
+  genuine finds: Simera Sense and Spacemanic's dual-use CubeSat camera/bus/deployer collaboration
+  (SpaceNews, single-sourced after a real corroboration search, `crawl: "found_none"`, landing SNR
+  2); EarthDaily and Panama's Geosolutions Consulting partnering to resell EarthDaily imagery across
+  six Central American countries (first-party on earthdaily.com, no pickup found anywhere else, but
+  `found_none` costs a direct-source lead nothing, so it stood at base-tier SNR 5); and CAS Space's
+  Lijian-2 Y2 flying its second mission and first megaconstellation batch (18 more Qianfan/Spacesail
+  satellites, 276 total), led on a Xinhua wire mirror (arabtimesonline.com) with CGTN's own near-
+  identical-titled writeup as a second source, per the standing routine-megaconstellation-batches-
+  always-publish rule (noise). A 24/7 Wall St. stock-reaction piece on the same-day Intuitive
+  Machines FALCON-RADAR item (already published in the prior 14:57 UTC sweep) independently
+  confirmed the contract as fact rather than just restating the press release, worth a no-bump
+  `updates[].attach` + explicit `bump: "corroboration_2plus"` that correctly reversed the item's
+  existing `corroboration_none` penalty (SNR 3 to 4, modifiers are additive and the two types don't
+  collide). Separately judged a SpaceX/T-Mobile "fires back" TheStreet piece, a Sequoia/Maguire
+  "Amazon Google Microsoft are jokes" Benzinga pickup, and an Ars Technica Argo Space profile feature
+  all out as non-new: the first two were later-wave pickups of quotes already verbatim in existing
+  items (Oct. 30 FCC spectrum update, Oct. 30/Nov. 2 Maguire revenue-model item), and the Argo Space
+  piece wrapped up three already-past milestones (July demo, September ispace contract, 2027 Chiron
+  plans) with no new dateable announcement, not matching the news-item schema's one-event shape.
+- 2026-11-03-L: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt ("merged 3 new,
+  1 updated, 0 held"). Confirmed via a direct `jq` read of all three new items' `snr`/`category`/
+  `impact` fields (1132 items, up from 1129: Simera/Spacemanic SNR 2 noise product, EarthDaily/
+  Geosolutions SNR 5 notable partnership, Lijian-2/Qianfan SNR 4 noise launch), the updated FALCON-
+  RADAR item's grown `sources` (2, up from 1) and SNR move (3 to 4), and the
+  `registry-candidates.json` `flag_refresh` entry for `qianfan.sats_launched_total` (276, up from
+  239). A `jq empty` parse check passed on all seven touched data files. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
