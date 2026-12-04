@@ -3932,3 +3932,45 @@ a newer entry if a lesson changes.
   source_ledger, sources, candidates); held and registry-candidates were untouched (no held entries;
   neither new item's companies had a registry profile with a like-for-like crossfeed metric this run).
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~7.2h gap, unfiltered full source list (2026-12-04, third)
+
+- 2026-12-04-K: A near-total-junk 128-candidate queue (overwhelmingly Tesla/SpaceX merger stock-reaction
+  churn and already-published Qualcomm/Starmind/India pickups) still yielded four finds, three of them only
+  via WebSearch past the queue's thin headlines. One trap caught before drafting: an FAA space-launch-notice
+  Bluesky repost and a Google News redirect both described SpaceX's NROL-132 Falcon 9 at Vandenberg as if
+  already flown, but the FAA window itself (PRIMARY: 12/04 2002Z-2345Z) was still hours in the future
+  relative to `now` in the sweep-context briefing (17:18Z); left undrafted rather than publish a launch that
+  had not yet happened. Always check a launch candidate's stated window against the briefing's `now`
+  timestamp before treating "SpaceX launches X" queue language as a completed event.
+- 2026-12-04-L: Cross-source payload-count conflict on the MDA CHORUS mission: SpaceQ's own account called
+  the second CHORUS satellite "ICEYE-built X-band," which on its own read could imply CHORUS is just 2
+  satellites total, while Space.com/Spaceflight Now independently stated 2 MDA CHORUS satellites + 2 separate
+  ICEYE-owned SAR satellites + 1 SEOPS mystery payload (5 total). Resolved by going back to MDA's own
+  September first-party press release (CHORUS = "two new spacecraft, one X-band, one C-band," i.e. the X-band
+  unit is ICEYE-manufactured FOR MDA) plus a direct Spaceflight Now fetch that explicitly separated "MDA
+  satellites (2, one X-band built by ICEYE)" from "ICEYE payloads (2, listed by SpaceX as ICEYE-1 and
+  ICEYE-2)": the apparent contradiction was actually two true, non-conflicting facts (ICEYE as subcontractor
+  on MDA's satellite vs. ICEYE's own separate satellites on the same rocket) that a single summarized source
+  phrased ambiguously. Worth the general lesson: when two direct-fetched trade sources seem to disagree on a
+  satellite count, check whether a third source's more granular breakdown reconciles them as compatible facts
+  phrased differently, before treating it as a genuine same-metric contradiction needing a dispute flag.
+- 2026-12-04-M: A Mexican regulatory story (Semarnat/Profepa drafting a SpaceX debris-cleanup protocol,
+  surfaced only via a single terse Bluesky repost of a bne IntelliNews teaser) needed a direct fetch of the
+  original Spanish-language regional outlet (El Imparcial) plus an independent English-language Xinhua wire
+  account to get a verbatim, attributable quote (Profepa chief Mariana Boy) and the triggering Nov. 13
+  Starship Flight 15 debris-wash-up detail; WebSearch's own synthesis of the story was accurate here but thin
+  on attribution, confirming the standing direct-fetch-over-synthesis practice earns real detail even on
+  foreign-language stories when a working translation-capable fetch is available. Drafted as a new item
+  (not an update) against the three-week-old debris-washup item, since government regulatory response is a
+  different fact/event than the debris discovery itself despite sharing company SpaceX.
+- 2026-12-04-N: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (three same-company-plus-
+  category dedup collisions: Hisdesat/ICEYE's Spain procurement item against the existing ICEYE Gen5 SAR
+  pitch-to-Spain item, and the Mexico/SpaceX regulatory item against both the FCC Starmind authorization and
+  the Starlink India clearance items, purely on shared company + category + 7-day window); merged cleanly on
+  the second attempt with `dedup_distinct` entries on each ("merged 4 new, 0 updated, 0 held"), 1442 items up
+  from 1438. Confirmed via a direct read of all four new items' `snr`/`snr_trace`/`category`/`impact` fields
+  and the sweep log's `added`/`coverage`/`signals`/`discovery` blocks. Signals pass covered 13 of 17
+  fetchable channels (rotating out the three months-stale bluesky accounts plus the europeanspaceflight
+  substack duplicate, per the standing 2026-11-26-J pattern); discovery pass ran a 9-query matrix. `bun run
+  build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
