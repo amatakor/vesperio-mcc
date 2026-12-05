@@ -3983,3 +3983,29 @@ a newer entry if a lesson changes.
   and new `updates` entry, plus a parse check on all seven touched data files (items, held, state,
   source_ledger, sources, candidates, registry-candidates). `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~1h gap, unfiltered full source list (2026-12-05, fourth)
+
+- 2026-12-05-Q: An 18-candidate queue (mostly SpaceX/Tesla merger stock chatter and terrestrial AI/GPU-compute
+  pieces, all out of scope per the standing 2026-11-06-H precedent) still yielded one genuine find chased past
+  a Bluesky repost's thin headline: SpaceX's first-ever barge move of Starship-class hardware (Super Heavy
+  Booster 24) from Starbase toward Kennedy Space Center LC-39A, confirmed via a direct BASENOR fetch (informal
+  tier) plus Tim Dodd's (Everyday Astronaut, whitelisted) X post retrieved verbatim via the syndication
+  endpoint, floored `whitelist`/`observer` even though the lead source was an unrelated informal blog, not the
+  whitelisted person's own post. A second, same-whitelisted-person Felix Schlang post (Dec. 3, "not quite ready
+  yet") was correctly excluded as predating the actual Dec. 4 roll once its syndication timestamp was checked,
+  extending the standing check-the-timestamp-before-citing discipline (2026-12-04-K/2026-12-05-H) specifically
+  to signals X posts, not just FAA/Launch Library windows.
+- 2026-12-05-R: The discovery pass's Japan query surfaced a genuinely new, independent find outside the queue
+  entirely: JAXA's Dec. 1 announcement of a Feb. 1, 2027 maiden-launch date for its long-delayed Epsilon S
+  rocket (FlightGlobal lead, Nikkei Asia corroboration), dated on the announcement date per the predates-window
+  convention. No registry profile exists for JAXA's Epsilon line, so the crossfeed block was empty with a note
+  rather than left off.
+- 2026-12-05-S: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 0 updated, 0
+  held"), 1455 items up from 1453. Confirmed via a direct `jq` read of both new items' `snr`/`category`/
+  `impact` fields (both SNR 4) and a parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates); held and registry-candidates were untouched (no
+  held entries; neither item's company, SpaceX or JAXA, had a registry profile with a like-for-like crossfeed
+  metric this run). Signals pass covered 11 of 17 fetchable channels, rotating out the three months-stale
+  bluesky accounts plus duplicate-person legs; discovery pass ran an 8-query matrix. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
