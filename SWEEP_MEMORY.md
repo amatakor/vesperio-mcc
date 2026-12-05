@@ -3933,3 +3933,53 @@ a newer entry if a lesson changes.
   rotating out the three months-stale Bluesky accounts plus duplicate-person legs; no X handles searched,
   budget went entirely to fetchable channels. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
+
+## Narrow re-check, ~10.5h gap, unfiltered full source list (2026-12-05, third)
+
+- 2026-12-05-L: Self-caught process bug, the 2026-07-05-J pattern recurring: the first draft's `signalsPass.note`
+  and `summary` text described an Avio/IRIDE no-bump enrichment (Andrew Parsonson's Bluesky post on completed
+  satellite integration) as already folded in, but the draft's own `updates` array never actually included it.
+  finalize-sweep has no cross-check between a draft's prose and its actual newItems/updates arrays, so this
+  slipped through the first merge; caught on a post-merge reread and fixed with a second, correction-only
+  finalize-sweep call that attached the missed source. Before running finalize-sweep, diff every claim made in
+  `summary`/`signalsPass.note`/`discoveryPass.note` against what the draft's `newItems`/`updates` arrays
+  actually contain, every time, not just when something feels off.
+- 2026-12-05-M: A near-total-junk ~93-candidate queue (Federal Register OMB/NOAA/FAA notices, SpaceX/Tesla
+  merger stock-reaction Google News spam, off-topic Futurism/BBC/CGTN pieces, bot-shaped Bluesky "spacex
+  launch" search hits) yielded zero candidates of its own; both new items came from the reliable legs instead.
+  The signals pass's Andrew Jones/Bluesky and Xinhua direct fetch surfaced China's first Tianwen-2 asteroid
+  sample (Kamo'oalewa), a genuine dated science-category program event (CLAUDE.md's sample-return clause);
+  Xinhua classed `mainstream` per the 2026-07-13 Tianwen-2 arrival-item precedent, not `official_record`,
+  keeping the state-media-fact-of-record distinction consistent two sweeps apart. The discovery pass's Europe
+  query surfaced a genuine commentary item (Creotech CEO Grzegorz Brona calling SpaceX a launch "gatekeeper"
+  for Europe, via Euronews): every one of the dozen syndicated mirrors found on a corroboration search
+  (Yahoo Canada, Newswav, inkl, beloud, kantan.news) carried the identical Euronews headline/text verbatim,
+  confirmed `crawl: "found_none"` rather than credited as independent pickup despite the mirror count.
+- 2026-12-05-N: SpaceX's Nvidia GPU financing saga (tracked since 2026-10-06, grown $40B to $44B through five
+  updates) picked up a formally LARGER, newly-signed master lease (up to $51.3 billion, per SpaceX's own Dec. 4
+  SEC 8-K) distinct from the Nov. 21 "final, upsized" $44B pricing; used the upgrade path to switch the item's
+  `source_url` to the SEC 8-K itself (official_record, first-party-tier) rather than treat it as a brand-new
+  item, since it is the same ongoing SpaceX/Apollo/Nvidia financing story this site has consistently tracked as
+  in-scope despite the chips going to terrestrial data centers (unlike the 2026-12-02-C "Saturn Funding Trust"
+  CNBC piece, ruled out of scope as a seemingly separate story; the two were never reconciled and may be the
+  same underlying vehicle under different names, flag for Florian if that needs sorting out). Separately, the
+  Vermilion Parish Sheriff's Office's own new transparency page (`vermilionsheriff.gov/transparency/spacex-pilot`,
+  official_record) gave a clean, government-sourced breakdown of the Starbase Louisiana PILOT payment splits and
+  confirmed the $25M Base PILOT due Dec. 31 had not yet landed as of Dec. 3; worth remembering as a reliable
+  go-to source for future updates on that saga instead of re-deriving splits from press coverage.
+- 2026-12-05-O: `russianspaceweb.com`'s bare homepage fetch returned garbled/non-current dates ("March 3," "50
+  years ago") rather than a clean recent-posts list, unlike Anatoly Zak's Bluesky feed which gave clean,
+  correctly-dated posts; when checking his freshness for the signals pass, prefer the Bluesky `getAuthorFeed`
+  leg over the bare homepage fetch.
+- 2026-12-05-P: `bun scripts/finalize-sweep.ts` merged cleanly on the second attempt after fixing one
+  `explainer.for_who: null` (must be a string or omitted, never null) in the first draft ("merged 2 new, 4
+  updated, 0 held"), then a third, correction-only finalize-sweep call (see 2026-12-05-L) added the missed
+  Avio/IRIDE attach ("merged 0 new, 1 updated, 0 held"), 1453 items up from 1451. A correction-only draft with
+  zero `discoveryPass.queries` was rejected (the gate requires at least 6 regardless of whether queries were
+  genuinely already run earlier in the same sweep); resubmitting the same already-run query list satisfied it.
+  Confirmed via a direct `jq` read of both new items' `snr`/`category`/`impact`/`kind` fields, the GPU-financing
+  item's switched `source_url` and grown `sources` (18, up from 17), the Starbase Louisiana item's grown
+  `sources` (22, up from 21) and `updates` (14, up from 13), and the Avio item's grown `sources` (2, up from 1)
+  and new `updates` entry, plus a parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates). `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
