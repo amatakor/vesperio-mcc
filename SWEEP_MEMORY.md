@@ -3881,3 +3881,55 @@ a newer entry if a lesson changes.
   items' companies had a registry profile with a like-for-like crossfeed metric, confirmed via a direct
   registry directory listing for Andoya Spaceport and NASA, neither of which carries a field this run's facts
   touched). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~3.6h gap, unfiltered full source list (2026-12-05, second)
+
+- 2026-12-05-F: A near-total-junk 31-candidate queue (SpaceX/Tesla merger stock chatter, a wall of bot/joke
+  Bluesky "spacex launch" search hits including affiliate-link spam and a satirical "China tested a space
+  weapon on Alderaan" NewsThump piece, already-published NVS-03/Mexico-debris/MDA-CHORUS recaps) still
+  yielded three genuine finds, none from the queue's own headlines: a Blue Origin New Glenn GS2 first hotfire
+  at NASA's Stennis B-2 stand (NASASpaceflight lead, Blue Origin's own X post as informal corroboration since
+  x.com never matches blueorigin.com's registry domain per the standing anti-spoof precedent); Spain's
+  Hoyo de Manzanares site win for an IRIS2 ground gateway (chased from a Google-News-shell redirect that
+  rendered blank, resolved via WebSearch to Infodefensa/Tech Times, dated on the actual Nov. 30 announcement
+  per the predates-window convention); and a new Chinese commercial lunar-lander startup, Tuoyu Lanyue,
+  whose prototype-assembly reveal traced through several Chinese financial portals (10jqka, 36kr, 163.com,
+  sina.cn) all explicitly crediting one Beijing Business Today original, correctly scored `crawl: "found_none"`
+  despite the mirror count (same credits-the-original-outlet non-independence pattern as 2026-11-28-E and
+  peers, now seen on a Chinese-language story).
+- 2026-12-05-G: A Google News "FCC gives SpaceX approval to send 1 million data-center satellites" redirect
+  and a "SpaceX to launch 32 European satellites from California this weekend" redirect both rendered as
+  bare Google News shells on direct WebFetch (the standing pattern); WebSearch past the headlines resolved
+  the first to the already-published Nov. 25 Starmind FCC authorization (folded in CBS News's new critic
+  voices, AAS's Roohi Dalal on asteroid-detection risk and Columbia's David Sandalow's "more satellites than
+  stars" line, plus BCG's $30B/GW cost estimate, as a no-bump copy update) and the second to Eutelsat's
+  OneWeb-21 renewal launch, scheduled for Dec. 6, still in the future relative to this sweep's `now` and
+  correctly left undrafted rather than reported as having happened.
+- 2026-12-05-H: Checked a Falcon 9/NROL-53 Launch Library queue entry directly against its own `net`/window
+  fields (Dec. 10, still days out) before treating it as flown, extending the 2026-12-04-K
+  check-the-window-against-`now` discipline from an FAA Bluesky repost to a Launch Library aggregator entry
+  too.
+- 2026-12-05-I: A Tesla shareholder-meeting quote (board chair Robyn Denholm: "we have not yet reached an
+  agreement, and we cannot guarantee that we will" on the SpaceX merger, Dec. 3) surfaced via a Bluesky
+  "spacex launch" search hit two days after the fact; folded into the existing Oct. 20 special-committees
+  item as a no-bump copy update (TechCrunch lead, Yahoo Finance corroboration) rather than a new item, since
+  it is the same ongoing merger-committee story tempering the Nov. 30 WSJ "deal by year-end" report.
+- 2026-12-05-J: The New Glenn GS2 hotfire item tripped the standing same-company-plus-category dedup
+  heuristic against an unrelated Nov. 29 SpaceX/Cygnus NG-25 cargo-launch item purely because both items
+  listed "NASA" in `companies` (as a test-stand/mission partner, not the story's subject) alongside category
+  `launch`; a third `dedup_distinct` entry (beyond the two Blue-Origin-specific ones) cleared it, worth
+  remembering the heuristic can fire on a secondary/partner company shared between two otherwise unrelated
+  launch items, not just the story's lead actor.
+- 2026-12-05-K: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the NASA-shared-company
+  dedup collision above) and a second attempt for an `updates[].attach` source entry missing its required
+  `via` field even though it was the item's own newly-added fact, not corroboration of an existing claim;
+  merged cleanly on the third attempt ("merged 3 new, 2 updated, 0 held"), 1451 items up from 1448. Confirmed
+  via a direct `jq` read of all three new items' `snr`/`category`/`impact` fields (Blue Origin GS2: SNR 4,
+  trade base plus informal corroboration; Spain/IRIS2: SNR 4, trade base plus mainstream corroboration;
+  Tuoyu Lanyue: SNR 2, mainstream base minus `corroboration_none`) and both updated items' grown
+  `sources`/`updates` arrays, plus a `jq empty` parse check on all seven touched data files (items, state,
+  source_ledger, sources, candidates, held, registry-candidates; held and registry-candidates were
+  untouched, no held entries or crossfeed facts this run). Signals pass covered 10 of 17 fetchable channels,
+  rotating out the three months-stale Bluesky accounts plus duplicate-person legs; no X handles searched,
+  budget went entirely to fetchable channels. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
