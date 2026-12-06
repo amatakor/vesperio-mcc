@@ -1,7 +1,7 @@
 {
   "$comment": "HARVEST queue for the news sweep (not the registry crossfeed queue, which is src/data/registry-candidates.json). Machine-written by scripts/harvest.ts (deterministic, pre-agent). The sweep agent reads this queue first; raw_excerpt is verbatim feed text and is the only legal basis for quoted numbers besides a direct fetch of the source page. mode: deep = escalated sweep after consecutive zero-add runs; see prompts/update-items.md.",
-  "generated_at": "2026-12-06T00:34:36.136Z",
-  "window_start": "2026-12-03T17:25:42.573Z",
+  "generated_at": "2026-12-06T05:16:22.546Z",
+  "window_start": "2026-12-04T00:52:14.946Z",
   "mode": "normal",
   "health": [
     {
@@ -15,10 +15,10 @@
     {
       "source_name": "BlackSky IR",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-02T12:00:00.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Vantor (ex-Maxar Intelligence)",
@@ -54,18 +54,18 @@
     },
     {
       "source_name": "JAXA / MHI",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 20,
-      "newest_entry": "2026-12-03T05:00:00.000Z",
-      "detail": "20 entries"
+      "ok": false,
+      "http_status": 403,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 403"
     },
     {
       "source_name": "Launch Library 2 (TheSpaceDevs)",
       "ok": true,
       "http_status": 200,
       "entry_count": 10,
-      "newest_entry": "2026-12-05T22:57:29.000Z",
+      "newest_entry": "2026-12-06T00:39:20.000Z",
       "detail": "10 entries"
     },
     {
@@ -247,10 +247,10 @@
     {
       "source_name": "SpaceflightNow",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-05T18:44:12.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Via Satellite",
@@ -263,17 +263,17 @@
     {
       "source_name": "SpacePolicyOnline",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-05T03:05:15.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Space.com",
       "ok": true,
       "http_status": 200,
       "entry_count": 50,
-      "newest_entry": "2026-12-05T15:50:33.000Z",
+      "newest_entry": "2026-12-06T02:37:57.000Z",
       "detail": "50 entries"
     },
     {
@@ -321,7 +321,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-05T23:08:17.000Z",
+      "newest_entry": "2026-12-06T04:43:06.000Z",
       "detail": "100 entries"
     },
     {
@@ -361,7 +361,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 42,
-      "newest_entry": "2026-12-05T22:37:56.000Z",
+      "newest_entry": "2026-12-06T00:49:54.000Z",
       "detail": "42 entries"
     },
     {
@@ -377,7 +377,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 25,
-      "newest_entry": "2026-12-06T00:30:00.245Z",
+      "newest_entry": "2026-12-06T04:32:26.442Z",
       "detail": "25 entries"
     },
     {
@@ -385,16 +385,16 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 25,
-      "newest_entry": "2026-12-05T23:30:41.045Z",
+      "newest_entry": "2026-12-06T04:15:22.343Z",
       "detail": "25 entries"
     },
     {
       "source_name": "Bluesky search: earth observation satellite",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 25,
-      "newest_entry": "2026-12-05T13:30:55.245Z",
-      "detail": "25 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Signals YouTube: Eric Berger",
@@ -595,6 +595,276 @@
       "consumed": true
     },
     {
+      "id": "818f30ce73c9eee8",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUmVQc2h5QlBsc215b0swSW5EeXNDTElfQ05fZXZOdXMtNXgycGFrSFVPTHFBeFJ1R1htcHBIdkNvOFFuYnFjQkgtUk5fTEtoUDNYOU5SMm5SX1ZRLXhhckpDNFNyWGlQX1MzRlVUWkV2U3BjQV9BWGlfdEJ2a3YtWk1xTGxmdDhIdnlPYUxyOEJCd2UtQ0JZVmg0YmRxeUx2T1dJY1gwU21qUFNkR0ZVQmJnUVJBXy0yZnZyeFNmR2N5bk9PNW96X2xR?oc=5",
+      "title": "SpaceX completes Starship upper stage's static fire test, Flight 17 Booster moves towards Florida - Starlust.org",
+      "published_at": "2026-12-06T04:43:06.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOUmVQc2h5QlBsc215b0swSW5EeXNDTElfQ05fZXZOdXMtNXgycGFrSFVPTHFBeFJ1R1htcHBIdkNvOFFuYnFjQkgtUk5fTEtoUDNYOU5SMm5SX1ZRLXhhckpDNFNyWGlQX1MzRlVUWkV2U3BjQV9BWGlfdEJ2a3YtWk1xTGxmdDhIdnlPYUxyOEJCd2UtQ0JZVmg0YmRxeUx2T1dJY1gwU21qUFNkR0ZVQmJnUVJBXy0yZnZyeFNmR2N5bk9PNW96X2xR?oc=5\" target=\"_blank\">SpaceX completes Starship upper stage's static fire test, Flight 17 Booster moves towards Florida</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Starlust.org</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "c3e3e7315710472a",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/aipulse-synestesia.bsky.social/post/3n3xygdsc5f2x",
+      "title": "@aipulse-synestesia.bsky.social on Bluesky",
+      "published_at": "2026-12-06T04:32:26.442Z",
+      "raw_excerpt": "🤖 SpaceX to boost compute capacity with Nvidia GPUs SpaceX can pack 72 Rubin GPUs into an orbital rack. Keeping them working is the harder bet. Nvidia’s Kyber Galaxy also holds 32 Vera CPUs and is expected to launch with SpaceX next... #HardwareChips #EnergyCompute #NVIDIA #AI #AIPulse",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "dcc165a98a636f72",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQckRVVEh0d3YxNlctSDZDVWF3VU9ieUNKd25kVXR2OXNjTVZReHdaVUVmQWJ0Z3ZkSkRHRks2THZBRUhESTZLWWhjRU1uVkx1QV9sRXVleFBfblhLWGdteXFYMWJ4RDNSSnhCSUNHdlZYalN0a29OWG5JZGlmakFKRnViQ0V2RnlFQXdfdmV1UHk4OWc0YUo2ZEROSUp2YmF0SGRwVGFUbFZfWXZrSzliWWUtdl92QQ?oc=5",
+      "title": "SpaceX launches mission to expand US intelligence satellite network - Anadolu Ajansı",
+      "published_at": "2026-12-06T04:22:09.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQckRVVEh0d3YxNlctSDZDVWF3VU9ieUNKd25kVXR2OXNjTVZReHdaVUVmQWJ0Z3ZkSkRHRks2THZBRUhESTZLWWhjRU1uVkx1QV9sRXVleFBfblhLWGdteXFYMWJ4RDNSSnhCSUNHdlZYalN0a29OWG5JZGlmakFKRnViQ0V2RnlFQXdfdmV1UHk4OWc0YUo2ZEROSUp2YmF0SGRwVGFUbFZfWXZrSzliWWUtdl92QQ?oc=5\" target=\"_blank\">SpaceX launches mission to expand US intelligence satellite network</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "82d9eb956d065708",
+      "source_name": "Bluesky search: satellite constellation",
+      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n3xxhtltg32a",
+      "title": "@astronomybot.bsky.social on Bluesky",
+      "published_at": "2026-12-06T04:15:22.343Z",
+      "raw_excerpt": "... SFB, CA, USA Orbit: Polar Orbit Mission A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 15...",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "a58f73fb90d5ad0f",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n3xxhtk4lr2b",
+      "title": "@astronomybot.bsky.social on Bluesky",
+      "published_at": "2026-12-06T04:15:22.342Z",
+      "raw_excerpt": "Rocket Launch Falcon 9 Block 5 | OneWeb 21 On 2026-12-31 at 00:00:00 UTC | 24 days, 19 hours, 44 mins By SpaceX Status: Current date is a placeholder or rough estimation based on unreliable or interpreted sources. Rocket: Falcon 9 Block 5 Launch pad: Space Launch Complex 4E, located at Vandenberg...",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "6f86b237f927e502",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10YkpndEdWX19FTTFjMG9uV1NqS3JZcmw1VDRyVC1EYVRwSTZib1lqQWhBbXlGUkp2VDZ1ajNsRG5iNG9TQ3dSMGtIUDV0QWZCODNKZGV3WUdxSWQ4MW1acUhB?oc=5",
+      "title": "LIFTOFF! SpaceX launches NROL-132 national security mission, nails Falcon 9 booster landing - Starlust.org",
+      "published_at": "2026-12-06T04:12:48.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE10YkpndEdWX19FTTFjMG9uV1NqS3JZcmw1VDRyVC1EYVRwSTZib1lqQWhBbXlGUkp2VDZ1ajNsRG5iNG9TQ3dSMGtIUDV0QWZCODNKZGV3WUdxSWQ4MW1acUhB?oc=5\" target=\"_blank\">LIFTOFF! SpaceX launches NROL-132 national security mission, nails Falcon 9 booster landing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Starlust.org</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "cc8339b5d06a7f87",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/nasa-images-bot.bsky.social/post/3n3xutlznxm2v",
+      "title": "@nasa-images-bot.bsky.social on Bluesky",
+      "published_at": "2026-12-06T03:28:15.849Z",
+      "raw_excerpt": "NASA's CRS NG-25 Launch https://images.nasa.gov/details/KSC-20261129-PH-NRG01_0001",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "a05735f0548b8d9d",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/greatmatrix.bsky.social/post/3n3xubwjmrj2a",
+      "title": "@greatmatrix.bsky.social on Bluesky",
+      "published_at": "2026-12-06T03:18:23.345Z",
+      "raw_excerpt": "SpaceX just put classified US spy satellites in orbit on a booster that has now launched and landed 21 times. NROL-132, out of Vandenberg. The same rocket has hauled Starlink 15 times and carried NASA's SPHEREx. Barely made news. That's the story. The payload is secret. The doctrine isn't.",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "d57a9e6b3c65997a",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaC1kaDQzc0t5TWVidU1aVFh4QXRhdDRDMGlGT2xUZDR6elN1d1J0cU9IUk9uNndrRFA1T0VOanlMNkI1NkZhektCZmgyQkhoaVh5N3Q1SmRjcTl1N2lRUDZteXo4SkEyQk8weEoxQUJZSG9samVYOTVNR0lTcmd4Nmhnaw?oc=5",
+      "title": "Starlink Mobile: 546 Licenses Rattle AT&T, Verizon - shattered.io",
+      "published_at": "2026-12-06T03:14:01.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOaC1kaDQzc0t5TWVidU1aVFh4QXRhdDRDMGlGT2xUZDR6elN1d1J0cU9IUk9uNndrRFA1T0VOanlMNkI1NkZhektCZmgyQkhoaVh5N3Q1SmRjcTl1N2lRUDZteXo4SkEyQk8weEoxQUJZSG9samVYOTVNR0lTcmd4Nmhnaw?oc=5\" target=\"_blank\">Starlink Mobile: 546 Licenses Rattle AT&T, Verizon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "f77d1e3166fe6ac1",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByYVZRRF8zZFRwdE4zUnJJeS1UNHVEaFQ3NTJPTUtyR2lCQVR4eGVpbTFxNXhVQW94MmNua0xmSm9fT0EwOUNKQm5Yc0JyamZ5eGRWYkRPcmRZWW1RZ0lHNjJhNWwwOTBzQk1OZ0lUZWtaU0VDQVE?oc=5",
+      "title": "SpaceX's Shotwell Says Skilled Trades Now Out-Earn Entry-Level Engineers as US Labor Gap Widens - BigGo Finance",
+      "published_at": "2026-12-06T03:05:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFByYVZRRF8zZFRwdE4zUnJJeS1UNHVEaFQ3NTJPTUtyR2lCQVR4eGVpbTFxNXhVQW94MmNua0xmSm9fT0EwOUNKQm5Yc0JyamZ5eGRWYkRPcmRZWW1RZ0lHNjJhNWwwOTBzQk1OZ0lUZWtaU0VDQVE?oc=5\" target=\"_blank\">SpaceX's Shotwell Says Skilled Trades Now Out-Earn Entry-Level Engineers as US Labor Gap Widens</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "ac6c6b83d0d23185",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/warosintfella.bsky.social/post/3n3xseunhsz2k",
+      "title": "@warosintfella.bsky.social on Bluesky",
+      "published_at": "2026-12-06T02:44:14.565Z",
+      "raw_excerpt": "NROL-132 represents the 16th launch dedicated to the NRO's \"proliferated architecture\" and serves as the fifth NROL mission of 2026. These satellites, developed by SpaceX and Northrop Grumman, are designed to increase coverage, responsiveness, and resilience for U.S.",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "1edac5938a98869c",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekNkcXUwTVl2RDZrWDlBdGJsTlpDdWFRajNGMDhnZXdPY0RyZlQ1YjVTQk0tQXJRQnBLMTdiN1BKMW1UT2p6Q21rQ0lTTzE3bnlONE5sbV83bGI5U3JYVkllaTlSM0ZWYmpKTWRPU0ZRUkYxZmtoZEhzQkxaM3lHd1lReE5NbGhLTmxXajFUNUpQMzg?oc=5",
+      "title": "SpaceX Gatekeeper: 95% of Europe Launches on Falcon 9 - shattered.io",
+      "published_at": "2026-12-06T02:41:21.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQekNkcXUwTVl2RDZrWDlBdGJsTlpDdWFRajNGMDhnZXdPY0RyZlQ1YjVTQk0tQXJRQnBLMTdiN1BKMW1UT2p6Q21rQ0lTTzE3bnlONE5sbV83bGI5U3JYVkllaTlSM0ZWYmpKTWRPU0ZRUkYxZmtoZEhzQkxaM3lHd1lReE5NbGhLTmxXajFUNUpQMzg?oc=5\" target=\"_blank\">SpaceX Gatekeeper: 95% of Europe Launches on Falcon 9</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "4b0898c285c5b877",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORk1lYXVGS0t6U1FFeVhHaEhXSi1ic1MxZ2xWeTlTOFZlQ19jTlNMeGVFZExtYjRGS2VabDV3ZHJpRGVWbEYyamM1Vl9oSU84b0NRcjJVeEU2akN4ZTJBQXdBX0hsanZXRjcxcHI0X3dRRE5uVVJWQWhockg4ckYzdlg1MzNpdzZPOWNVemZieUItTm5CVTBUSFU4ajVMckg2Q2hnX0xhSXBmMHpFck1zN3E4MTN2QXNzaWU1dEFKS3dQMExINEh5Z0hvSmtLRGZkN25UbkFHN3I3YThiOWQ5OTk0MlY5d3RfZEZJLVZmQnpBZVZz?oc=5",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos) - Space",
+      "published_at": "2026-12-06T02:41:02.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxORk1lYXVGS0t6U1FFeVhHaEhXSi1ic1MxZ2xWeTlTOFZlQ19jTlNMeGVFZExtYjRGS2VabDV3ZHJpRGVWbEYyamM1Vl9oSU84b0NRcjJVeEU2akN4ZTJBQXdBX0hsanZXRjcxcHI0X3dRRE5uVVJWQWhockg4ckYzdlg1MzNpdzZPOWNVemZieUItTm5CVTBUSFU4ajVMckg2Q2hnX0xhSXBmMHpFck1zN3E4MTN2QXNzaWU1dEFKS3dQMExINEh5Z0hvSmtLRGZkN25UbkFHN3I3YThiOWQ5OTk0MlY5d3RfZEZJLVZmQnpBZVZz?oc=5\" target=\"_blank\">SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Space</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "a04daf9d9aa513de",
+      "source_name": "Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "published_at": "2026-12-06T02:37:57.000Z",
+      "raw_excerpt": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office (NRO) today (Dec. 5). A Falcon 9 rocket lifted off from Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base in California today at 4 p.m. EST (2100 GMT; 1 p.m. local California time), carrying the NROL-132 mission skyward. The mission will further expand the NRO's growing constellation of reconnaissance satellites in low Earth orbit , designed to provide more frequent surveillance of various locations around the globe. The Falcon 9's first stage rests on the deck of a SpaceX drone ship shortly after launching the NROL-132 mission from California on Dec. 5, 2026. (Image credit: SpaceX) Approximately 2.5 minutes after liftoff, the Falcon 9's first stage separated from the rocket's upper stage, which continued toward orbit with its classified payload. The booster landed on SpaceX 's droneship \"Of Course I Still Love You\" in the Pacific Ocean about six minutes later. It was the 21st liftoff and landing for this booster, designated B1088. It previously launched NROL-126, Transporter-12, NASA's SPHEREx mission, NROL-57, USSF-366 and 15 Starlink satellite-internet missions. NROL-132 was the 16th launch dedicated to the NRO's \"proliferated architecture\" and the fifth NROL mission of 2026. The proliferated architecture satellites, developed by SpaceX and Northrop Grumman, are designed to increase the coverage, responsiveness and resilience of U.S. space-based intelligence operations. The NRO began deploying the constellation in May 2024 with NROL-146, and most recently added to the network with the launch of NROL-136 on Nov. 22 . The NRO has not disclosed the number of satellites aboard NROL-132 or details about their onboard technologies.",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "481cff2b1098ef40",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1ZjbUxRaWl0M05iVVZUdXFvaUdPb3Y2MUYzejJaOTd1SE55OWpOWDlPY1QwUEpjc2hiUmZxVFk0RjFiUFpjVGdvNDJkeG1OaE14bGVkS0NLWjNMWDFJRWJib3NIY3RUU1VOVUxMWmtYYnh6YUxMVFZCRVJVM3dsRWNtTktWc0dVVDlTT2FHUjRhejA?oc=5",
+      "title": "Tesla-SpaceX Merger Talks: 2 Committees, 0 Deals Signed - shattered.io",
+      "published_at": "2026-12-06T02:09:40.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1ZjbUxRaWl0M05iVVZUdXFvaUdPb3Y2MUYzejJaOTd1SE55OWpOWDlPY1QwUEpjc2hiUmZxVFk0RjFiUFpjVGdvNDJkeG1OaE14bGVkS0NLWjNMWDFJRWJib3NIY3RUU1VOVUxMWmtYYnh6YUxMVFZCRVJVM3dsRWNtTktWc0dVVDlTT2FHUjRhejA?oc=5\" target=\"_blank\">Tesla-SpaceX Merger Talks: 2 Committees, 0 Deals Signed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "1888ad08cff290c7",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHp5R2hfNjR1akkyNkZNeUVweUdPaC1yd3c2YU9mMFRiWFpXODFQU2hkLVZOaFVhdFAxUGpWN0lEaUhNMmFjSjZlOW9FUmlDeFNhbW9SZWlrd2JqUkdiV2ZsXzF3UnV4b2dTUExJV1BnYlRmeWlsVVBTZEU0dU5XMVNxTXdaSEhjNEJrMENDSnNtZWNnNVEzXw?oc=5",
+      "title": "SpaceX AI1 vs Direct to Cell: 6 Satellites Since 2024 - shattered.io",
+      "published_at": "2026-12-06T02:03:56.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHp5R2hfNjR1akkyNkZNeUVweUdPaC1yd3c2YU9mMFRiWFpXODFQU2hkLVZOaFVhdFAxUGpWN0lEaUhNMmFjSjZlOW9FUmlDeFNhbW9SZWlrd2JqUkdiV2ZsXzF3UnV4b2dTUExJV1BnYlRmeWlsVVBTZEU0dU5XMVNxTXdaSEhjNEJrMENDSnNtZWNnNVEzXw?oc=5\" target=\"_blank\">SpaceX AI1 vs Direct to Cell: 6 Satellites Since 2024</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "82898756c72a0ce1",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzdZOFFqeWpncGNwQnNYQnF6ZV9NZjV6X2U3YzNQOGtJeDJLY3M0ZG5TSFZpOEJ1WkViUVJsc3c4WFdUaU5TMWt4NXVReklKWXJ5ekJ2dmgxMjFydS1rR1BfRWJiZW5aajBVX01sZFdkNE42N3ZrYy1OcG00UEVmSVhIYkNTUy1acTd0T01jQ1hJaGJfRXc0dE44Uk05RGRPejJSZjhB?oc=5",
+      "title": "Barclays Sees Musk at 56% of Votes in Tesla-SpaceX Deal - shattered.io",
+      "published_at": "2026-12-06T02:03:56.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzdZOFFqeWpncGNwQnNYQnF6ZV9NZjV6X2U3YzNQOGtJeDJLY3M0ZG5TSFZpOEJ1WkViUVJsc3c4WFdUaU5TMWt4NXVReklKWXJ5ekJ2dmgxMjFydS1rR1BfRWJiZW5aajBVX01sZFdkNE42N3ZrYy1OcG00UEVmSVhIYkNTUy1acTd0T01jQ1hJaGJfRXc0dE44Uk05RGRPejJSZjhB?oc=5\" target=\"_blank\">Barclays Sees Musk at 56% of Votes in Tesla-SpaceX Deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "1d8330e9cfe59c39",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/techradar.com.web.brid.gy/post/3n3xpwi7bqa52",
+      "title": "@techradar.com.web.brid.gy on Bluesky",
+      "published_at": "2026-12-06T02:00:34.848Z",
+      "raw_excerpt": "",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "3b697896276a279b",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/bestdealssnews.bsky.social/post/3n3xpuqyad223",
+      "title": "@bestdealssnews.bsky.social on Bluesky",
+      "published_at": "2026-12-06T01:59:26.142Z",
+      "raw_excerpt": "Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit Follow us Add us as a preferred source on Google Newsletter Subscribe to our newsletter Kyber Galaxy, Nvidia's 72-GPU system, is being prepared for a trip into orbit SpaceX will carry Nvidia's compact AI computing system into low…",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "b2c6c5bf753a8da5",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2p2YkJxcFhTNlFJYUFzd3loOEx6eEdsdTdlVE5Yc3g2bUJlNzA0NFVadkVDWlFwczhOMWdwWS1MU2V1NGlYb1Z4ZV82WWF2UDdZYW5BeGluN2FlcFFaRGszN1VORzBpREVoMHctQnBlNFMxa2hVTkxHQ1BINGxvY2p4WmFYS3ROU0VhY0h6SWxaamdpQTRpVWxrMnI0Y2gyMWc?oc=5",
+      "title": "SpaceX Completes Starship Launch Tower at LC-39A - TalkOfTitusville.com",
+      "published_at": "2026-12-06T01:50:37.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2p2YkJxcFhTNlFJYUFzd3loOEx6eEdsdTdlVE5Yc3g2bUJlNzA0NFVadkVDWlFwczhOMWdwWS1MU2V1NGlYb1Z4ZV82WWF2UDdZYW5BeGluN2FlcFFaRGszN1VORzBpREVoMHctQnBlNFMxa2hVTkxHQ1BINGxvY2p4WmFYS3ROU0VhY0h6SWxaamdpQTRpVWxrMnI0Y2gyMWc?oc=5\" target=\"_blank\">SpaceX Completes Starship Launch Tower at LC-39A</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TalkOfTitusville.com</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "55995bb621cb3794",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/neitherhell.bsky.social/post/3n3xot55hjk2k",
+      "title": "@neitherhell.bsky.social on Bluesky",
+      "published_at": "2026-12-06T01:40:38.043Z",
+      "raw_excerpt": "So lemme get this straight, just so I'm understanding right. SpaceX and Nvidia want to develop an AI datacenter the size of a 747, and launch a MILLION of these things in five years from 2035 to 2040, so about 500 launches a DAY???? And someone approved this????",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "b95cba36de0be2e2",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN09hSm5abldvVTVNMXRiSHBkTElqcDNuVHp4ZEdWUkpuV1JYNUpheDY3NEdGWHhOUXVFTDN2X2djVFlfX3VOcFM5ZkIxc3lFR2tVS1FiRnBZRDlxc3FOWGJYR0NPaENKS1BaLWhOdFVwUnZyR1pLQjhoeHVKZ0FUT3FSaWhtcGhjLUZwcVBqcFEtc0h0VnRB?oc=5",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says - Yahoo Finance",
+      "published_at": "2026-12-06T01:30:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPN09hSm5abldvVTVNMXRiSHBkTElqcDNuVHp4ZEdWUkpuV1JYNUpheDY3NEdGWHhOUXVFTDN2X2djVFlfX3VOcFM5ZkIxc3lFR2tVS1FiRnBZRDlxc3FOWGJYR0NPaENKS1BaLWhOdFVwUnZyR1pLQjhoeHVKZ0FUT3FSaWhtcGhjLUZwcVBqcFEtc0h0VnRB?oc=5\" target=\"_blank\">Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "a7f5622c28f6e704",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFlVm9yZUNibm9uS1NhT1V1QzJIbmpCd1l5NjlDeGFhLVM4WHpxekRRNFpubXZvYWdFOWpfZWFuUVM4cjU3Z3dWdl9ISVNWWVJ2U2c3NEZQcmJseXJKcGdwdkVNQnJsbmQ2b0drMEJnMUl6TkV2ejEtRlRSNXp5QmdSSQ?oc=5",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger? - Nasdaq",
+      "published_at": "2026-12-06T01:25:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFlVm9yZUNibm9uS1NhT1V1QzJIbmpCd1l5NjlDeGFhLVM4WHpxekRRNFpubXZvYWdFOWpfZWFuUVM4cjU3Z3dWdl9ISVNWWVJ2U2c3NEZQcmJseXJKcGdwdkVNQnJsbmQ2b0drMEJnMUl6TkV2ejEtRlRSNXp5QmdSSQ?oc=5\" target=\"_blank\">Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "b5c5596182d53ffc",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUZEZlJqdGdUaXh5TDRBZ1l1d05ETloyd0dtTktCdEFUQzBLbFNMOFUzbThOUGczd1BXRzhsN1ZXaW5CTHJfRWprMlhsMERJWEJuVFhVMDNoSlpXT1pBUEZNajZqNmVLYjB6a0V3emhEWGVTbDFEUF9DMXJKMGh6WW13MDlXZ1hQTEhtcV8zTVh5d05mVHRxZXZKdVlSYW8?oc=5",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger? - The Motley Fool",
+      "published_at": "2026-12-06T01:05:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUZEZlJqdGdUaXh5TDRBZ1l1d05ETloyd0dtTktCdEFUQzBLbFNMOFUzbThOUGczd1BXRzhsN1ZXaW5CTHJfRWprMlhsMERJWEJuVFhVMDNoSlpXT1pBUEZNajZqNmVLYjB6a0V3emhEWGVTbDFEUF9DMXJKMGh6WW13MDlXZ1hQTEhtcV8zTVh5d05mVHRxZXZKdVlSYW8?oc=5\" target=\"_blank\">Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "c733eae7f50e7e9f",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n3xmpy56xb2j",
+      "title": "@faabot.paxex.aero on Bluesky",
+      "published_at": "2026-12-06T01:03:04.242Z",
+      "raw_excerpt": "🚀 FAA Space Launch Plans - 06/0100 🚀 PLANNED LAUNCH/REENTRY: SPACEX ONEWEB 5, VANDENBERG SFB, CA PRIMARY: 12/07/26 1540Z-1643Z BACKUP: 12/09/26 1531Z-1634Z STRATOLAUNCH INGRID, MOJAVE AIR AND SPACEPORT, CA PRIMARY: 12/08/... More info in image. FAA Details.",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "e71870ae5c31ee4c",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/emfsignal.bsky.social/post/3n3xmkm554l2m",
+      "title": "@emfsignal.bsky.social on Bluesky",
+      "published_at": "2026-12-06T01:00:04.448Z",
+      "raw_excerpt": "🛰 The FCC has cleared SpaceX to orbit a million data-center satellites. Astronomers and environmentalists warn of streaked telescope images, a brighter night sky, radio noise and air pollution. Source: EarthSky emfsignal.com/stories/fcc-s...",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
+      "id": "1f42b981beeff192",
+      "source_name": "BBC science and environment",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "title": "Five celestial events to look out for this winter",
+      "published_at": "2026-12-06T00:49:54.000Z",
+      "raw_excerpt": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
       "id": "2721c4b48fb6c1ba",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/techrad.ar/post/3n3xkutuq2k25",
@@ -742,6 +1012,16 @@
       "published_at": "2026-12-05T22:37:56.000Z",
       "raw_excerpt": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
       "fetched_at": "2026-12-06T00:34:36.136Z",
+      "consumed": true
+    },
+    {
+      "id": "6d6cf05c0dab891b",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSDNkamhJR2w1WFNLNmI0R2FGaXFUSmZNZ3ZyOHlUeEs4cHZpd1JTZTByTFFvanFsd2JZYzBsQlNWTS1ZQ1NZV3dxd0ZTMDRmaE5CUzRWOV9lWDE5c3BuaVNnQ1E3SGMwUlpWaXYyRGszX3JuQUJKT1pLMVQ5bDJPOTItRmtqTGdYeVd1UDFleWpWRjBqNTFaTEhFamVUb1dtVDk5d183X0NVQQ?oc=5",
+      "title": "SpaceX 2027 Outlook: Key Catalysts, Major Risks, and My Year-End Price Target - Nasdaq",
+      "published_at": "2026-12-05T22:25:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSDNkamhJR2w1WFNLNmI0R2FGaXFUSmZNZ3ZyOHlUeEs4cHZpd1JTZTByTFFvanFsd2JZYzBsQlNWTS1ZQ1NZV3dxd0ZTMDRmaE5CUzRWOV9lWDE5c3BuaVNnQ1E3SGMwUlpWaXYyRGszX3JuQUJKT1pLMVQ5bDJPOTItRmtqTGdYeVd1UDFleWpWRjBqNTFaTEhFamVUb1dtVDk5d183X0NVQQ?oc=5\" target=\"_blank\">SpaceX 2027 Outlook: Key Catalysts, Major Risks, and My Year-End Price Target</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
       "consumed": true
     },
     {
@@ -1165,6 +1445,16 @@
       "consumed": true
     },
     {
+      "id": "344e5dd96320ea72",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDh6T2RudXJfeDNFT2R4dmIyUXpGUGpBckhkUHNoQkk3WXFsdndXN2NGWHVYbEl2QlhhUlRmNGF4aHNOYWNpSDB6MEZHMDhsU3NOVXFDM2F3UllqRTBPeU15OFZnUko2dl9sdzdRVW0tYTVFclMyWUQxYVd1M3pXRGYyUG9XSVdNSUpzZzFQRkhnYTFZT3l6bUVLOTJIVDF2VGdTV0hqcko2Y1RtbldkVlBPNGlJMEcySEozdjd0d3NzWUdN?oc=5",
+      "title": "SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here’s the One I’d Buy Today - The Motley Fool",
+      "published_at": "2026-12-05T17:30:02.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDh6T2RudXJfeDNFT2R4dmIyUXpGUGpBckhkUHNoQkk3WXFsdndXN2NGWHVYbEl2QlhhUlRmNGF4aHNOYWNpSDB6MEZHMDhsU3NOVXFDM2F3UllqRTBPeU15OFZnUko2dl9sdzdRVW0tYTVFclMyWUQxYVd1M3pXRGYyUG9XSVdNSUpzZzFQRkhnYTFZT3l6bUVLOTJIVDF2VGdTV0hqcko2Y1RtbldkVlBPNGlJMEcySEozdjd0d3NzWUdN?oc=5\" target=\"_blank\">SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here’s the One I’d Buy Today</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
       "id": "1fef866b9ff4580b",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/ownfeed.bsky.social/post/3n3wsc7s6iy2t",
@@ -1332,6 +1622,16 @@
       "published_at": "2026-12-05T15:40:04.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDZ1NDdnRVJER1F4d2R0T3dOajFiRngyR0Vtek9aY0o4bExQNEhRU0RlNk5hREdrMG1qMEVWU3B3QTA2MTBnUzJhQzVVdWM3SGcwdUNRU3dZZ3ZCa3Z0ZEJLYmFabzZGSzZFSmN5OA?oc=5\" target=\"_blank\">SpaceX sees sharp rise in GPU rental prices for large clusters, says Musk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>",
       "fetched_at": "2026-12-05T15:56:57.329Z",
+      "consumed": true
+    },
+    {
+      "id": "df4d8762283483c4",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjhzWkI2ZFhUWF9Nck1YclJ5bnF0NnZSREtkaWlpdmJiUlMtb0tsNmdvV2lkOTBlRkhSYW9KVlVndDd3YldHbmtvWGUyeGVhVkpsRkdkR2xYYmR0UmhNeER0azVpYkZqZkNsa3NaWE5LbURTUXI5aFM5d1dTZ0dMYmtTYjlEU0Z0Y1pSSW5wOGlqMDJmUnJwT2drVmpxV2pSdVhiaVN3?oc=5",
+      "title": "Musk Sees SpaceX Launching More AI Than Earth in 5 Years - shattered.io",
+      "published_at": "2026-12-05T15:36:26.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjhzWkI2ZFhUWF9Nck1YclJ5bnF0NnZSREtkaWlpdmJiUlMtb0tsNmdvV2lkOTBlRkhSYW9KVlVndDd3YldHbmtvWGUyeGVhVkpsRkdkR2xYYmR0UmhNeER0azVpYkZqZkNsa3NaWE5LbURTUXI5aFM5d1dTZ0dMYmtTYjlEU0Z0Y1pSSW5wOGlqMDJmUnJwT2drVmpxV2pSdVhiaVN3?oc=5\" target=\"_blank\">Musk Sees SpaceX Launching More AI Than Earth in 5 Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
       "consumed": true
     },
     {
@@ -1902,6 +2202,16 @@
       "published_at": "2026-12-05T07:50:00.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObjJBM2d5MV9LTVB1dGVBY0dRdEtTMHM5cjI2VXg1NVZpdWViMjVEYlEzNm1vZmdPblo5Y3hpYU5wQV8tbzExTGhST3ppS0t6NExfakt1ckFIVHdhLXgteEZpaktzd1lTODlEQlhadV9OZEYtcFZfOGFLV2tHeTVBd2ZUUEJRbWEzQTlRZ2V0RzhYcVB6bWFweg?oc=5\" target=\"_blank\">Is It Too Late for SpaceX Stock to Make You a Millionaire?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "fetched_at": "2026-12-06T00:34:36.136Z",
+      "consumed": true
+    },
+    {
+      "id": "9bcc25781ab6a61a",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMVdEMjBoQ0kwdmxuSWJnZlUwVnp1Mk5LbXRMaWw0UnRrdFFob05zNzkyQ0RmUW1pU0M1Z3FOaEVzX0tiSW5haU82OHJYMGVwVi02VzZFeXdqNTlzWFh1WHBFUS1VSDdNRGJjVE5wTjhSMmZ4Ml9Vem9VQ1hNMnl4MkZnMA?oc=5",
+      "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire? - Nasdaq",
+      "published_at": "2026-12-05T07:50:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOMVdEMjBoQ0kwdmxuSWJnZlUwVnp1Mk5LbXRMaWw0UnRrdFFob05zNzkyQ0RmUW1pU0M1Z3FOaEVzX0tiSW5haU82OHJYMGVwVi02VzZFeXdqNTlzWFh1WHBFUS1VSDdNRGJjVE5wTjhSMmZ4Ml9Vem9VQ1hNMnl4MkZnMA?oc=5\" target=\"_blank\">Is It Too Late for SpaceX Stock to Make You a Millionaire?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
       "consumed": true
     },
     {
@@ -2862,6 +3172,16 @@
       "published_at": "2026-12-04T20:25:17.153Z",
       "raw_excerpt": "Boca Chica State Park has been in the state's possession since 1994, nearly two decades before SpaceX began acquiring surrounding properties to develop its rocket manufacturing and launch... bit.ly/4tB2Q0O bit.ly/4tB2Q0O",
       "fetched_at": "2026-12-05T01:23:34.273Z",
+      "consumed": true
+    },
+    {
+      "id": "edb080fa361c80a5",
+      "source_name": "Launch Library 2 (TheSpaceDevs)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
+      "title": "Falcon 9 Block 5 | OneWeb 21",
+      "published_at": "2026-12-04T20:17:36.000Z",
+      "raw_excerpt": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
       "consumed": true
     },
     {
@@ -4655,6 +4975,16 @@
       "consumed": true
     },
     {
+      "id": "e9454e60f3ef433e",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5",
+      "title": "Tesla leaves shareholders in the dark on potential SpaceX merger - Yahoo Finance",
+      "published_at": "2026-12-04T09:44:14.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5\" target=\"_blank\">Tesla leaves shareholders in the dark on potential SpaceX merger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
+      "consumed": true
+    },
+    {
       "id": "009617211fe8a940",
       "source_name": "Google News: non-US space",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPSFBYMDBESDcyc08xeXA4STV0ek9kNXNTMjZPM2NFQjhVdUxwU2FvMHU3Tk8wSFBfMmEtb0FiN3RfR1d1ZHE1T0wyVnZLQW91VE5UMHJyZEo5OTd4eWpFWjVsdEVsZkNXZlNmQ1lJN2Nfei1QWVN6QlJsdDJTcTVFVzZkeng1SVZOdUtHOG5zMzVWUEJaTWMxd1ktQ0dZUmhDWS1tbHhrN283bUx3bzRuckg0ZkExWjBZMlU3N1l6Vkd6ZFZ0TG5nZ2FMb2NQT3ByNkFRd01Yd0p0Zi1lTTdzOXBwZ2RVUV9iQTRmU2J3Z3pLT2JYWGwwYVg0SER4bW5UaFBRRFdudmZZWmtWRE1Yc05BTDltZ0tLQS10Y2hiQ0hMVlk?oc=5",
@@ -5072,6 +5402,16 @@
       "published_at": "2026-12-04T06:36:06.849Z",
       "raw_excerpt": "SpaceX is scheduled to launch the MDA Chorus mission from Cape Canaveral Space Force Station on a Falcon 9, with liftoff set for 7:55 a.m. EST (1255 UTC) at the opening of a 29-minute window. The mission will carry Canadian radar-imaging satellites. - More on hype.aero",
       "fetched_at": "2026-12-04T09:49:14.811Z",
+      "consumed": true
+    },
+    {
+      "id": "4fb9d75bd0dd06fe",
+      "source_name": "BBC science and environment",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "published_at": "2026-12-04T06:28:28.000Z",
+      "raw_excerpt": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+      "fetched_at": "2026-12-06T05:16:22.546Z",
       "consumed": true
     },
     {
@@ -5671,1086 +6011,6 @@
       "title": "How 2026 became one of the most extraordinary weather years on record",
       "published_at": "2026-12-04T00:56:00.000Z",
       "raw_excerpt": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "3def53ef941e1feb",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR3FNS25yaTBqRG40eXI2ZjNZTU93UmNJRkFRX0gxM0t1a3FMUXlkdTZfSXhlYXQzSWtIQm4yWHhqNU9vTkNXampkTl9ZQ0pKME5hWnhEUGhEaGxwQk1KSzROUUV1Um5TbE9ZNnRHaWZWSmNZT3RpNjZXZERkcm5DZ1JBSnQ5NExObEgwaThaWDlKN2ZfRWd1UW1yN0d6RTM2OEhWdGtsaGY1TDE0WmJqSDFleUtKYTZTaXpRbFhWc3ZkUDh5SDFUaVRmUko0SFc2eWNZSWxTNmpyOHJn?oc=5",
-      "title": "Tesla is exploring a merger with SpaceX, the automaker’s board chair said at its annual meeting. The two companies headed by Elon Musk could soon combine if the firms, each worth more than $1 trillion, reach an agreement. - Facebook",
-      "published_at": "2026-12-04T00:45:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR3FNS25yaTBqRG40eXI2ZjNZTU93UmNJRkFRX0gxM0t1a3FMUXlkdTZfSXhlYXQzSWtIQm4yWHhqNU9vTkNXampkTl9ZQ0pKME5hWnhEUGhEaGxwQk1KSzROUUV1Um5TbE9ZNnRHaWZWSmNZT3RpNjZXZERkcm5DZ1JBSnQ5NExObEgwaThaWDlKN2ZfRWd1UW1yN0d6RTM2OEhWdGtsaGY1TDE0WmJqSDFleUtKYTZTaXpRbFhWc3ZkUDh5SDFUaVRmUko0SFc2eWNZSWxTNmpyOHJn?oc=5\" target=\"_blank\">Tesla is exploring a merger with SpaceX, the automaker’s board chair said at its annual meeting. The two companies headed by Elon Musk could soon combine if the firms, each worth more than $1 trillion, reach an agreement.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "bb5ad8ccc54968a6",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/visitstarbase.bsky.social/post/3n3skgnl5kc2p",
-      "title": "@visitstarbase.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:38:46.541Z",
-      "raw_excerpt": "SpaceX made Texas an offer today for about 1,200 acres of state park land around Starbase. Boca Chica Beach isn't included and stays public. Texas Parks and Wildlife takes it up Dec. 11, only to start public notice and comment.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "6bea007ab00106e5",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/furmom4ever.bsky.social/post/3n3skfvugas2o",
-      "title": "@furmom4ever.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:38:21.554Z",
-      "raw_excerpt": "Texas parks officials revive proposed sale of Boca Chica State Park to Elon Musk’s SpaceX www.texastribune.org/2026/12/03/t...",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8a1645b6553c9e13",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n3skdytnlp2u",
-      "title": "@gta-terminal.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:37:17.050Z",
-      "raw_excerpt": "SpaceX ($SPCX) CHORUS on a Falcon 9 from Cape Canaveral, Florida: window opens Fri Dec 4, 7:55 a.m. ET. Booster B1090, flight 15. #StockMarket #Stocks #Trading",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8f3983f416309eb1",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/byeolbitlibrary.bsky.social/post/3n3skdg53oc2z",
-      "title": "@byeolbitlibrary.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:37:00.648Z",
-      "raw_excerpt": "NASA's Europa Clipper flew about 2,000 miles above Earth on Dec 3 for its last gravity assist. It is going to Jupiter's moon Europa, where there may be microbes in an ocean under the ice. It gets there in April 2030. File photo: 2024 launch. Photo: SpaceX / CC0 Source: Axios",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "fc736459f2cfb3be",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/briefly-news.deeplyapp.uk/post/3n3sk2p6bhs2d",
-      "title": "@briefly-news.deeplyapp.uk on Bluesky",
-      "published_at": "2026-12-04T00:32:04.440Z",
-      "raw_excerpt": "A merger between Tesla and SpaceX would create a combined entity valued at roughly $3.6 trillion, combining Tesla's autonomous vehicle and robotics technologies with SpaceX's rocket launch, telecommunications, and AI businesses.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "689dfea7842a6760",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzVjRmgzVXliZm4zeUE3YjNzUXFfbTdHdVNEaGJrTmZYV3ZzRWNYTGZ1andWS2lkWF9zanFQaERYSHAzb3B5eVVPaVJIcWxrNlQ1UnllaEs5S1ZDZDNXNF9HckdjMXNtUEh4OUoybmVtT0NWbXJjei0wdERMaE5uMjRGZUtobU3SAYwBQVVfeXFMT3pXZ3RBZTVJZmMxTWxmeHVTYl9ERF9QcW9Jd1NLZ3pzd2hPQmVaRUlyV1pKQ3R2WEJYb01VVTBBc0ctNG1mNGpZU1BGejVlMEpmT09mQURWLWdMb2RIRjdWdEZXQndxRzNVU3ZaY0Fpd1YzODRfcTBQYkNqT1RMbzY3OFh1cl8tZnkxbTk?oc=5",
-      "title": "SpaceX distributes $20M to Vermilion Parish agencies - KLFY.com",
-      "published_at": "2026-12-04T00:20:04.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzVjRmgzVXliZm4zeUE3YjNzUXFfbTdHdVNEaGJrTmZYV3ZzRWNYTGZ1andWS2lkWF9zanFQaERYSHAzb3B5eVVPaVJIcWxrNlQ1UnllaEs5S1ZDZDNXNF9HckdjMXNtUEh4OUoybmVtT0NWbXJjei0wdERMaE5uMjRGZUtobU3SAYwBQVVfeXFMT3pXZ3RBZTVJZmMxTWxmeHVTYl9ERF9QcW9Jd1NLZ3pzd2hPQmVaRUlyV1pKQ3R2WEJYb01VVTBBc0ctNG1mNGpZU1BGejVlMEpmT09mQURWLWdMb2RIRjdWdEZXQndxRzNVU3ZaY0Fpd1YzODRfcTBQYkNqT1RMbzY3OFh1cl8tZnkxbTk?oc=5\" target=\"_blank\">SpaceX distributes $20M to Vermilion Parish agencies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KLFY.com</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8a308fdfdf4cbdad",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/spacejobs.now/post/3n3sjaopnhp2z",
-      "title": "@spacejobs.now on Bluesky",
-      "published_at": "2026-12-04T00:17:31.243Z",
-      "raw_excerpt": "🚀 Falcon 9 Block 5 · CHORUS 🕗 Fri 4 Dec, 12:55 UTC (Fri, 7:55 AM EST at the pad) 📍 Cape Canaveral SFS, FL 🏢 SpaceX: 3,274 open jobs Who is hiring at every launch: launch schedule #SpaceX #RocketLaunch #SpaceJobs",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f78e9cefc8feab46",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT0xXTnpqa3pwN2VyZmlicHY1ZHA4QllJbjVRZWtuSFpWQ0ZkV3lOMmJpV2dhaEhUYnZHT3lHM2FXdWd3RUYxdXpoaW1XVmxZYjJ3bTFDOXZxTmZ0Vi10Zjg2ck52UzI2anVfLWNMQy1zVm9Pb3IwRGM3aC1hYS05aGtsbjNrMWZiUXNfdlBOVzV0cWgyMnFIQVAxaVo1dmRvdHFPbndZVG1DUEtBX3BVZThPZjVkbURlVVJWUGFUT0J6Q0NxaFFHdElpbC1qNzhtNGZIT3hWSFh3TEhqYWpDSGFZcG5VakRRWkNwalpkZGJEbmN2UzlXZjFGZw?oc=5",
-      "title": "SpaceX TeraFab breaks ground in Grimes County as construction permits advance for major project - KXXV",
-      "published_at": "2026-12-04T00:16:49.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT0xXTnpqa3pwN2VyZmlicHY1ZHA4QllJbjVRZWtuSFpWQ0ZkV3lOMmJpV2dhaEhUYnZHT3lHM2FXdWd3RUYxdXpoaW1XVmxZYjJ3bTFDOXZxTmZ0Vi10Zjg2ck52UzI2anVfLWNMQy1zVm9Pb3IwRGM3aC1hYS05aGtsbjNrMWZiUXNfdlBOVzV0cWgyMnFIQVAxaVo1dmRvdHFPbndZVG1DUEtBX3BVZThPZjVkbURlVVJWUGFUT0J6Q0NxaFFHdElpbC1qNzhtNGZIT3hWSFh3TEhqYWpDSGFZcG5VakRRWkNwalpkZGJEbmN2UzlXZjFGZw?oc=5\" target=\"_blank\">SpaceX TeraFab breaks ground in Grimes County as construction permits advance for major project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KXXV</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "03303c372dde9f3f",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n3sj4sltnl2t",
-      "title": "@astronomybot.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:15:21.043Z",
-      "raw_excerpt": "Rocket Launch Falcon 9 Block 5 | Amazon Leo (LF-04) On 2026-12-31 at 00:00:00 UTC | 26 days, 23 hours, 44 mins By SpaceX Status: Current date is a placeholder or rough estimation based on unreliable or interpreted sources. Rocket: Falcon 9 Block 5 Launch pad: Unknown Pad, located at Cape Canavera...",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "9df0dff93b367986",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/allenz-4.bsky.social/post/3n3sj3cy4is2c",
-      "title": "@allenz-4.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:14:32.849Z",
-      "raw_excerpt": "SpaceX @SpaceX This proposal is about improving public safety around an active rocket launch facility, permanently protecting sensitive coastal habitat, and providing Texas with resources to expand its state park system and create better recreational opportunities.. 12/3/2026",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "425182b3020a5e00",
-      "source_name": "Bluesky search: satellite constellation",
-      "url": "https://bsky.app/profile/spacenewsdaily.bsky.social/post/3n3sizqnfqr23",
-      "title": "@spacenewsdaily.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:13:39.343Z",
-      "raw_excerpt": "SpaceX Starmind AI satellite constellation gets conditional FCC approval. Huge scale raises debris concerns Most hacked firms never notice. Check yours. https://www.ProNetCyber.com/hacked/?utm_source=bluesky&utm_medium=post&utm_campaign=news-space&utm_content=space #SpaceX #AI",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8b8c71291b8c523c",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/htownjenny.bsky.social/post/3n3sitchess27",
-      "title": "@htownjenny.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:10:04.846Z",
-      "raw_excerpt": "The @texastribune.org piece with more: \"The commission is not expected to have another regularly scheduled meeting until Jan. 27 and 28. The special meeting later this month will mark the first time that the commissioners hold a December meeting since 2010.\"",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "be4e7d20503043a5",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb3BYUHhBNjhaS0wtSC1DSHduQUZwVXJoeEtzaVdCaThHazczRG91Wi1NM0RSZXJPMklrQWd0ajQtRU9GUTRCcUhpc29la3k1OVlKMDJWY3ZVS0pwUndnQmgzc2tGRzB3cmdhX1BwNzNaRFF0Nkp6M0xGcTJOYkRINEMxcVZxcVRwSElXTjJ0MFA3QW1R?oc=5",
-      "title": "SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends - Yahoo Finance",
-      "published_at": "2026-12-04T00:07:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNb3BYUHhBNjhaS0wtSC1DSHduQUZwVXJoeEtzaVdCaThHazczRG91Wi1NM0RSZXJPMklrQWd0ajQtRU9GUTRCcUhpc29la3k1OVlKMDJWY3ZVS0pwUndnQmgzc2tGRzB3cmdhX1BwNzNaRFF0Nkp6M0xGcTJOYkRINEMxcVZxcVRwSElXTjJ0MFA3QW1R?oc=5\" target=\"_blank\">SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "27d2e1cba692b32f",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXBZdnZhWHJHNDItTUtMTVFINnhwMFlIREZCaXBLbnAzVFY5YzN4RUgyTy13Y3JpUE1JMGpSdmJBckVBeW1IbVFXa0cxZkY0RlBTRE4xNzdtUnJ5S1JJVlZaV2poTUM4cy1MRXdyNEc1d3NJcTFOYVM4QTBGRGNGNWJzYUVkMmNKSElIcktXa0dYeG0wRTRWNUZ6Zw?oc=5",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks - The Verge",
-      "published_at": "2026-12-04T00:06:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXBZdnZhWHJHNDItTUtMTVFINnhwMFlIREZCaXBLbnAzVFY5YzN4RUgyTy13Y3JpUE1JMGpSdmJBckVBeW1IbVFXa0cxZkY0RlBTRE4xNzdtUnJ5S1JJVlZaV2poTUM4cy1MRXdyNEc1d3NJcTFOYVM4QTBGRGNGNWJzYUVkMmNKSElIcktXa0dYeG0wRTRWNUZ6Zw?oc=5\" target=\"_blank\">Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "ddd53ee98a4e3871",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/texastribune.org/post/3n3siln42ms2x",
-      "title": "@texastribune.org on Bluesky",
-      "published_at": "2026-12-04T00:05:45.951Z",
-      "raw_excerpt": "New: The Texas Parks and Wildlife Department will consider the proposed sale of Boca Chica State Park to SpaceX at an upcoming commissioners meeting in defiance of Gov.-elect Gina Hinojosa’s request to hold off on moving forward during her transition.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "56db6205185ebe54",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/spacelaunch-bot.bsky.social/post/3n3sii6szjs2u",
-      "title": "@spacelaunch-bot.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:03:49.144Z",
-      "raw_excerpt": "SpaceX is launching a rocket! NROL-132 is a government/top secret mission and will launch via a Falcon 9 rocket from 🇺🇸 Space Launch Complex 4E on 2026-12-04 at 20:02 UTC. For more information, visit the Go4Liftoff launch page. #rocketlaunch 🚀✨",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "c920ea7224f63f29",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/spacelaunch-bot.bsky.social/post/3n3sii6jkqq2q",
-      "title": "@spacelaunch-bot.bsky.social on Bluesky",
-      "published_at": "2026-12-04T00:03:48.941Z",
-      "raw_excerpt": "SpaceX is launching a rocket! CHORUS is a earth science mission and will launch via a Falcon 9 rocket from 🇺🇸 Space Launch Complex 40 on 2026-12-04 at 12:55 UTC. For more information, visit the Go4Liftoff launch page. #rocketlaunch #earthscience 🚀✨🧪",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "e92376a7443cd2d7",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/future-society/tech-ceos-buffoons-in-trouble",
-      "title": "Tech Companies Say Their CEOs Are Irreplaceable Geniuses Until They Get in Trouble, When the Story Shifts That They’re Buffoons Who Know Nothing",
-      "published_at": "2026-12-04T00:02:24.000Z",
-      "raw_excerpt": "Tech CEOs, in the decreasingly popular imagination, are irreplaceable geniuses whose companies can’t function without them. In an age of AI, this conception is even more dramatic: these are the brilliant luminaries who will steer us away from apocalypse and into an age of abundant utopia, with their singular combination of leadership, technical knowledge, and charisma. That’s why Nvidia just had to rehire its disgraced founder Jensen Huang less than two weeks after firing him for his affair with Megaspeed executive Alice Huang, whom parts of the US government are accusing of being an Chinese intelligence asset. Fellow CEOs in the industry rejoiced at the reversal, as did Huang’s powerful close confidante, president Donald Trump. But as Huang is now being forced to explain himself before Congress, his testimony demonstrates an age-old double standard that CEOs and other powerful figures have historically taken advantage of. Though they may be the savants determining the fate of our planet, when it comes time for them to answer for the serious abuses that they or their companies committed, they immediately become witless buffoons who don’t know what’s happening around them. Yes, even Huang, a man who’s supposed to be so incredible at management that he has over 50 people directly report to him . During his testimony, Huang claimed that to the best of his knowledge Megaspeed hadn’t illegally diverted his company’s AI chips into China, nor did he know many basic details about the company and its relationship with it — despite it being Nvidia’s largest customer in the region. The once and future executive also acknowledged that he “needed to be more careful” when grilled about whether he gave Alice Huang unsupervised access to his phone and computer. His playing-dumb slipperiness did not go unnoticed by frustrated US lawmakers, who accused Huang after his testimony of “willful blindness.” “The most frequent phrase that we heard over, and over, and over again was either, ",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "85389af7e3619f6c",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
-      "title": "How raising cows taught city kids about their food",
-      "published_at": "2026-12-04T00:00:08.000Z",
-      "raw_excerpt": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "144be52e71a117f6",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24638/endangered-and-threatened-species-take-of-anadromous-fish",
-      "title": "Endangered and Threatened Species; Take of Anadromous Fish",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "This notice advises the public that two direct take permits 16607-3R and 16615-3R have been issued for operation, monitoring, and evaluation of a hatchery program rearing and releasing fall-run Chinook salmon in the Snake River basin (including the Clearwater and Grande Ronde River basins), and that the decision documents are available upon request.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "1caf0958efd71bfe",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24627/airworthiness-directives-rolls-royce-deutschland-ltd-and-co-kg-engines",
-      "title": "Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "The FAA is superseding Airworthiness Directive (AD) 2025-26-03 for certain Rolls-Royce Deutschland Ltd & Co KG (RRD) Model Trent 1000- A, Trent 1000-AE, Trent 1000-C, Trent 1000-CE, Trent 1000-D, Trent 1000-E, Trent 1000-G, and Trent 1000-H engines. AD 2025-26-03 required repetitive borescope inspections (BSIs) of the high-pressure compressor (HPC) rear drum cavity and cavities between each HPC rotor disc, and depending on the results of inspection, removal of the engine from service. AD 2025-26-03 also allowed an alternative method of complying with the repetitive BSIs if certain actions were accomplished. Since the FAA issued AD 2025-26-03, RRD published updated service material with a revised bolting arrangement at the HPC rotor shaft to high- pressure turbine (HPT) rotor disc interface to address the unsafe condition. This AD requires repetitive BSIs of the HPC rear drum cavity and cavities between each HPC rotor disc, and depending on the results of inspection, removal of the engine from service. This AD also allows an alternative method of complying with BSIs if certain actions are accomplished, and requires modification of the bolting arrangement as a terminating action for the repetitive BSIs. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "48a2f2b550902b5a",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24564/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
-      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; West Coast Region Vessel Monitoring System Requirement in the Pacific Coast Groundfish Fishery",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "78ebc3cda1307636",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes",
-      "title": "Airworthiness Directives; The Boeing Company Airplanes",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for all The Boeing Company Model 777-200, -200LR, -300, and -300ER series airplanes. This AD was prompted by a report of corrosion found on a satellite communications (SATCOM) high gain antenna adapter plate. This AD requires repetitive inspections for corrosion of the SATCOM high gain antenna adapter plate and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "99238e3e82daf4ea",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24631/endangered-species-file-no-29914",
-      "title": "Endangered Species; File No. 29914",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "Notice is hereby given that the New York State Department of Environmental Conservation, 205 Belle Mead Road, Setauket, NY 11733 (Responsible Party: Gregg Kenney), has applied in due form for a permit to take Atlantic sturgeon (Acipenser oxyrinchus) and shortnose sturgeon (A. brevirostrum) for purposes of scientific research.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "9be28f1d008c448c",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24601/amendment-of-class-c-airspace-indianapolis-international-airport-indianapolis-in",
-      "title": "Amendment of Class C Airspace; Indianapolis International Airport, Indianapolis, IN",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "This action makes administrative amendments to the Indianapolis International Airport, IN, Class C airspace legal description. Specifically, this action updates the geographic coordinates of the airport reference point (ARP) to match the FAA's National Airspace System Resources (NASR) database information. Additionally, this action corrects the header format to conform with current FAA policy. Lastly, this action adds the upper altitude limit of 4,800 feet mean sea level (MSL) within the 10-mile radius to the legal description, correcting its prior omission. This action does not change the lateral boundaries, altitudes, or operating requirements of the Class C airspace area.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "a59e8184500d427d",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24625/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
-      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Marine Mammal Health Monitoring and Analysis Platform (Health MAP) Data Forms",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "cc22ccb5f5c410c1",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24613/airworthiness-directives-airbus-sas-airplanes",
-      "title": "Airworthiness Directives; Airbus SAS Airplanes",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "The FAA proposes to supersede Airworthiness Directive (AD) 2022-25-03, which applies to certain Airbus SAS Model A300 B4-603, B4- 622, B4-605R, and B4-622R airplanes; and Model A310-203, -222, -304, - 322, -324, and -325 airplanes. AD 2022-25-03 requires repetitive high frequency eddy current (HFEC) inspections around the rivet heads of the seal retainer run-out holes at certain frames and corrective actions if necessary. Since the FAA issued AD 2022-25-03, it was determined that the compliance time for the initial inspection must be reduced. This proposed AD would continue to require the actions in AD 2022-25-03 and would reduce the initial compliance time. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "d2564a76f37f5244",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24654/endangered-species-file-no-29912",
-      "title": "Endangered Species; File No. 29912",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "Notice is hereby given that the Maine Department of Marine Resources, 32 Blossom Lane, Augusta, ME 04333 (Responsible Party: Sean Ledwin), has applied in due form for a permit to take Atlantic sturgeon (Acipenser oxyrinchus) and shortnose sturgeon (A. brevirostrum) for purposes of scientific research.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "e89ef6ca8bb8baaa",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24655/fishing-capacity-reduction-program-for-the-pacific-coast-groundfish-fishery",
-      "title": "Fishing Capacity Reduction Program for the Pacific Coast Groundfish Fishery",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "NMFS issues this notice to decrease the fee rate to 1.5 percent for the Pacific Coast Groundfish fee-share fishery to repay the $28,428,718.88 Groundfish sub-loan of the $35,662,471 reduction loan that financed the Pacific Coast Groundfish fishing capacity reduction program.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "ec774c3571f221fb",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24650/pacific-island-fisheries-experimental-fishing-permit",
-      "title": "Pacific Island Fisheries; Experimental Fishing Permit",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "NMFS announces that Hookpod Ltd has applied for an experimental fishing permit (EFP) to conduct commercial trials of the Hookpod hook-shielding device in the Hawaii shallow-set longline fishery for swordfish. The intent of the EFP is to test new ways to discourage seabird interactions including accidental seabird catches, prevent seabirds from taking bait, and provide fishermen with more flexibility in their operations.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "f758a5d34294a870",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24562/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget",
-      "title": "Information Collection Being Submitted for Review and Approval to Office of Management and Budget",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "As part of its continuing effort to reduce paperwork burdens, as required by the Paperwork Reduction Act (PRA) of 1995, the Federal Communications Commission (FCC or the Commission) invites the general public and other Federal Agencies to take this opportunity to comment on the following information collection. Pursuant to the Small Business Paperwork Relief Act of 2002, the FCC seeks specific comment on how it can further reduce the information collection burden for small business concerns with fewer than 25 employees.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "fa4662bb18f39af0",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24629/airworthiness-directives-bombardier-inc-airplanes",
-      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for all Bombardier, Inc., Model BD-100-1A10 airplanes. This AD was prompted by reports of pitch upset upon autopilot disconnect following engine indication and crew alerting system (EICAS) messages that indicated that the autopilot was holding significant nose up or nose down forces on the elevator. This AD requires revising the existing airplane flight manual (AFM) to change the procedure for the AP STAB TRIM FAIL (C) advisory message from a non-normal procedure to an emergency procedure to provide the flightcrew with emergency procedures to follow to stabilize airspeed in certain conditions. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "fb4f85c528227f47",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24641/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
-      "title": "Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for all Airbus Canada Limited Partnership Model BD-500-1A10 and BD-500-1A11 airplanes. This AD was prompted by reports of an in-service event where the left throttle lever could not be retarded from a high N1 setting in flight due to detachment of the thrust reverser lockout cam inside the throttle quadrant assembly (TQA). This AD requires replacement of certain TQAs with a serviceable part and prohibits the installation of affected parts. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "b661270fdb32a033",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSS1sUnZwZU9TckFncVhRcHhFWFlEQm1NN2djc3o3MmNJQmRmQ1RPNnMtcWRjYkl3TGxjYWNNU0lJQUtJNHNIbUYtQUhLblFxcFU5dWVqOXFRcVFKWGpOaU13YVZJQ2w0dEpUX3lQOFJYYVgySmpaZC0xX0h0bnNDLWZQRTljQzNtTWdDMkxWTFUzQQ?oc=5",
-      "title": "Tesla and SpaceX Race to Finalize Megamerger Terms Before Christmas - Briefs Finance",
-      "published_at": "2026-12-03T23:53:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQSS1sUnZwZU9TckFncVhRcHhFWFlEQm1NN2djc3o3MmNJQmRmQ1RPNnMtcWRjYkl3TGxjYWNNU0lJQUtJNHNIbUYtQUhLblFxcFU5dWVqOXFRcVFKWGpOaU13YVZJQ2w0dEpUX3lQOFJYYVgySmpaZC0xX0h0bnNDLWZQRTljQzNtTWdDMkxWTFUzQQ?oc=5\" target=\"_blank\">Tesla and SpaceX Race to Finalize Megamerger Terms Before Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Briefs Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "3b7b85007b15038d",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWUVXY3lFcWY3NWlRYWowNmh1dzZYSXREbDlxMzNJeV91REhQVEhDd21tU1ZYX1F3cThtMFlna0xiREMwQ2VLUEFDa0ZOWE5JVWdibnA0SHRNQUlGWGZ1U3Izb1dVNExlbGY4U3FhNmNaMTltOW93VE1nbjIyTVNmblZtVi1nbENBSlpZZ2wtTVNuYkd0cWRfbXJvVjAyemxRa0FRZ0RPODRLTTRyclZFQU1menRwdjZ6R1E?oc=5",
-      "title": "SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends - The Motley Fool",
-      "published_at": "2026-12-03T23:47:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOWUVXY3lFcWY3NWlRYWowNmh1dzZYSXREbDlxMzNJeV91REhQVEhDd21tU1ZYX1F3cThtMFlna0xiREMwQ2VLUEFDa0ZOWE5JVWdibnA0SHRNQUlGWGZ1U3Izb1dVNExlbGY4U3FhNmNaMTltOW93VE1nbjIyTVNmblZtVi1nbENBSlpZZ2wtTVNuYkd0cWRfbXJvVjAyemxRa0FRZ0RPODRLTTRyclZFQU1menRwdjZ6R1E?oc=5\" target=\"_blank\">SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "0a24995f97fc024d",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOXzZxSkdnSUthQWRWX2E0SXhIRmlwTHFCYTJ4NHk2Nk5nSVVvYzlaaEd2R0N5Ti1GaUloTUFScFJQUGpMLTRSdENHaFh4ak9BbW5UNURzRm9rOHAzZEpyQklvQ251UENlVVBwSzJlUWtCUmJGcVpwYUF2OTNMQ0UxT25KQUpFTjhKbVJhM2EtR0ZoSzljalZiZXRkQmJiY05SazlhUm9JSlBMbG1wTi1pLTZXR0UzZGZMS3hfM1kzT2tmNXRFM01Ua2dJNTkxc3dwNksxRjZ0N2daWFZrVjFlQ19Tbkc3aUYtaUh0LXh6OHUyVmtSdDRNRThOU0tSSVBrODl1YmFraFBsOWdVLWlCREFtZlp6WEZUQ1JQMTJCb18?oc=5",
-      "title": "SpaceX Says Has Submitted An Offer To Buy Land Managed By The Texas Parks And Wildlife Department Around Starbase Launch Site - TradingView",
-      "published_at": "2026-12-03T23:41:29.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxOXzZxSkdnSUthQWRWX2E0SXhIRmlwTHFCYTJ4NHk2Nk5nSVVvYzlaaEd2R0N5Ti1GaUloTUFScFJQUGpMLTRSdENHaFh4ak9BbW5UNURzRm9rOHAzZEpyQklvQ251UENlVVBwSzJlUWtCUmJGcVpwYUF2OTNMQ0UxT25KQUpFTjhKbVJhM2EtR0ZoSzljalZiZXRkQmJiY05SazlhUm9JSlBMbG1wTi1pLTZXR0UzZGZMS3hfM1kzT2tmNXRFM01Ua2dJNTkxc3dwNksxRjZ0N2daWFZrVjFlQ19Tbkc3aUYtaUh0LXh6OHUyVmtSdDRNRThOU0tSSVBrODl1YmFraFBsOWdVLWlCREFtZlp6WEZUQ1JQMTJCb18?oc=5\" target=\"_blank\">SpaceX Says Has Submitted An Offer To Buy Land Managed By The Texas Parks And Wildlife Department Around Starbase Launch Site</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "6392db2c16b499dc",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlRmQ2pKcXcwQmJZSktkODM1UFhLUlNhNnhLMnREdlZ5MkFFN00zZ19GZFJmNUZTSFFiRWxLZWU2NjZmeWZjYmRmWVphUjhQNWdjMTJ3ZVRsTG1QTW9sSzVZM3lUOGxYWDNLaGV0ZnY4RVFuRUtIRGRvV0JfUlpGM0RBWkJ5cGlXd0pxMw?oc=5",
-      "title": "Parks commissioners to consider sale of Boca Chica Park to SpaceX - The Texas Tribune",
-      "published_at": "2026-12-03T23:39:53.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlRmQ2pKcXcwQmJZSktkODM1UFhLUlNhNnhLMnREdlZ5MkFFN00zZ19GZFJmNUZTSFFiRWxLZWU2NjZmeWZjYmRmWVphUjhQNWdjMTJ3ZVRsTG1QTW9sSzVZM3lUOGxYWDNLaGV0ZnY4RVFuRUtIRGRvV0JfUlpGM0RBWkJ5cGlXd0pxMw?oc=5\" target=\"_blank\">Parks commissioners to consider sale of Boca Chica Park to SpaceX</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Texas Tribune</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "b4f99797ee40c6bc",
-      "source_name": "SpacePolicyOnline",
-      "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/",
-      "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
-      "published_at": "2026-12-03T23:34:08.000Z",
-      "raw_excerpt": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees the Artemis lunar program, the International Space Station, and development of commercial space stations to replace it. Lori Glaze, NASA Associate Administrator (AA) for Human Spaceflight will retire Dec. 31, 2026. In a press release , Glaze praised the NASA colleagues she has worked with during her 19-year career at NASA, but did not disclose the reason for her departure. “There are no words to fully describe how proud I am of all the teams I have had the honor to work with throughout my career in this agency,” said Glaze. “Thank you all for allowing me to join you in doing our part in enriching the human experience by delivering historic missions of science and exploration through NASA. It is your effort, energy, and passion that I will carry with me always.” NASA Administrator Jared Isaacman gave no clue either, but congratulated her for “her years of service and dedication, for the history she helped make, and for all the history soon to be made thanks to her leadership.” “Dr. Lori Glaze concludes an outstanding career at NASA, spanning planetary science to human exploration. In the last year alone, she oversaw the successful Artemis II mission as America returned to the lunar environment, accelerated Artemis III, initiated the Moon Base effort, consolidated operations and exploration into a single Mission Directorate, and prepared the largest team at NASA for the exciting road ahead,” said NASA Administrator Jared Isaacman. “We are grateful for her years of service and dedication, for the history she helped make, and for all the history soon to be made thanks to her leadership.” Joel Montalbano will serve as Acting AA starting Jan 1, 2027 Glaze is the Associate Administrator (AA) for the Human Spaceflight Mission Directorate (HSMD). One of her two deputies, Joel Montalbano, will serve as Acting AA beginning Janua",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "38b5123c493ae54d",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5BSFR5NlJoUHd5VnJERXNfeXdORUE4MVRiSVdiSmdvNkNuZDFkRklra2pRYzRqemx2ekpZVUpkYlo2WmY1cVhHSW4yMXprb0ExdmhJXzc5enhLVWhOeVNMVkhZakpiZDFzazFYeEJXUEJxSUJ5X1FRdEY1S0RHMmduaFF1YU1JenFkQjFGUjlWLVFmOFF3aHBCdDJHTUNEenllOWY4akRTNmdmREtydG5ldw?oc=5",
-      "title": "Tesla Chair Steers Clear of SpaceX Deal at Shareholder Meeting - Bloomberg.com",
-      "published_at": "2026-12-03T23:18:31.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5BSFR5NlJoUHd5VnJERXNfeXdORUE4MVRiSVdiSmdvNkNuZDFkRklra2pRYzRqemx2ekpZVUpkYlo2WmY1cVhHSW4yMXprb0ExdmhJXzc5enhLVWhOeVNMVkhZakpiZDFzazFYeEJXUEJxSUJ5X1FRdEY1S0RHMmduaFF1YU1JenFkQjFGUjlWLVFmOFF3aHBCdDJHTUNEenllOWY4akRTNmdmREtydG5ldw?oc=5\" target=\"_blank\">Tesla Chair Steers Clear of SpaceX Deal at Shareholder Meeting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "e9454e60f3ef433e",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5",
-      "title": "Tesla leaves shareholders in the dark on potential SpaceX merger - Yahoo Finance",
-      "published_at": "2026-12-03T22:58:48.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5\" target=\"_blank\">Tesla leaves shareholders in the dark on potential SpaceX merger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "4fb9d75bd0dd06fe",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-      "published_at": "2026-12-03T22:41:31.000Z",
-      "raw_excerpt": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "2cf94845e4fef435",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xdFMwNVduU1V2c05QYU1raW1KTzM1ZWN0blU0aEZZbklPY2JmMzdqZFFpd0dxTksyZkNxaC1oMndXN1FGTU5acGxieE15ZmoyTk1vM0M3em8?oc=5",
-      "title": "Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Cryptonews.net",
-      "published_at": "2026-12-03T22:38:34.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xdFMwNVduU1V2c05QYU1raW1KTzM1ZWN0blU0aEZZbklPY2JmMzdqZFFpd0dxTksyZkNxaC1oMndXN1FGTU5acGxieE15ZmoyTk1vM0M3em8?oc=5\" target=\"_blank\">Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptonews.net</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "913638517fd0139e",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTl9FckVLVjRDamlDR2o3TVFER3lFaFNwZUV5aC1SdlNURmxlSm94U0NmcV9ZS3NKZ0N1VDVncVJLeUswU181ZXRzRVdGRjh6XzYtRnVNQVJGWUdyRzY5RnlndkVpSmE4YUN4MnZxM3RNc0FYbk91WEtERWhvcUpKeFVtLXFWU251Zk1XVDFkYmlEc19KNVExZ0V3OTlLb1ZVTEdmcDFIZ3ZrN3NWVG4zX000LTZ3TVpLUk52c1JtOU1BWWJw?oc=5",
-      "title": "Tesla chair says she is heading a committee exploring a merger with SpaceX - The Washington Post",
-      "published_at": "2026-12-03T22:19:32.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOTl9FckVLVjRDamlDR2o3TVFER3lFaFNwZUV5aC1SdlNURmxlSm94U0NmcV9ZS3NKZ0N1VDVncVJLeUswU181ZXRzRVdGRjh6XzYtRnVNQVJGWUdyRzY5RnlndkVpSmE4YUN4MnZxM3RNc0FYbk91WEtERWhvcUpKeFVtLXFWU251Zk1XVDFkYmlEc19KNVExZ0V3OTlLb1ZVTEdmcDFIZ3ZrN3NWVG4zX000LTZ3TVpLUk52c1JtOU1BWWJw?oc=5\" target=\"_blank\">Tesla chair says she is heading a committee exploring a merger with SpaceX</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "31987d24ffa75cda",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmp5VlhGQW8zeE8wNktJMFBCb3NNMVkwU3NZME5WQ24yQ0FpdHlTaUhINDFCT3VhMEhfaDJuWkZnbndEYVl2VjlfUWhucXl5V3VhMWpxMU1ZYmFld2laMTNYcG52Rjc4R1JHc0RxbG9BNlhSUlRlZUdveU9iZVF0SU5tX2lneHc?oc=5",
-      "title": "GSLV-F18/NVS-03 Mission - pib.gov.in",
-      "published_at": "2026-12-03T22:08:07.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmp5VlhGQW8zeE8wNktJMFBCb3NNMVkwU3NZME5WQ24yQ0FpdHlTaUhINDFCT3VhMEhfaDJuWkZnbndEYVl2VjlfUWhucXl5V3VhMWpxMU1ZYmFld2laMTNYcG52Rjc4R1JHc0RxbG9BNlhSUlRlZUdveU9iZVF0SU5tX2lneHc?oc=5\" target=\"_blank\">GSLV-F18/NVS-03 Mission</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">pib.gov.in</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "9c716fd4ae66e4ad",
-      "source_name": "Via Satellite",
-      "url": "https://www.satellitetoday.com/government-military/2026/12/03/the-uk-sanctions-russian-equivalent-to-starlink/",
-      "title": "The UK Sanctions Russian Equivalent to Starlink",
-      "published_at": "2026-12-03T22:00:37.000Z",
-      "raw_excerpt": "The UK is to sanction the lead developer and operator of Russia’s answer to Starlink in a move that once again underlines the importance of space now as a conflict domain. The UK becomes the first NATO country to take such an action. It was announced Dec. 2 by UK Foreign Secretary Ed Miliband at a NATO Foreign Ministers Meeting in Brussels. The designations include five companies developing Rassvet, a satellite system intended to enhance Russian military communications, long-range strikes, and drone operations. The timing of the announcement is particularly pertinent as Russia has just launched a third batch of Rassvet satellites . The UK said that if operational, Russia could use Rassvet to make its drones harder to jam and improve targeting by enabling real-time intelligence sharing and in-flight course corrections, increasing the effectiveness of drone strikes in Ukraine. The UK said sanctioning Rassvet was part of its strategy to check the Kremlin’s ambitions in space and put further pressure on Russia during the ongoing war. The post The UK Sanctions Russian Equivalent to Starlink appeared first on Via Satellite .",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f475a0111bdb060b",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzFBMUtEaEluYmZhWVpaX280N1NCYXVPRmhfNzVkWW4xY29HSWJhTG00R0pfZWJwT0tzOHNzOTJZZ21yWmc3TXJoXzgzMERnV3N2TnY1YWtYZE1xNGlmQTNnMktJLWlzRHlRYl96SUNmTmFaQ0dfVEJUMTdaeW9VdG1odlBkN2VOdVZ1RjdyOEozR2lHcmtNRG9iQUhFVmdMQXRuVTU3dXY5c3pnLVVF?oc=5",
-      "title": "The UK Sanctions Russian Equivalent to Starlink - Via Satellite",
-      "published_at": "2026-12-03T22:00:37.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzFBMUtEaEluYmZhWVpaX280N1NCYXVPRmhfNzVkWW4xY29HSWJhTG00R0pfZWJwT0tzOHNzOTJZZ21yWmc3TXJoXzgzMERnV3N2TnY1YWtYZE1xNGlmQTNnMktJLWlzRHlRYl96SUNmTmFaQ0dfVEJUMTdaeW9VdG1odlBkN2VOdVZ1RjdyOEozR2lHcmtNRG9iQUhFVmdMQXRuVTU3dXY5c3pnLVVF?oc=5\" target=\"_blank\">The UK Sanctions Russian Equivalent to Starlink</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Via Satellite</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "6b539074cff5013c",
-      "source_name": "Space.com",
-      "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
-      "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-      "published_at": "2026-12-03T22:00:00.000Z",
-      "raw_excerpt": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions. Tardigrades are microscopic creatures that can survive in extreme environments that are poor in water or air, or have very high or low temperatures. This makes them interesting analogs for what could live on other planets. A study in Astrobiology , published in November 2026, suggests that these creatures could last 1,000 years on Mars if they are protected from its radiation (perhaps by being underground, for example). But more protection may be needed against the regolith of Mars for that to happen. \"If we can understand how the hardiest organisms survive in these extreme conditions — like those on Mars — it gives us a framework for how less hardy organisms, including humans, might or might not survive. It also helps us understand how terrestrial organisms might impact extraterrestrial spaces,\" stated Corien Bakermans, the study's first author and microbiology professor at Penn State Altoona. It's not the first time the team looked at tardigrades. A previous study by them showed that the regolith on Mars has minerals that may hurt tardigrade activity. But this study pushed the work further, by mixing in the thin atmosphere and high radiation on the surface of Mars. The tardigrades were also dormant, which allowed them to persist longer. \"When the environment starts to dry up, they will curl into these little balls,\" Bakermans said of tardigrades. \"Called a tun, this state is very, very hardy. It allows a tardigrade to survive extreme conditions for a long time — it's one of the very coolest things about tardigrades. But no one had looked at whether they could survive this combination of extreme conditions, such as those found on Mars, in this state.\" The study compared 6,000 dehydrated tardigrades. They were put in several boxes with different planetary environments inside of them, with a range of Earth and Martian conditi",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f3a39fc009d2ca1b",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTF9pem45eHlTakt0UnV1MjIzdjkyUFlLQlFlWFZRUVlvOUtoUEh0TzY4NWswaFlnLWJKa2QxZ1BWVE52LTZ4QXhvX2RmVGpJc2hYd1ZNMU13THU5NlJVOElvSjd6QWRMNVRIakVZWk1LOVpRdFI1Ymtzemo0aDVrYmRoVGxHa3Noc1hzcWVlaTMzdG9pUjdhYzNKLWtsZGlfeGQ4LQ?oc=5",
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’ - TechCrunch",
-      "published_at": "2026-12-03T21:58:21.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOTF9pem45eHlTakt0UnV1MjIzdjkyUFlLQlFlWFZRUVlvOUtoUEh0TzY4NWswaFlnLWJKa2QxZ1BWVE52LTZ4QXhvX2RmVGpJc2hYd1ZNMU13THU5NlJVOElvSjd6QWRMNVRIakVZWk1LOVpRdFI1Ymtzemo0aDVrYmRoVGxHa3Noc1hzcWVlaTMzdG9pUjdhYzNKLWtsZGlfeGQ4LQ?oc=5\" target=\"_blank\">Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "e9217aef3c0adc38",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/artificial-intelligence/lawmakers-frustrated-nvidia-chief-plays-dumb",
-      "title": "Congress Clearly Frustrated as Embattled Nvidia Chief Plays Dumb",
-      "published_at": "2026-12-03T21:54:00.000Z",
-      "raw_excerpt": "The tension on Capitol Hill today has been palpable. “You want us to believe you’re this naive? I don’t mean any disrespect, but do you think Elvis is still alive?” an incredulous Senator John Kennedy, sporting an unconvinced expression, asked Nvidia CEO Jensen Huang during the proceedings. “Do you think you can land on the Sun if you go at night?” Kennedy’s hyperbolic line of questioning reflected evident frustration of Democrats and Republicans alike on the Senate committee of Banking, Housing, and Urban Affairs as they grilled Huang about Nvidia’s alleged role in chip smuggling, the possible national security risks of his sexual entanglement with a woman believed to be a Chinese spy, and his trustworthiness as an American business leader. Senators from across the political spectrum came armed with questions about what Huang knew, and when he knew it —&nbsp;though if you were to take the executive at his word, he doesn’t know much of anything at all, and only recently discovered that he’s an important guy. The hours-long session, which followed a closed-door hearing with lawmakers yesterday, was the first public congressional hearing over Huang’s conduct as Nvidia’s CEO in the wake of revelations over his reckless extramarital affairs with a customer and at least two reported staffers, including a direct report. The customer, a woman named Alice Huang, helmed a Singapore-based venture called Megaspeed and is suspected by US intelligence of being a Chinese spy working to smuggle Nvidia’s market-leading chips around export controls and into China, as The New York Times revealed last month . Huang wound up resigning, though in an outrageous twist, he returned to his post only about a week later. (President Donald Trump, a close ally of Huang’s and a reported owner of Nvidia stock, took credit for his return, a claim that Huang has pushed back on.) The hearing was nothing short of brutal . Despite Huang’s closeness with Trump and administration figures like Commerce S",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "4f4ff8b026ee496e",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5",
-      "title": "Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close - Barron's",
-      "published_at": "2026-12-03T21:48:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5\" target=\"_blank\">Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "c8072495b3f911e9",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2Q1Q0lzbHNyXzV6X09YZGx3TEhtV053cEJ6bHZzRTd2bUZsLV95YjVWVk9tNUlBZjhCRDdfZzVRbHIxMnJDNVk3QUZmTDdKRzZlYzlFY2tHVnFYMjVpRUs4OFc0UF9UZXdRWklpdkZoaC1PeGpWdV9UaUZIRGJ0MFM5UXNLdEFHdWNHZl9XME1HaXZ5NmR2VzlmTXNtOGZ4R1YwQjdVSFc?oc=5",
-      "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors - Yahoo Finance",
-      "published_at": "2026-12-03T21:46:16.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2Q1Q0lzbHNyXzV6X09YZGx3TEhtV053cEJ6bHZzRTd2bUZsLV95YjVWVk9tNUlBZjhCRDdfZzVRbHIxMnJDNVk3QUZmTDdKRzZlYzlFY2tHVnFYMjVpRUs4OFc0UF9UZXdRWklpdkZoaC1PeGpWdV9UaUZIRGJ0MFM5UXNLdEFHdWNHZl9XME1HaXZ5NmR2VzlmTXNtOGZ4R1YwQjdVSFc?oc=5\" target=\"_blank\">SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8a2c7b38b6ecaef7",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFI2ZGE2cW00TXRPZHBOZC1jakZGTlN0U25XRTcwaGNyUUFZTHVLVWRuNUFic1RzTHduc3hJRDBKM2FtUEpyeFB2MFdzWDRXY3VBd0VWeU9pTHZ4N1dFTy1zVXJzYkw2bkt4NmxuRnlHWTN4VWppMmlmU2l0MnpjcUJTUUp3aFRBX3ZWYU1HVjlMR05iQkFWTEdsLUNTM2Ixb0JlcmRiVFI4VXJxWFZ5eWFfeFpnQQ?oc=5",
-      "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors - Nasdaq",
-      "published_at": "2026-12-03T21:46:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFI2ZGE2cW00TXRPZHBOZC1jakZGTlN0U25XRTcwaGNyUUFZTHVLVWRuNUFic1RzTHduc3hJRDBKM2FtUEpyeFB2MFdzWDRXY3VBd0VWeU9pTHZ4N1dFTy1zVXJzYkw2bkt4NmxuRnlHWTN4VWppMmlmU2l0MnpjcUJTUUp3aFRBX3ZWYU1HVjlMR05iQkFWTEdsLUNTM2Ixb0JlcmRiVFI4VXJxWFZ5eWFfeFpnQQ?oc=5\" target=\"_blank\">SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "2bd38be34115b18c",
-      "source_name": "Payload",
-      "url": "https://payloadspace.com/icon-is-producing-and-selling-simulated-moon-dust/",
-      "title": "ICON is Producing and Selling Simulated Moon Dust",
-      "published_at": "2026-12-03T21:44:10.000Z",
-      "raw_excerpt": "Many agree that lunar regolith poses one of the greatest risks to infrastructure on the Moon. But how do you prepare for and test against something that’s in such short supply on Earth? You make your own. On Thursday, ICON opened a facility in Austin, TX, to produce simulated Moon dust. The aim is for industry to buy the simulant for testing how well its lunar hardware tech will hold up to the real deal on the Moon’s surface. “To build on the Moon, you have to test on Earth with material that behaves like it would on the Moon,” ICON Prime President Will Hurd said in a statement. “We built this capability for our own lunar construction work, and the Texas Space Commission helped us turn it into a product the whole industry can use.” Dust to dust: The facility will make a range of products, which can be ordered in quantities ranging from a few grams to a few tons, including:&nbsp; Mare, which is similar to dust found on the Moon’s volcanic plains. Baseline highland, which is designed to match Apollo 16 samples of the light-colored, elevated regions. Glassy, which includes synthetic silicate glass. Custom, a blend produced to fit customer-provided specifications. Vertical integration: Quality control is conducted with the help of the Colorado School of Mines, which also worked alongside ICON and NASA on the initial batches of simulated regolith.&nbsp; ICON originally made the regolith for itself. It wanted to use the simulated Moon dust to test its tech to build habitats and infrastructure out of regolith on the lunar surface. A ~$700,000 grant from the Texas Space Commission helped pay for the facility to scale production to be able to sell the regolith to others. Early commercial customers include Interlune, which is working to mine He-3 on the lunar surface; Outward Technologies, which is building solar-power tech to enable lunar mining; and ElementUSA, a resource-extraction company focusing on critical minerals. The post ICON is Producing and Selling Simulated Moon",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "89c32a401d2ea1b9",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
-      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX - CNBC",
-      "published_at": "2026-12-03T21:36:46.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5\" target=\"_blank\">Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "b246275911e341e9",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjRMS0tDSUNBNVlMUTU5VTUyX0FQenRoR2dkSElfbTZsbkctNncyNTRGV2dORGtwdk1CbjhZTWFXSFBGQlBKQWtHNlRFRHd3TmZ0M2szM0VCeXJITVJGR2dteTdpdGhnQzBXVnZlc0xJLUdHYjhJRUlNa0RxQUhJcm5BX0VmaWt3SFNOdnUxWDFXVkVVaS1QVm9QZHQ?oc=5",
-      "title": "Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA) - Seeking Alpha",
-      "published_at": "2026-12-03T21:35:51.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjRMS0tDSUNBNVlMUTU5VTUyX0FQenRoR2dkSElfbTZsbkctNncyNTRGV2dORGtwdk1CbjhZTWFXSFBGQlBKQWtHNlRFRHd3TmZ0M2szM0VCeXJITVJGR2dteTdpdGhnQzBXVnZlc0xJLUdHYjhJRUlNa0RxQUhJcm5BX0VmaWt3SFNOdnUxWDFXVkVVaS1QVm9QZHQ?oc=5\" target=\"_blank\">Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f634b1b984f40480",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRG5xWHFEMnk1Y2xiY0U5OTlJV2VkSjlJTkM4Ql9fMU1xazdxQU4xZ1hjelBYZmZkWWV3N2pOVGJaMVR1cEdoems1dm9SbkkzM054Z1U1dS1md01ycmt1VXU4V0FsYnBsOW5mRzktdE1KcklxZkxTMk55a0Z1QWI3c1Q3d0xFa2x1dkRxVkx1aHRYcWM1MU9TV1ZjZWl5YkhlcjRucU5JQzdwWmM?oc=5",
-      "title": "SpaceX set for Friday morning launch with chance for sonic boom - Orlando Sentinel",
-      "published_at": "2026-12-03T21:30:54.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRG5xWHFEMnk1Y2xiY0U5OTlJV2VkSjlJTkM4Ql9fMU1xazdxQU4xZ1hjelBYZmZkWWV3N2pOVGJaMVR1cEdoems1dm9SbkkzM054Z1U1dS1md01ycmt1VXU4V0FsYnBsOW5mRzktdE1KcklxZkxTMk55a0Z1QWI3c1Q3d0xFa2x1dkRxVkx1aHRYcWM1MU9TV1ZjZWl5YkhlcjRucU5JQzdwWmM?oc=5\" target=\"_blank\">SpaceX set for Friday morning launch with chance for sonic boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Orlando Sentinel</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f4ed9470a8b33807",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmtTNzJIMk1KUWVFS2NqRndybXNlYWZHX0VuQUxGMU9hTFAzV2dHSjd1bzlQdnRTT3JySFpnUmw2dVE1UkV4dkxUcHpud3hXSllNZzRtLWhFUGNJMC1yUTBqQzBVbmJ4Rzl0eXU1UkVaSVBZTEhYZmQ1eHhraDZKYm5DZ3Q1a3hndkZGX3dEVVlZR3JJQjZGSGNQcll1WGg4RUdaQktnaDJ0eWxo?oc=5",
-      "title": "Tesla and SpaceX are 'making progress' on a potential merger, but 'cannot guarantee' agreement will be reached - Business Insider",
-      "published_at": "2026-12-03T21:28:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxObmtTNzJIMk1KUWVFS2NqRndybXNlYWZHX0VuQUxGMU9hTFAzV2dHSjd1bzlQdnRTT3JySFpnUmw2dVE1UkV4dkxUcHpud3hXSllNZzRtLWhFUGNJMC1yUTBqQzBVbmJ4Rzl0eXU1UkVaSVBZTEhYZmQ1eHhraDZKYm5DZ3Q1a3hndkZGX3dEVVlZR3JJQjZGSGNQcll1WGg4RUdaQktnaDJ0eWxo?oc=5\" target=\"_blank\">Tesla and SpaceX are 'making progress' on a potential merger, but 'cannot guarantee' agreement will be reached</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "7709aa125fac5edf",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC1JSjREdzNZYWJnRUczTVZUbVBxeGRnYXVLOVpLMFhBcTdDemt4MzY5Q3FlNDNMcmFtbjF3NXRLenBTMTlMcEZaY0lUQi1vcTRpSFpBTlNYWWphZFJkNGx2bFk2Z3ZTNElVOTNpVmRlQVA2cUp0WDFabGhTTHBFRWs2cGhhSThxal92ZGFaSnhvZjNLdXlSNE9QZUk5cGZacFVpNkJnN0ZrQQ?oc=5",
-      "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors - The Motley Fool",
-      "published_at": "2026-12-03T21:26:16.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC1JSjREdzNZYWJnRUczTVZUbVBxeGRnYXVLOVpLMFhBcTdDemt4MzY5Q3FlNDNMcmFtbjF3NXRLenBTMTlMcEZaY0lUQi1vcTRpSFpBTlNYWWphZFJkNGx2bFk2Z3ZTNElVOTNpVmRlQVA2cUp0WDFabGhTTHBFRWs2cGhhSThxal92ZGFaSnhvZjNLdXlSNE9QZUk5cGZacFVpNkJnN0ZrQQ?oc=5\" target=\"_blank\">SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "bcd7c0e8d63e397b",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/future-society/cloudflare-vagueposting-end-of-internet",
-      "title": "The CEO of Cloudflare Is “Vagueposting About the End of the Internet,” Saying He’s Been Briefed on Something Terrifying",
-      "published_at": "2026-12-03T21:25:52.000Z",
-      "raw_excerpt": "It seemingly came out of nowhere when on Wednesday the National Security Agency warned organizations to transition to stronger encryption standards that can withstand attacks of quantum computers. The stunning announcement was backed by a rare joint statement from titans of the tech industry, including Google, Apple, OpenAI, Anthropic, and Microsoft. Cloudflare, the major internet services and cybersecurity firm, was also part of that announcement. But its CEO Matthew Prince went the extra step of casting an even greater sense of ominous mystery on the proceedings. Quoting his company’s own post about the joint statement on X, he wrote : “Do not ignore this. Do not underestimate it.”&nbsp; “Yes, we were briefed on something. Yes, it’s a big deal,” he added. “No, we can’t give you all the details yet.” Prince’s warnings generated as much alarm as they did frustration. Many accused him of fear mongering and being intentionally cryptic, with Forbes contributor Paul Tassi opining that Prince was “vagueposting about the end of the internet.” His company was one of the few chosen by the US government to act as credible harbingers on the threat that quantum systems pose to cybersecurity, and Prince was seemingly cashing in on the moment to spread more fear and boost his company’s position as an authority on this novel threat. The quantum announcement sparked a mass crypto selloff , with Bitcoin falling by nearly 12 percent on Thursday. At a price of around $52,000, it’s the lowest price the token has hit since August 2024. (In theory, the thinking goes, quantum machines could break the encryption algorithms that make crypto transactions secure.) Incidentally, though, the news has done wonders for Cloudflare’s stock, which surged by 15 percent today. To understand why, the company acts as a middleman between websites and visiting users, and part of that role involves providing an extra layer of security. To that end, Cloudflare has enabled post-quantum encryption on its web",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "aee77711831ea8f9",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblBCWFBUdV9kdHBBTmZTUmdsSXdZQWxFZ3dGTzliN0ZGTVBRX211QWhwbHU4N3NVcnZvMzNyV21KS3BHNkhIcG5iZVhfN0NTSVg0ZGk1VmxDSWpnV2daLWo4VmQxaEhlZDlkRUFOOFhmajVoRGRyUDFjSWxhbGNrVVU1S3lHWDJTS0ZYWHR4WnE3VVFMMTdySTJYd0d5WENwTnI1NTRxcWtKTHNwVEdWWUMzeWE3QQ?oc=5",
-      "title": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’ - Yahoo Finance",
-      "published_at": "2026-12-03T21:23:50.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOblBCWFBUdV9kdHBBTmZTUmdsSXdZQWxFZ3dGTzliN0ZGTVBRX211QWhwbHU4N3NVcnZvMzNyV21KS3BHNkhIcG5iZVhfN0NTSVg0ZGk1VmxDSWpnV2daLWo4VmQxaEhlZDlkRUFOOFhmajVoRGRyUDFjSWxhbGNrVVU1S3lHWDJTS0ZYWHR4WnE3VVFMMTdySTJYd0d5WENwTnI1NTRxcWtKTHNwVEdWWUMzeWE3QQ?oc=5\" target=\"_blank\">Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "7d6c198192b21f86",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ25uUHZ5M20zYzRteTRsQWl3NmVfLUxhMmw4R1pGR0V3cjZ0eFhnM0tEcjk5RG1JRVlyRkd5eVNzWGhDZExuRWxPUjhJMUlyVVNXVU5LWlNiSXM0RkxGLUI3ZzFWR3JtOFVFVHRaazFBQm1pSXd1czhWc1lQOHpJeklpUlhnUHIyOExYWWxmVjNnWnA5YVFOVFlqRGFkdVlOWlZz0gHfAUFVX3lxTFAwUWNCSWtUMmJIQlIwX1U5ZERPYXk2cllmNHRFdWhRR0V3azJUSnh3U3d0ZEZ4Z3lMaVV5bGpNcE9GTzA2OVA1N0I2d0gzQjZFMkhlU19mdkFIc2ZZYkZnMEpTdGNDWC03eDlKZE9MZWZPb1ZXdzMwSHV2d2dTZm5HRFoyWVplcF9mOEQtY2xLUjdZS3JPTVlfTXF1M215SGNNRXp6bEgzZGVWa3J2ajJhSG1aaTBrUmh5WHRJWG1iVmhBSGxGODFqcmpZeEZOY2cteFYzZXVvOERPVFhnRW8?oc=5",
-      "title": "Elon Musk SpaceX Tesla Merger Could Be Announced By Christmas - Coinpedia",
-      "published_at": "2026-12-03T21:21:15.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ25uUHZ5M20zYzRteTRsQWl3NmVfLUxhMmw4R1pGR0V3cjZ0eFhnM0tEcjk5RG1JRVlyRkd5eVNzWGhDZExuRWxPUjhJMUlyVVNXVU5LWlNiSXM0RkxGLUI3ZzFWR3JtOFVFVHRaazFBQm1pSXd1czhWc1lQOHpJeklpUlhnUHIyOExYWWxmVjNnWnA5YVFOVFlqRGFkdVlOWlZz0gHfAUFVX3lxTFAwUWNCSWtUMmJIQlIwX1U5ZERPYXk2cllmNHRFdWhRR0V3azJUSnh3U3d0ZEZ4Z3lMaVV5bGpNcE9GTzA2OVA1N0I2d0gzQjZFMkhlU19mdkFIc2ZZYkZnMEpTdGNDWC03eDlKZE9MZWZPb1ZXdzMwSHV2d2dTZm5HRFoyWVplcF9mOEQtY2xLUjdZS3JPTVlfTXF1M215SGNNRXp6bEgzZGVWa3J2ajJhSG1aaTBrUmh5WHRJWG1iVmhBSGxGODFqcmpZeEZOY2cteFYzZXVvOERPVFhnRW8?oc=5\" target=\"_blank\">Elon Musk SpaceX Tesla Merger Could Be Announced By Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpedia</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "15a221bf36b4ba86",
-      "source_name": "Via Satellite",
-      "url": "https://www.satellitetoday.com/launch/2026/12/03/eutelsat-set-to-begin-oneweb-renewal-launches-with-spacex-this-weekend/",
-      "title": "Eutelsat Set to Begin OneWeb Renewal Launches With SpaceX This Weekend",
-      "published_at": "2026-12-03T21:20:30.000Z",
-      "raw_excerpt": "Eutelsat and SpaceX are targeting Sunday, Dec. 6 for the first launch in the OneWeb renewal program. The launch from Vandenberg Space Force Base in California is set to launch 32 satellites. The launch is planned for Dec. 6 at 7:54 a.m. local time, PST. It will be the first OneWeb launch since October of 2024, which was also a SpaceX launch of 20 satellites in the first-generation constellation. Eutelsat has ordered a total of 669 satellites from Airbus Defence and Space to renew the OneWeb constellation. Airbus recently delivered the 32 satellites for this launch, which were part of a 100-satellite order placed in late 2024. These mark the first OneWeb satellites built in Toulouse, France; previous OneWeb satellites were built in Florida. Airbus U.S. Space & Defense recently announced a deal to divest the U.S. manufacturing business to Cerberus Capital Management. “The program will renew and enhance the OneWeb constellation, supporting the long-term continuity and evolution of the network,” Eutelsat said in a statement. The post Eutelsat Set to Begin OneWeb Renewal Launches With SpaceX This Weekend appeared first on Via Satellite .",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "73d9f46e73b507b0",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWdfVXYxOHpTel9JSW1pTjFwb0did1k0YTB5dHFrVHVMOTRROXh4YkdiRXZWRS1JN2tmbmR3QXdERkNjMHQtZGVVU1RkS2syOS1MXzNZQkw4bmRjdEQ3SURXMFJ2Sk9nMldiWXE1YVF5d2NPUWM0U1QxeERWOGpJTFF2My1OY2pJVnd1V1lRZkZFRnpjYWtiOFgwYk81amd2ODlmQ2NFUFdpSU9vTnVnN1FDLXlzTkRKTldYVA?oc=5",
-      "title": "Eutelsat Set to Begin OneWeb Renewal Launches With SpaceX This Weekend - Via Satellite",
-      "published_at": "2026-12-03T21:20:30.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWdfVXYxOHpTel9JSW1pTjFwb0did1k0YTB5dHFrVHVMOTRROXh4YkdiRXZWRS1JN2tmbmR3QXdERkNjMHQtZGVVU1RkS2syOS1MXzNZQkw4bmRjdEQ3SURXMFJ2Sk9nMldiWXE1YVF5d2NPUWM0U1QxeERWOGpJTFF2My1OY2pJVnd1V1lRZkZFRnpjYWtiOFgwYk81amd2ODlmQ2NFUFdpSU9vTnVnN1FDLXlzTkRKTldYVA?oc=5\" target=\"_blank\">Eutelsat Set to Begin OneWeb Renewal Launches With SpaceX This Weekend</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Via Satellite</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "89593f17f85be898",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTRkQUQyYVh6M2dvTVR2NmkwUExSMzNtQ2taV2dOQVBIN05kWU1idTIxM0h3WGFUbkx1TnhmT2plUWYwR0pjR3pXdVp1REZUTXo3QzNJR1laSThXZzRvWU5wazVNV2J3YzlrRUN4WjI5MTlsMzlEVGkyRGU4ZDVmUFNqaw?oc=5",
-      "title": "The Sale of Boca Chica State Park to Elon Musk’s SpaceX is Back on the Agenda - Texas Monthly",
-      "published_at": "2026-12-03T21:18:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTRkQUQyYVh6M2dvTVR2NmkwUExSMzNtQ2taV2dOQVBIN05kWU1idTIxM0h3WGFUbkx1TnhmT2plUWYwR0pjR3pXdVp1REZUTXo3QzNJR1laSThXZzRvWU5wazVNV2J3YzlrRUN4WjI5MTlsMzlEVGkyRGU4ZDVmUFNqaw?oc=5\" target=\"_blank\">The Sale of Boca Chica State Park to Elon Musk’s SpaceX is Back on the Agenda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Texas Monthly</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "13e37cdfff546835",
-      "source_name": "Via Satellite",
-      "url": "https://www.satellitetoday.com/launch/2026/12/03/amazon-doubles-down-on-blue-origin-with-120-launch-order/",
-      "title": "Amazon Doubles Down on Blue Origin With 120-Launch Order",
-      "published_at": "2026-12-03T21:16:46.000Z",
-      "raw_excerpt": "Amazon doubled down on its relationship with Blue Origin, ordering 120 launches for the next generation of the Amazon Leo constellation, with plans to begin flights in 2029. The deal makes Blue Origin the largest launch provider for Amazon Leo. Jeff Bezos founded both Amazon and Blue Origin, but they are separate companies. Amazon already has 24 New Glenn launches on contract with Blue Origin to help deploy its first-generation satellite system. These launches haven’t started yet, as New Glenn is currently grounded after the launch pad explosion during a hotfire test in late May. The new agreement announced Thursday includes another 50 launches on the standard New Glenn 7×2 model and 70 launches on the larger, New Glenn 9×4 rocket. These launches are planned to deliver more than 5,000 Gen 2 Amazon Leo, and the planned direct-to-device (D2D) satellites. Amazon is planning more than 7,000 satellites in the Leo Gen 2 system, and has filed for more than 5,000 satellites in the D2D system . “This agreement locks in critical launch capacity to bring the next generation of Amazon Leo to hundreds of millions of customers around the world,” said Rajeev Badyal, vice president of Amazon Leo. “The combination of a large, reusable rocket like New Glenn and dedicated infrastructure will allow us to launch bigger payloads, increase deployment rates, and reduce long-term costs.” Blue Origin described the agreement as “firm orders,” giving insight into how it plans to ramp up its launch cadence. The launcher will likely have to dedicate capacity for its own constellation — Blue Origin has filed for around 5,400 satellites for TeraWave, and more than 51,000 satellites for its orbital data center concept, Project Suncatcher. Blue Origin stated it is expanding its “operations infrastructure to support a high launch cadence and fulfill its manifest for all customers.” Amazon Leo had a flurry of announcements in the past few days, from winning an in-flight connectivity deal with Allegian",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "5eab1336020fdac9",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOEpGQ1JBV283TXZhZXhFWGIyNTA4amNkSHlzdnFKaTBvTHhkMzVscGQtdk1WMXhiNElpVUR6NlBia2pFQW9Ld01xOENIV1pXUVgtU3JrSkdNMEhHR1hkRjlnc1hmelFrQ1hZZlpxMTZQdDlJWDM5dE1xTDBiUmN0dnktOVo1U2h5UEFIeTJ5Y3d2d1BkbW5SUw?oc=5",
-      "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business - Yahoo Finance",
-      "published_at": "2026-12-03T21:10:18.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQOEpGQ1JBV283TXZhZXhFWGIyNTA4amNkSHlzdnFKaTBvTHhkMzVscGQtdk1WMXhiNElpVUR6NlBia2pFQW9Ld01xOENIV1pXUVgtU3JrSkdNMEhHR1hkRjlnc1hmelFrQ1hZZlpxMTZQdDlJWDM5dE1xTDBiUmN0dnktOVo1U2h5UEFIeTJ5Y3d2d1BkbW5SUw?oc=5\" target=\"_blank\">SpaceX and Tesla Are Both Betting Big on This $100 Billion Business</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "c1669ed7e8151d17",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjEzVkRTQTNqNlBYUkhVMnFNTDZ1UkFzanctN054RWkxTmw2SlEwZThzTlhZSm52NnowbzVWZ3JNOUI1OVdVQTZoeFhPbXRaa0E2ZDZQb3RJOFpOVEVVQTAwVWs5ZjZ6YmdMZlFOb3dNamx5VGpqOENRN3FJM1Jkcl9ocnZiYW1ST2t6aTZUMFRlUHVN?oc=5",
-      "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business - Nasdaq",
-      "published_at": "2026-12-03T21:10:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjEzVkRTQTNqNlBYUkhVMnFNTDZ1UkFzanctN054RWkxTmw2SlEwZThzTlhZSm52NnowbzVWZ3JNOUI1OVdVQTZoeFhPbXRaa0E2ZDZQb3RJOFpOVEVVQTAwVWs5ZjZ6YmdMZlFOb3dNamx5VGpqOENRN3FJM1Jkcl9ocnZiYW1ST2t6aTZUMFRlUHVN?oc=5\" target=\"_blank\">SpaceX and Tesla Are Both Betting Big on This $100 Billion Business</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "385b7a87c9befba2",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS1BNU0dmTllHT1daMWJvM3Jhb3JBSnhTRHZMNDU3M0d2M0lJc19DTzFEZTloa2ZJd1V2UURqYk5XRUM4TGhFSnctMG56TU9rMHRLMUl0RXRXS1RxemYwQWVuSmtaSFFsN3EwMmRWRHlnZW92ZTBKeE5HdGd4MVc1YjZaTFdoeXhfbTdqb19WTUljTlpIeHgzTzNEWDZqT21NVGs5RXJWeUxCanhEZ3E4aHE2MjVLTVAtMXFV?oc=5",
-      "title": "SpaceX agreements benefit port: MOU includes $14.4 million in guaranteed revenue - MyRGV.com",
-      "published_at": "2026-12-03T21:08:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS1BNU0dmTllHT1daMWJvM3Jhb3JBSnhTRHZMNDU3M0d2M0lJc19DTzFEZTloa2ZJd1V2UURqYk5XRUM4TGhFSnctMG56TU9rMHRLMUl0RXRXS1RxemYwQWVuSmtaSFFsN3EwMmRWRHlnZW92ZTBKeE5HdGd4MVc1YjZaTFdoeXhfbTdqb19WTUljTlpIeHgzTzNEWDZqT21NVGs5RXJWeUxCanhEZ3E4aHE2MjVLTVAtMXFV?oc=5\" target=\"_blank\">SpaceX agreements benefit port: MOU includes $14.4 million in guaranteed revenue</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyRGV.com</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "65f0dfce96ccd277",
-      "source_name": "Via Satellite",
-      "url": "https://www.satellitetoday.com/manufacturing/2026/12/03/new-manufacturer-parallax-space-targets-constellation-building/",
-      "title": "New Manufacturer Parallax Space Targets Constellation-Building",
-      "published_at": "2026-12-03T21:07:38.000Z",
-      "raw_excerpt": "New satellite manufacturer Parallax Space emerged from stealth mode on Thursday, aimed at building constellations for governments and businesses. The company has been in operation for 18 months and said it has already launched payloads and satellites to space on recent rideshare missions. Parallax explained its approach as a turnkey system for businesses and governments that want to launch constellations in space but do not have the expertise to build it independently. The company aims to bring together component suppliers, payload designs, spacecraft bus, and launch into one offering to remove the complexity for customers. The company is co-founded by Thomas Salzman and Rory Hofstatter. CEO Salzman has held spacecraft roles at Millennium Space Systems, Rocket Lab and most recently as director of spacecraft for Apex Space. COO Hofstatter was previously COO of Millennium, and has experience at Northrop Grumman as well. Parallax said it had a restricted mission on the July 2026 SpaceX Transporter-17 mission, where it flew hosted payloads on two satellites. It also launched a pair of spacecraft on the Transporter-18 mission in October in a commercial communications constellation test. It plans for an additional two-satellite mission in 2027. “Building a single satellite is one challenge. Building hundreds of satellites that provide global scale solutions is an entirely different one,” Hofstatter commented. “Traditional production models aren’t designed for that level of volume and flexibility. At Parallax, we’re developing a modular manufacturing system that can adapt to different spacecraft configurations while maintaining the consistency and repeatability needed to scale.” The company plans to build a manufacturing hub in Denver. The post New Manufacturer Parallax Space Targets Constellation-Building appeared first on Via Satellite .",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "edb080fa361c80a5",
-      "source_name": "Launch Library 2 (TheSpaceDevs)",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
-      "title": "Falcon 9 Block 5 | OneWeb 21",
-      "published_at": "2026-12-03T21:07:22.000Z",
-      "raw_excerpt": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "bdb7c25eedffa9b0",
-      "source_name": "NASASpaceflight",
-      "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-      "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-      "published_at": "2026-12-03T21:01:59.000Z",
-      "raw_excerpt": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on Thursday, Dec. 3, at an altitude of around 3,200 km on its way to the Jupiter system. The spacecraft passed closest to Earth at 20:14 UTC west of Africa. The Earth flyby will put Europa Clipper on a path toward Jupiter, where it will arrive in April 2030, some 40 months after this week’s flyby of our home world. When the spacecraft reaches Jupiter, it will go into orbit around “the king of the planets” and make many flybys of the moon Europa, thought to have an ocean underneath its icy crust. Europa Clipper, a joint project of JPL and the Johns Hopkins University Applied Physics Laboratory, is the heaviest NASA interplanetary spacecraft ever flown. The spacecraft masses over 6,000 kg, including 2,750 kg of propellant, and is equipped with a suite of nine scientific instruments to measure Europa’s global ocean and surface, and to analyze if the Europan ocean is habitable. The mission launched from the Kennedy Space Center Launch Complex 39A on Oct. 14, 2024, aboard a SpaceX Falcon Heavy, but the rocket could not get the large spacecraft on a direct trajectory to Jupiter. An earlier plan to launch Europa Clipper on SLS would have gotten it on a direct trajectory to Jupiter without flybys, but the probe was not a suitable payload for SLS without extensive work. This caused a change in plans toward the Falcon Heavy, which could at least get the spacecraft past escape velocity from Earth. See Also Europa Clipper Updates Space Science Section NSF Store Click here to Join L2 Mission planners fashioned a trajectory with flybys of Mars and Earth to get Europa Clipper to Jupiter, and the October 2024 launch window got Europa Clipper on a trajectory to the Red Planet for its first flyby, using that year’s Mars transfer window. The spacecraft successfully flew by Mars on March 1, 2025, at an altitude of 884 km above the surface, adjusting its trajectory to fly by Earth in December",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f06e9d73e9773ae0",
-      "source_name": "SEC EDGAR 8-K feed: IRDM",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000055/0001418819-26-000055-index.htm",
-      "title": "8-K - Current report",
-      "published_at": "2026-12-03T21:01:38.000Z",
-      "raw_excerpt": "&lt;b&gt;Filed:&lt;/b&gt; 2026-12-03 &lt;b&gt;AccNo:&lt;/b&gt; 0001418819-26-000055 &lt;b&gt;Size:&lt;/b&gt; 136 KB&lt;br&gt;Item 7.01: Regulation FD Disclosure",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "71dd855249c28b2c",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
-      "title": "BBC Inside Science",
-      "published_at": "2026-12-03T21:00:00.000Z",
-      "raw_excerpt": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
-      "fetched_at": "2026-12-06T00:34:36.136Z",
-      "consumed": true
-    },
-    {
-      "id": "ec329c36761ddb29",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
-      "title": "BBC Inside Science",
-      "published_at": "2026-12-03T21:00:00.000Z",
-      "raw_excerpt": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "b922596db15eb50c",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTc4enlUTWxUdHRkcDVabndUa0xaZzc5MXg3cHE3MkV1RmVvcTltTFhkN0Nod29Pc1c4a0ZxazhpZlRyZFlDNldzWnFCS0Q5XzN0MU5pMmtxOXVjTkdSb3ByRGdqSGNQTzJCNURTal9RaF9JNk92X1RjeGlnUEZZS0swUTNuWTBRRnQtcjM2Y3cwZE9KYnMyWHh2T200ZWdVSTJYaklIU0RUS0paQ2NzcS12clhtbC1B?oc=5",
-      "title": "SpaceX authorized to launch 1 million satellites to put data centers in space - Environment America",
-      "published_at": "2026-12-03T20:56:28.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTc4enlUTWxUdHRkcDVabndUa0xaZzc5MXg3cHE3MkV1RmVvcTltTFhkN0Nod29Pc1c4a0ZxazhpZlRyZFlDNldzWnFCS0Q5XzN0MU5pMmtxOXVjTkdSb3ByRGdqSGNQTzJCNURTal9RaF9JNk92X1RjeGlnUEZZS0swUTNuWTBRRnQtcjM2Y3cwZE9KYnMyWHh2T200ZWdVSTJYaklIU0RUS0paQ2NzcS12clhtbC1B?oc=5\" target=\"_blank\">SpaceX authorized to launch 1 million satellites to put data centers in space</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Environment America</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "05ed73911b71ca6c",
-      "source_name": "Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-      "published_at": "2026-12-03T20:54:01.000Z",
-      "raw_excerpt": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. The asteroid is named 162173 Ryugu, but it's also known as 1999 JU3. Hayabusa2 lifted off from the Tanegashima Space Center on a Japanese H-IIA rocket. It arrived at the asteroid three and a half years later in 2018. The Hayabusa2 spacecraft brought along four small rovers to drop on the surface of asteroid Ryugu . After searching for a good landing site, the Hayabusa2 mothership touched down to Ryugu's surface twice in 2019, scooping up some asteroid dirt each time, and returned the samples to Earth on Dec. 5, 2020. By studying the asteroid sample up close, scientists hope to learn more about the history of our solar system. Japan's asteroid-sampling Hayabusa2 mission rises into the sky just after launching on Dec. 3, 2014 local Japan time (Dec. 2 ET). (Image credit: JAXA) Why it mattered Japan made history in 2010 when its f irst Hayabusa spacecraft returned the first samples of an asteroid (that one was called Itokawa ) to Earth. But once wasn't enough for the Japan Aerospace Exploration Agency (JAXA). That's where Hayabusa2 came in. The spacecraft, which arrived at asteroid Ryugu in mid-2018, carried six primary instruments and lander called Mascot, alongside its rover. While the mission was the second asteorid sample-return for Japan, the country made history by deploying the first hopping rovers, called Minerva-II , on an asteroid. An artist's illustration of Hayabusa2 at asteroid Ryugu Akihiro Ikeshita/JAXA The 3,000-foot-wide (900 meters) asteroid Ryugu, as seen by Japan's Hayabusa2 probe in June 2018. JAXA, University of Tokyo, Kochi University, Rikkyo University, Nagoya University, Chiba Institute of Technology, Meiji University, University of Aizu, AIST The Hayabusa2 mission's MINERVA-II1B rover (OWL) snapped this photo of asteroid Ryugu right before hopping across the asteroid's surface on Sept. 22, 2018, at 8:46 p.m. EDT (0046 a.m. GMT on Sept. 23).",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "a7033543c9eda8e0",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0w1SFJITlVhZmZRREhRVGRXUFI2VnZsZzR0Z0pjc0VYdVFoU0dmdVd3aDZuMXR3bWs5UkNIX2NocF9XQnlkV3hOOWxVakRZWlE3cFlDb1ZUMENZQWIzLUJiV242eU9jVE03MjhJcEU4V252UnBPWmthdW5nbzdfY1JXSVlwV1JVQTN4b3Z3X1hjZ3Y1dHpCTnZlM2xRSTlob1dWR09sNjFxTi1iOXZjZmxB?oc=5",
-      "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business - The Motley Fool",
-      "published_at": "2026-12-03T20:50:18.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0w1SFJITlVhZmZRREhRVGRXUFI2VnZsZzR0Z0pjc0VYdVFoU0dmdVd3aDZuMXR3bWs5UkNIX2NocF9XQnlkV3hOOWxVakRZWlE3cFlDb1ZUMENZQWIzLUJiV242eU9jVE03MjhJcEU4V252UnBPWmthdW5nbzdfY1JXSVlwV1JVQTN4b3Z3X1hjZ3Y1dHpCTnZlM2xRSTlob1dWR09sNjFxTi1iOXZjZmxB?oc=5\" target=\"_blank\">SpaceX and Tesla Are Both Betting Big on This $100 Billion Business</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "3b4d694722f6dbfe",
-      "source_name": "Bluesky search: satellite constellation",
-      "url": "https://bsky.app/profile/rosesbloom24.bsky.social/post/3n3s5jak3cb2h",
-      "title": "@rosesbloom24.bsky.social on Bluesky",
-      "published_at": "2026-12-03T20:47:34.365Z",
-      "raw_excerpt": "specific sections of the front line for several hours a day. About 250–300 satellites are needed to provide around-the-clock coverage of the combat zone,\" Kots ⁠wrote on ​Telegram. He said the satellite constellation was scheduled to be expanded to that size next ​year.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "fc284b85b5a8bd7b",
-      "source_name": "Bluesky search: earth observation satellite",
-      "url": "https://bsky.app/profile/spacerace3000.bsky.social/post/3n3s4kdm2sv2f",
-      "title": "@spacerace3000.bsky.social on Bluesky",
-      "published_at": "2026-12-03T20:30:17.142Z",
-      "raw_excerpt": "Vietnam's first radar satellite, LOTUSat-1, is built and waiting. Japan, which paid for it with aid money, now says launch is in 2027, after the original February 2025 date slipped over Epsilon-S rocket tests. It's meant for disaster response and agriculture.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "a4b9721b0c210e8a",
-      "source_name": "Ars Technica space",
-      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-      "published_at": "2026-12-03T20:22:32.000Z",
-      "raw_excerpt": "What is red, white, and blue, a nod to the first Moon landing, and appears in the original Rocky movie released 50 years ago? If you answered \"Apollo Creed in his boxing trunks,\" that is a good guess! It is also incorrect, but it would likely be the most popular answer if this were a poll. Rather, the answer is much more subtle , so much so that you probably need to have lived through that era or be an avid space enthusiast—if not also a space memorabilia collector—to know what it is, let alone spot it on screen. Someone like Steve Kristal. Read full article Comments",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "21ef2eb7f785605e",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/artificial-intelligence/ai-agents-black-friday",
-      "title": "AI Is Supposed to be the Future of Shopping, But Basically No One Used AI Agents to Nab Deals on Black Friday, the Busiest Shopping Event of the Year",
-      "published_at": "2026-12-03T20:19:01.000Z",
-      "raw_excerpt": "Think of how many times you’ve heard AI companies boast that their shiny new agents can shop for you and find you the best deals. It is, pun intended, one of the tech’s biggest selling points, according to the people actually building AI agents (that and making restaurant reservations , for some reason). But is the idea catching on? Based on this year’s post-Thanksgiving shopping bonanza, it doesn’t look like it. Between Black Friday and Cyber Monday, the payment processor Stripe, whose digital wallet Link is used to connect AI assistants to bank accounts, recorded just $20 million in orders placed by AI agents, according to the New York Times . That’s barely enough to qualify as a rounding error; during last year’s Black Friday to Cyber Monday, the busiest shopping week on the calendar, Stripe processed $40 billion in total payments, per the reporting. “The numbers speak for themselves,” Brian Stempeck, a cofounder of Evertune, a startup that tracks how brands are being portrayed by AI models, told the NYT . “The agentic growth is definitely disappointing.” AI companies have placed a heavy emphasis on agents this year, entering the mainstream with Meta’s buzzy Muse AI assistant. As opposed to old-fashioned chatbots, agents can automate more complex tasks, control a computer, and take actions on your behalf. But despite the initial hype around agents like Muse, the jury’s still out if they’ll become a mainstay among casual consumers — and, perhaps more importantly, if they’ll be profitable, since they’re more costly to run than chatbots. Meta, for example, is putting all its hopes in transaction fees that its agents make through online check outs as a way of offsetting the cost of running Muse agents, which are free to use. On top of the privacy and security concerns that come with giving an AI model control of your wallet, companies right now are learning that there may be a limit to how much of our lives we’re willing to automate. People not only enjoy shopping, a",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "d85280445df58fcd",
-      "source_name": "Bluesky search: satellite constellation",
-      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n3s3qgmpsd2h",
-      "title": "@astronomybot.bsky.social on Bluesky",
-      "published_at": "2026-12-03T20:15:47.252Z",
-      "raw_excerpt": "...FB, CA, USA Orbit: Low Earth Orbit Mission Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "2667d49fbc038656",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5",
-      "title": "Tesla and SpaceX could merge by Christmas: Report - Yahoo Finance",
-      "published_at": "2026-12-03T20:08:17.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5\" target=\"_blank\">Tesla and SpaceX could merge by Christmas: Report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-06T00:34:36.136Z",
-      "consumed": true
-    },
-    {
-      "id": "8e73b443ab9a7aba",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-      "title": "Watch: World's largest wildlife crossing opens in California",
-      "published_at": "2026-12-03T20:03:29.000Z",
-      "raw_excerpt": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8457b6855493c678",
-      "source_name": "Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-      "published_at": "2026-12-03T20:00:00.000Z",
-      "raw_excerpt": "Two of Jeff Bezos' companies just signed a record-breaking rocket deal. Amazon just ordered 120 launches of Blue Origin's powerful New Glenn rocket, which will go toward building and maintaining the next iteration of the Amazon Leo broadband constellation in low Earth orbit (LEO). The companies did not disclose the value of the contract, but it's likely the richest launch deal in spaceflight history. The previous record holder was the 2022 contract that Amazon signed with multiple providers for 68 Leo liftoffs, which was worth an estimated $10 billion, according to Ars Technica . Amazon Leo (previously known as Project Kuiper) is the company's version of SpaceX's Starlink , which provides broadband service to customers around the globe via a constellation of more than 11,000 satellites. Amazon Leo isn't up and running yet; it's expected to begin initial service \"in the coming weeks, with global coverage to follow,\" Blue Origin said in a statement on Thursday (Dec. 3). And won't be that big, at least not in its early incarnations. The first network will consist of roughly 3,200 satellites, about 430 of which have gone up to date across 15 different launches by multiple rockets — SpaceX's Falcon 9 , United Launch Alliance's (ULA) Atlas V and Arianespace's Ariane 6 . New Glenn and ULA's Vulcan Centaur are part of that 2022 launch deal as well, but those two rockets have yet to deploy any Amazon Leo satellites successfully. Vulcan tried to do so on Nov. 15 but suffered a problem with its first stage, which led to the loss of the payloads . New Glenn is dealing with issues of its own at the moment. The partially reusable rocket failed to deliver AST SpaceMobile's BlueBird 7 satellite to the proper orbit on its most recent flight, which occurred on April 19. Then, on May 28, New Glenn exploded during a routine prelaunch test, severely damaging Launch Complex 36A (LC-36A) at Cape Canaveral Space Force Station in Florida. Blue Origin is repairing LC-36A and building a new p",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f8919f10be1860ec",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOVczaW1tYXVRUzloWklmaTlmc3E0bXVfUnlnOGVOX25CR0pVd1lsNG9iU2l0SkcwYVBkWGlkZTZ3MmxldWFKNGNGLWQzbllKUVM3czNaV3FPNlczTVhVeFVWT3RaVTVobkl2X0JLdGVFLThRd2lPdmlCSVdzb1Y3aDJTb0hOcHEwcGZNZw?oc=5",
-      "title": "Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback? - Nasdaq",
-      "published_at": "2026-12-03T19:42:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQOVczaW1tYXVRUzloWklmaTlmc3E0bXVfUnlnOGVOX25CR0pVd1lsNG9iU2l0SkcwYVBkWGlkZTZ3MmxldWFKNGNGLWQzbllKUVM3czNaV3FPNlczTVhVeFVWT3RaVTVobkl2X0JLdGVFLThRd2lPdmlCSVdzb1Y3aDJTb0hOcHEwcGZNZw?oc=5\" target=\"_blank\">Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "342ed1f23fab658a",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/future-society/jensen-huang-employee-relationship-on-leave",
-      "title": "You Know Jensen Huang’s Employee Who He Had an Inappropriate Relationship With? She’s Been Put on Leave by Nvidia While Huang Was Reinstated",
-      "published_at": "2026-12-03T19:34:07.000Z",
-      "raw_excerpt": "Following today’s disastrous three-hour grilling of disgraced Nvidia CEO Jensen Huang, some clear losers are emerging. Besides Huang himself , the still-widening scandal has also implicated senior Trump officials, who purportedly orchestrated an extensive effort to keep Huang unaware of what was going on while also enabling the smuggling of Nvidia chips into China, possibly thwarting existing export laws. And that’s not all the people who stand to lose. Nvidia healthcare VP Kimberly Powell — one of several subordinates Huang admitted to having an extramarital affair with — has mysteriously disappeared from the scene since news of their relationship broke, as Bloomberg reports . According to the latest reporting, Powell has been placed on leave, suggesting that the company is trying to keep her from the public or speaking to the press. Powell has been notably absent in internal Slack channels in recent weeks, sources told the publication. The VP was also scheduled to speak at Nvidia’s conference this week, but was removed from the speaker lineup, raising even more questions. Powell came into the picture at an extremely turbulent time. On November 11, the New York Times reported that Huang didn’t just have an affair with a suspected Chinese spy who had extensive contact with the country’s top intelligence agency while sleeping with him. He also had a separate relationship with Powell, news that eventually proved to be the straw that broke the camel’s back. Huang resigned the very next day amidst major shareholder pressure — before being reinstated by the board just a week and a half later. The 48-year-old executive is one of 60 VPs who directly report to Huang, a highly unusual org chart that has raised plenty of eyebrows. Huang has also had extramarital affairs with at least one other direct report. However, their identity or identities have yet to be revealed . Many questions remain unanswered, including whether Powell was clued into the many salacious twists and tu",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "3c1ff78e4aca5874",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczdELTVqY1VtRjVPaFJwRVhmRmtXS3NTZmdDUEJDREU4bXFSTmg0aVItV2dQdW1lNnBaY0ZtWm92Rkxsc0RQano4VVVpOGZFYU5xTzd1anFJaGx6aXBBUjNXanlseTYxMm8wTkRPdWt3VVYyX2JPQjdfVXZ5WFhqZ0JCYXFfMXhjaHFBaEF1dTdsc3dOcjFJ?oc=5",
-      "title": "1 Glaring Reason to Own SpaceX Stock in 2027 - Yahoo Finance",
-      "published_at": "2026-12-03T19:25:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOczdELTVqY1VtRjVPaFJwRVhmRmtXS3NTZmdDUEJDREU4bXFSTmg0aVItV2dQdW1lNnBaY0ZtWm92Rkxsc0RQano4VVVpOGZFYU5xTzd1anFJaGx6aXBBUjNXanlseTYxMm8wTkRPdWt3VVYyX2JPQjdfVXZ5WFhqZ0JCYXFfMXhjaHFBaEF1dTdsc3dOcjFJ?oc=5\" target=\"_blank\">1 Glaring Reason to Own SpaceX Stock in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "5a090f0455b13eec",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1JITXhYVFlnZ21qaEhRd2ppREl6WElCOHIyY1RqS0FHRzI3M21QUVhyUTBIRlJQQVFUa2M5YmFMdnlURnoxR3ZadXA5aWwtNVpxTG5FcUhLYUdnblBiZ0pfV2JURk1zcFJqQWJ6elVMU29Sb1BQX3F6aEpHMGliQXVQT1JYTXcwTGt5NE9WOWFjS0RwME5tbG9qdV9nT3NINEE?oc=5",
-      "title": "Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback? - The Motley Fool",
-      "published_at": "2026-12-03T19:22:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1JITXhYVFlnZ21qaEhRd2ppREl6WElCOHIyY1RqS0FHRzI3M21QUVhyUTBIRlJQQVFUa2M5YmFMdnlURnoxR3ZadXA5aWwtNVpxTG5FcUhLYUdnblBiZ0pfV2JURk1zcFJqQWJ6elVMU29Sb1BQX3F6aEpHMGliQXVQT1JYTXcwTGt5NE9WOWFjS0RwME5tbG9qdV9nT3NINEE?oc=5\" target=\"_blank\">Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "aa232e5e4c6eb58a",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMEV4T0hsQVFzQmU2SHRxN0NpOTdieE9ldHNMdUlrV2JWbDN5OVMxVzYyakZHdFRxMF9HNHN2Sk5xUjlRYk1BcGgwOU9QckU2X19xbEh0ekwwMElDN0gySm9vdlRsdVZ3NzVWb2Zvc2RtZTVYdnAxWDhDWi00VWRzZDdYSEhMOG1hMi1jM0Fxc1RDN3lVS0RNNHk4NE1BY0RhYlNsa3ROdkVrZ0E5MXItYjRaUXlGbmIzLUt4UmM1UmdCc3pFMTk4OVAwWDFqOGo0UXc?oc=5",
-      "title": "SpaceX launch from Florida tomorrow. Here’s when, where to watch - Treasure Coast News",
-      "published_at": "2026-12-03T19:21:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMEV4T0hsQVFzQmU2SHRxN0NpOTdieE9ldHNMdUlrV2JWbDN5OVMxVzYyakZHdFRxMF9HNHN2Sk5xUjlRYk1BcGgwOU9QckU2X19xbEh0ekwwMElDN0gySm9vdlRsdVZ3NzVWb2Zvc2RtZTVYdnAxWDhDWi00VWRzZDdYSEhMOG1hMi1jM0Fxc1RDN3lVS0RNNHk4NE1BY0RhYlNsa3ROdkVrZ0E5MXItYjRaUXlGbmIzLUt4UmM1UmdCc3pFMTk4OVAwWDFqOGo0UXc?oc=5\" target=\"_blank\">SpaceX launch from Florida tomorrow. Here’s when, where to watch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Treasure Coast News</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "20556f0c9ed03a92",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXk3aXE4OXk1Z3ROUzg2N2RYb0hfdmNDUmtYdmFiY0pmdHRmYWhaeXpzakpOZ0hMV0tyR3NkQjNhNkJDeC15dDZqbm4zbC1rUG0yY3RmZTQ3SlFJOGljcXpJZHd3T3k5OVFBU013WGZ2REUyZ0xjckdqSVlVWHpvbHNITWV6eWZ1YmtmbmJKdGlnV3RoQVhhMlI1UQ?oc=5",
-      "title": "How Many SpaceX Shares Could Tesla Investors Get in a Merger? - Yahoo Finance",
-      "published_at": "2026-12-03T19:17:58.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXk3aXE4OXk1Z3ROUzg2N2RYb0hfdmNDUmtYdmFiY0pmdHRmYWhaeXpzakpOZ0hMV0tyR3NkQjNhNkJDeC15dDZqbm4zbC1rUG0yY3RmZTQ3SlFJOGljcXpJZHd3T3k5OVFBU013WGZ2REUyZ0xjckdqSVlVWHpvbHNITWV6eWZ1YmtmbmJKdGlnV3RoQVhhMlI1UQ?oc=5\" target=\"_blank\">How Many SpaceX Shares Could Tesla Investors Get in a Merger?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "6f76987098bafc15",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVUtdFBYY1p5RnltLXFfbGRnaHZVcHNkUlRyV09iMHZ6cFY3NGU2dUZDODdhd2NCQmE1SFAwS2hxekFraDZES1JLYjhJb2xGR1RTV0pfWWJ3N1h4MUpzSEFzelA0RW9aZl92Q0I2YlNld1hDcjRid3dvY2JSZ0lnVTlJT3lKaF9MMHBCOWtTR3E?oc=5",
-      "title": "How Many SpaceX Shares Could Tesla Investors Get in a Merger? - Nasdaq",
-      "published_at": "2026-12-03T19:17:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVUtdFBYY1p5RnltLXFfbGRnaHZVcHNkUlRyV09iMHZ6cFY3NGU2dUZDODdhd2NCQmE1SFAwS2hxekFraDZES1JLYjhJb2xGR1RTV0pfWWJ3N1h4MUpzSEFzelA0RW9aZl92Q0I2YlNld1hDcjRid3dvY2JSZ0lnVTlJT3lKaF9MMHBCOWtTR3E?oc=5\" target=\"_blank\">How Many SpaceX Shares Could Tesla Investors Get in a Merger?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "85c4cf81e4a19e56",
-      "source_name": "Bluesky search: satellite constellation",
-      "url": "https://bsky.app/profile/everythingspace.bsky.social/post/3n3ry4eypea2u",
-      "title": "@everythingspace.bsky.social on Bluesky",
-      "published_at": "2026-12-03T19:10:54.352Z",
-      "raw_excerpt": "NROL-132 launches in 24 hours from Vandenberg SFB. Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and… https://everythingspace.online/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f?utm_source=bluesky&utm_campaign=t_minus_24h #SpaceX #spaceflight",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "01165d72df4f8ba2",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUtob0FLMUNxQ1hLd1Nfbkt3b1BTX29uZTNwanZxX1JXRFg1V2dKVnpkY2xJZVdmSjVvdE41RzR1c3hQNzJwUVRDQ2xXMXBzWndpc1lVTVJ3aDRON0U0dlo3MVJpN3J3ZUlxa1Ruamh1OUhtNzR6SWVXNDlmRm5VYjdTQTNkSHNVbHF2akJDU0xVa0hYRHVB?oc=5",
-      "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 25 - Yahoo Finance",
-      "published_at": "2026-12-03T19:06:42.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxONUtob0FLMUNxQ1hLd1Nfbkt3b1BTX29uZTNwanZxX1JXRFg1V2dKVnpkY2xJZVdmSjVvdE41RzR1c3hQNzJwUVRDQ2xXMXBzWndpc1lVTVJ3aDRON0U0dlo3MVJpN3J3ZUlxa1Ruamh1OUhtNzR6SWVXNDlmRm5VYjdTQTNkSHNVbHF2akJDU0xVa0hYRHVB?oc=5\" target=\"_blank\">Dear SpaceX Stock Fans, Mark Your Calendars for December 25</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "00253ef7c562c925",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ2dnZlhZYkU5cjc3S19yaVlUandOMnpwQUU0VVlDU0djR3Zuc0pBVHV2eUZTQUhQQVYwU0hhdGZZU0l0T3VGVFViYWFJWlRSM0l2R2dmVUZXYXFqbkZEWU9xdHRadjRvOVBESGdFX1gtUVhQMXNPcjNOa3pyQ2xtSXkzUlptck9JSjBGempKWEI?oc=5",
-      "title": "1 Glaring Reason to Own SpaceX Stock in 2027 - The Motley Fool",
-      "published_at": "2026-12-03T19:05:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ2dnZlhZYkU5cjc3S19yaVlUandOMnpwQUU0VVlDU0djR3Zuc0pBVHV2eUZTQUhQQVYwU0hhdGZZU0l0T3VGVFViYWFJWlRSM0l2R2dmVUZXYXFqbkZEWU9xdHRadjRvOVBESGdFX1gtUVhQMXNPcjNOa3pyQ2xtSXkzUlptck9JSjBGempKWEI?oc=5\" target=\"_blank\">1 Glaring Reason to Own SpaceX Stock in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "26019383f59187e7",
-      "source_name": "Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video",
-      "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video)",
-      "published_at": "2026-12-03T19:00:00.000Z",
-      "raw_excerpt": "We first delivered news of this live-action \" Voltron \" project in 2024, and now Amazon MGM Studios just launched the first teaser, which looks like a geeky good time for all. Adapted from the classic 1980s animation series \"Voltron: Defender of the Universe\" and directed by Rawson Marshall Thurber (\"Red Notice,\" \"Dodgeball: A True Underdog Story\"), \"Voltron\" and its mighty mech action stomp onto Prime Video on May 7, 2027. It stars Alba Baptista (\"Warrior Nun\"), Samson Kayo (\"Puss in Boots: The Last Wish\"), Tharanya Tharan (\"Year Of\"), Daniel Quinn-Toye (\"Sterling Point\"), and John Harlan Kim (\"Cruel Intentions\") as a fresh generation of young Paladins battling cosmic forces as the humongous collective robot, Voltron. Man of Steel's Henry Cavill portrays King Alrin of Altea, with Sterling K. Brown playing Zarkon III, and Rita Ora as the witch Haggar. \"In this epic fantasy adventure, a young man from Earth is whisked across the galaxy and discovers he is destined to help save the universe from galactic domination,\" states the official synopsis. \"Joining four guardians to pilot gigantic robotic Lions, he must learn to trust, to lead, and to open his heart—for only when five fight as one can they form VOLTRON, Defender of the Universe.\" Americans were first introduced to the colossal humanoid mech known as Voltron via that classic 1984 TV show \"Defender of the Universe,\" which blended footage and plot points used in two different '80s anime series from Toei Animation, \"Beast King GoLion\" and \"Armored Fleet Dairugger XV.\" The most recent version of the franchise is Netflix's excellent 8-season series, \" Voltron: Legendary Defender .\" \"Voltron\" charges into movie theaters on May 7, 2027 (Image credit: Amazon MGM Studios) \"I want to make sure that we stay true to the heart and the spirit of Voltron,” Thurber told Voltcon fans back in 2024. \"In this film, we’re going to be introducing an entirely new generation of pilots. We’ve reimagined Voltron for the live-action world",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "d36746ecee0063e6",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFZGbm5MX0JXTWVobmIyX2dkLThaNGtTRVgtRDdDTzZhdFc5al9vcWdtVnFkZVVGaWVPN3BOWERMTFdRSFhXTTFqaEt6ZjlxOVBDaHRIeFc5NmNheXh5dXBVMnJEMHlqblEtMTZnOXVtWkk0R0pWQjlHTDNQM0oweDhnRDlmRmRTZjd2TGxXRWhYZENqY3dwNnhUTVdCaHpDUXpIR0J3?oc=5",
-      "title": "How Many SpaceX Shares Could Tesla Investors Get in a Merger? - The Motley Fool",
-      "published_at": "2026-12-03T18:57:58.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFZGbm5MX0JXTWVobmIyX2dkLThaNGtTRVgtRDdDTzZhdFc5al9vcWdtVnFkZVVGaWVPN3BOWERMTFdRSFhXTTFqaEt6ZjlxOVBDaHRIeFc5NmNheXh5dXBVMnJEMHlqblEtMTZnOXVtWkk0R0pWQjlHTDNQM0oweDhnRDlmRmRTZjd2TGxXRWhYZENqY3dwNnhUTVdCaHpDUXpIR0J3?oc=5\" target=\"_blank\">How Many SpaceX Shares Could Tesla Investors Get in a Merger?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8c2af1a7e96108c2",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/artificial-intelligence/meta-shift-unlabeled-ai-content",
-      "title": "Meta Signals Major Shift Against the Unlabeled AI-Generated Content That’s Been Choking Its Platforms",
-      "published_at": "2026-12-03T18:42:36.000Z",
-      "raw_excerpt": "Meta says it’s cracking down on undisclosed AI content. Instagram and Facebook announced on Wednesday that realistic AI-generated content including images, video, and audio has to be labeled as synthetic, and that they will will limit the reach of AI-generated content that isn’t properly labeled. The social media platforms also say that repeat offenders — accounts that consistently post unlabeled AI content — will stop being recommended to new accounts . To be clear, users are still allowed to publish realistic-looking AI-generated content — as long as it’s labeled as fake. “When we detect undisclosed AI-generated content that requires a label, creators will be notified that their content’s reach is limited,” Meta explained in a post on its Instagram Creators blog. “To become eligible for recommendations again, creators can either self-disclose that their content was created with AI or request a review if they think we made a mistake.” The emphasis on realism is key. Instagram says that it won’t crack down on content that’s obviously not real, like the AI-animated microdramas about cruel and messy fruits currently plaguing our digital world. It also won’t require labels on images that have been minimally edited or altered. In another change, AI-powered accounts on Facebook currently tagged as “AI creators” will now have the new label “AI-generated Page, which the company says will make it “clearer to people when they encounter a Page that posts content featuring an AI-generated person rather than a real one.” The changes show Meta, the world’s largest social media company, grappling with the rise of potentially harmful deepfakes and other realistic synthetic content on its platforms without restricting AI use more generally. After all, Meta has remade itself as an AI company: it continues to invest heavily in building advanced AI, and has infused its Meta AI chatbot into Instagram and Facebook. Whether these changes are effectively enforced, though, is another quest",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "238bdba461ba0f1d",
-      "source_name": "Signals YouTube: Scott Manley",
-      "url": "https://www.youtube.com/watch?v=TwZoHKItTq8",
-      "title": "Inside The World's Brightest X-Ray Laser",
-      "published_at": "2026-12-03T18:38:52.000Z",
-      "raw_excerpt": "The SLAC National Accelerator Laboratory is a particle accelerator which works with electrons and in the past it was instrumental in the discovery of Quarks and other Nobel prize winning research. However these days it's no longer about smashing particles together, it's about generating ultra intense x-ray pulses using a free electron laser. This has enabled scientists to create movies of molecules at trillions of frames per second. https://www6.slac.stanford.edu/ Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: https://discord.gg/zStmKbM If you really like what I do you can support me directly through Patreon https://www.patreon.com/scottmanley",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "2a4928fabe829842",
-      "source_name": "Google News: incidents + regulation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0dpZ3NUS0tvUVBrUmRzSUZyaWViQU9UTTVyWjVuVjFEcmdibG53T0tLOW9vV2ZJNS1WMVFtZzF5dXd1bkFTQUNJTDRVbVVLY1BmSk9aTk9SLVNxN3hnSGVzVFBRTjJEbmZaRXhnYUI4SDdFTUs1RTRBYTk0OTVXT3JTWm5DUmo3U0E?oc=5",
-      "title": "Space debris: how we protect space-monitoring data - Tecnalia",
-      "published_at": "2026-12-03T18:38:11.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0dpZ3NUS0tvUVBrUmRzSUZyaWViQU9UTTVyWjVuVjFEcmdibG53T0tLOW9vV2ZJNS1WMVFtZzF5dXd1bkFTQUNJTDRVbVVLY1BmSk9aTk9SLVNxN3hnSGVzVFBRTjJEbmZaRXhnYUI4SDdFTUs1RTRBYTk0OTVXT3JTWm5DUmo3U0E?oc=5\" target=\"_blank\">Space debris: how we protect space-monitoring data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tecnalia</font>",
-      "fetched_at": "2026-12-04T09:49:14.811Z",
-      "consumed": true
-    },
-    {
-      "id": "b9ace9ec89c850fc",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
-      "title": "Unusual yellow warning for fog could cause longer journey times",
-      "published_at": "2026-12-03T18:34:15.000Z",
-      "raw_excerpt": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "bede15c25a4add40",
-      "source_name": "SpaceNews",
-      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "published_at": "2026-12-03T18:19:00.000Z",
-      "raw_excerpt": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews .",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "dcaf68f25048bf84",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-      "title": "How is El Niño impacting global weather?",
-      "published_at": "2026-12-03T18:02:08.000Z",
-      "raw_excerpt": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "8e6e310e1f08ab63",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSkpzQ3Zrd0ZkT05BdHU0aWl4TWYtRXRTeDRDNF8tWV9OcmZobVFQX3Zfbk1XdkVYMjhLeUtld0t5R09EVTNMT1k3TUVnR3BoNWt0Ri1Hc1NqNWozNXF1S0h2eXhiVWtpc2FzaXNkYWplQ092N2FsRWJpQy1ZUQ?oc=5",
-      "title": "Why SpaceX Stockholders Won’t Like a Tesla Merger - Barron's",
-      "published_at": "2026-12-03T17:59:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSkpzQ3Zrd0ZkT05BdHU0aWl4TWYtRXRTeDRDNF8tWV9OcmZobVFQX3Zfbk1XdkVYMjhLeUtld0t5R09EVTNMT1k3TUVnR3BoNWt0Ri1Hc1NqNWozNXF1S0h2eXhiVWtpc2FzaXNkYWplQ092N2FsRWJpQy1ZUQ?oc=5\" target=\"_blank\">Why SpaceX Stockholders Won’t Like a Tesla Merger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
-      "fetched_at": "2026-12-05T17:15:42.095Z",
-      "consumed": true
-    },
-    {
-      "id": "3ff2eaccc166114f",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORHRYVEcwYTJWUDNONjJOT2RCNWRpaTg4X2FjcWF6SjZ5X2ZLV3p0R2V4TjloaFVwZ2Jkd2E4Yjh3VU1DWjRfU2U5SG0xenE2Z2ljTkNPcGVBTFVMRFNnYkdRRzJfQ2s1aHUtby1ZbVlDMnRuV3lPSDA5RFFMUk50clNSTXJ0S1V0YWVZdk1pbWl3TmFuZ3h6WWlWMW1SY29MOWZGRmlSaHpTR3VLTm0xeEh2dFhyd2NNcTlRVTBSemtSQldzNkhQdmJSYl85dzRo?oc=5",
-      "title": "Elon Musk’s Biggest Billionaire Fanboy Is Back And He Wants SpaceX And Tesla Merged - Forbes",
-      "published_at": "2026-12-03T17:53:47.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxORHRYVEcwYTJWUDNONjJOT2RCNWRpaTg4X2FjcWF6SjZ5X2ZLV3p0R2V4TjloaFVwZ2Jkd2E4Yjh3VU1DWjRfU2U5SG0xenE2Z2ljTkNPcGVBTFVMRFNnYkdRRzJfQ2s1aHUtby1ZbVlDMnRuV3lPSDA5RFFMUk50clNSTXJ0S1V0YWVZdk1pbWl3TmFuZ3h6WWlWMW1SY29MOWZGRmlSaHpTR3VLTm0xeEh2dFhyd2NNcTlRVTBSemtSQldzNkhQdmJSYl85dzRo?oc=5\" target=\"_blank\">Elon Musk’s Biggest Billionaire Fanboy Is Back And He Wants SpaceX And Tesla Merged</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "516ba93518650f49",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMlJhaXFpNkVRSG9mM005RHhvcHVWYlJJaXlTcUtzWWgyVjUzbTVrYnRfZ0tWZnpnWjZjSXM4X2pTdy0yY2dIUDVCdkRpdFVNNGlIeVJPLUpYZjZCbWM0b1htaXNXX1FQMWZnRnJMN3lQWGVNeHFaOU5ZU1NUSXJmQjhKYlExdTdBTXFESzFqTHdVNGMzOE9IRi1JZHl3UlR1bVZUQ0o4alB0ckJpRFY0YlVvU0FjNDQ?oc=5",
-      "title": "China's Space Station Made the Coldest Quantum Gas on Record: 9.7 Picokelvins - Around Prague",
-      "published_at": "2026-12-03T17:49:36.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNMlJhaXFpNkVRSG9mM005RHhvcHVWYlJJaXlTcUtzWWgyVjUzbTVrYnRfZ0tWZnpnWjZjSXM4X2pTdy0yY2dIUDVCdkRpdFVNNGlIeVJPLUpYZjZCbWM0b1htaXNXX1FQMWZnRnJMN3lQWGVNeHFaOU5ZU1NUSXJmQjhKYlExdTdBTXFESzFqTHdVNGMzOE9IRi1JZHl3UlR1bVZUQ0o4alB0ckJpRFY0YlVvU0FjNDQ?oc=5\" target=\"_blank\">China's Space Station Made the Coldest Quantum Gas on Record: 9.7 Picokelvins</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
-      "fetched_at": "2026-12-04T05:15:34.098Z",
-      "consumed": true
-    },
-    {
-      "id": "f5cd5fc58d23408c",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-testimony-going-badly",
-      "title": "Jensen Huang’s Testimony Is Turning Into an Absolute Disaster for Nvidia",
-      "published_at": "2026-12-03T17:46:00.000Z",
-      "raw_excerpt": "Following weeks of scandalous revelations about his reckless philandering, including an affair with an suspected Chinese spy, Nvidia CEO Jensen Huang appeared in front of Congress for his first public hearing today. At the core of the grilling by both Democratic and Republican lawmakers are questions of whether Huang ever put national security at risk with his extramarital affairs — and whether president Donald Trump and senior administration officials opened the doors for Nvidia chips to be smuggled into China . So far, the day’s brutal lines of questioning are not going Huang’s way. Two hours into the hearing, we’ve already heard several damaging revelations, with Huang even claiming that he didn’t know Trump was personally invested in Nvidia — something that’s incredibly hard to believe considering their cozy relationship — and that he had government security clearance, something that would require him to report any relationship with a Chinese national. Huang even claimed that he had received no briefing from the federal government about the suspected Chinese spy he was having sex with, saying that he learned about the matter in a “news story from The New York Times .” It’s a confounding revelation that suggests either an enormous degree of incompetence or a concerted effort to protect him at all costs. That’s, of course, if Huang isn’t lying under oath. According to the NYT , the suspected Chinese spy, Alice Huang, was in constant contact with China’s top spy agency , the Ministry of State Security, while having an affair with the CEO. The optics are incredibly damaging for a company — and federal government — trying to clear their names, which could pave the way for plenty more scrutiny and potentially decisive action when Democrats take control of both houses of Congress come January. Even Republican lawmakers, who have long sided with Trump, are widening the intraparty rift as they tear into Huang during the hearing. “Alice [Huang]’s main customers were Chine",
       "fetched_at": "2026-12-04T05:15:34.098Z",
       "consumed": true
     }

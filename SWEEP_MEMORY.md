@@ -3933,3 +3933,28 @@ a newer entry if a lesson changes.
   registry-candidates); held and registry-candidates were untouched (no held entries; none of the four
   new items' companies had a registry profile with a like-for-like crossfeed metric). `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4.4h gap, unfiltered full source list (2026-12-06, second)
+
+- 2026-12-06-E: Andrew Jones's own Bluesky post calling a new Chinese lunar-transport entrant "Beijing-based
+  T-Space, founded by a Tsinghua PhD team" (Dec 3) read as a brand-new company name but was actually his own
+  English shorthand for the already-published Tuoyu Lanyue item (same Tsinghua-PhD-team detail, same
+  Earth-Moon-transport pitch, same Dec. 7 Zhuhai Airshow debut); worth checking a signals-pass "new company"
+  claim against recently-published Chinese-company items by DESCRIPTION (founder background, product pitch,
+  named event) before treating an unfamiliar English name as proof of a genuinely new entrant, not just a
+  company-name grep.
+- 2026-12-06-F: Two separate stock-blog recaps (a Barclays "Musk at 56% of votes" Tesla-SpaceX note and a
+  Gene Munster "bettors still give it 90% odds" piece, both carrying today's date in their URL slugs) traced
+  via direct search to source articles from October 23 and earlier respectively; both left undrafted as
+  stale recirculation, extending the standing pattern (ISRO chairman, Telesat/Goldberg, SyLEx, Munster's own
+  July-to-current odds climb) to shattered.io-style content-farm posts that reuse a current date in the URL
+  slug while recapping month-old analyst notes.
+- 2026-12-06-G: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 1
+  updated, 0 held"), 1459 items unchanged. The sweep's only genuine find, SpaceX VP Kiko Dontchev's own X
+  post ("39A is complete and ready for launch", retrieved verbatim via the syndication endpoint) confirming
+  Pad 39A's tower is finished, folded into the existing Dec. 4 Booster 24 barge-transit item as a no-bump
+  `updates[].attach` (`via: "corroboration"`, the only value `DraftAttach` accepts besides `upgrade`, even
+  though the fact itself was new rather than corroborating an existing claim). Confirmed via a direct `jq`
+  read of the item's grown `sources` (4, up from 2) and new `updates` entry, and a parse check on all six
+  touched data files (items, held, state, source_ledger, sources, candidates). `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
