@@ -3958,3 +3958,46 @@ a newer entry if a lesson changes.
   read of the item's grown `sources` (4, up from 2) and new `updates` entry, and a parse check on all six
   touched data files (items, held, state, source_ledger, sources, candidates). `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~10.5h gap, unfiltered full source list (2026-12-06, third)
+
+- 2026-12-06-H: WebFetch cannot render individual Bluesky author-profile pages (`bsky.app/profile/<handle>`)
+  for the signals pass: it returns a generic "I don't have access to social media" refusal instead of post
+  content for all 7 handles tried this run (josef-aschbacher, marco-langbroek, jeff-foust,
+  spacepolicyonline, anatoly-zak, andrew-jones, andrew-parsonson), even though the harvester's Bluesky
+  *keyword-search* queue entries (which hit a different, working API path) render fine with real post text.
+  The 5 non-Bluesky fetchable legs (site/newsletter type: JSR, SpacePolicyOnline, European Spaceflight,
+  Aviation Week author page, Main Engine Cut Off) all returned real, correctly-dated content. Until a
+  working Bluesky author-feed rendering is found, treat the Bluesky-profile fetchable legs as a soft
+  failure like a dead source for this leg (still "checked", just expect no usable content) rather than
+  re-trying the same WebFetch approach every sweep.
+- 2026-12-06-I: A near-total-junk ~70-candidate queue (SpaceX/Tesla merger stock chatter, China-ASAT/Golden-
+  Dome reaction pieces, a wall of OneWeb-21/NROL launch-schedule bots) yielded nothing of its own; the only
+  two genuine finds came from the open-web discovery pass past the queue entirely: SpaceX president Gwynne
+  Shotwell's on-record Reagan National Defense Forum statement (Dec. 6) that Starlink has been misused in
+  military kill chains and that traffic belongs on Starshield, sourced only to financial/blog-tier outlets
+  (Benzinga, FourWeekMBA, KuCoin News) despite the newsworthiness, since no SpaceNews/Breaking
+  Defense/Defense News piece on it could be found after several targeted searches, correctly scored
+  `informal` base + `corroboration_2plus` to SNR 2, `notable` impact; and Nvidia's own Dec. 1 Kyber Galaxy
+  hardware reveal (72 Rubin GPUs/36 Vera CPUs, solar-powered, 2027 launch) for SpaceX's Starmind satellites,
+  folded into the existing Nov. 25 Starmind FCC item as a no-bump attach. Nvidia has no registry profile, so
+  `nvidianews.nvidia.com` failed the anti-spoof `first_party` check (no registered domain to verify against)
+  and had to be reclassified `wire_pr`; a self-hosted corporate newsroom release for an unregistered actor is
+  not first-party-verifiable by the gate, use `wire_pr` for it. A dozen other leads (ICEYE/Avio, Common
+  Space/Satellogic, Northrop/SpaceX Antares help, Stoke Space SEC filing, Astrobase, Iridium NTN Direct, NASA
+  CLD deadline extension, Hanwha SAR signed-contract pickup) all traced to stories already published Nov.
+  10-29 or Dec. 1-4, now recirculating via content-farm sites (basenor.com, wisevoter.com crediting Benzinga,
+  shattered.io) or stock-blog recaps reusing a current-dated URL slug, extending the standing stale-
+  recirculation pattern (2026-12-06-F and peers).
+- 2026-12-06-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the Shotwell item shared
+  company SpaceX and category `geopolitical` with the existing Nov. 29 "SpaceX denies Iran Starlink use"
+  item inside 7 days, the standing same-company-plus-category dedup false positive) and a second attempt for
+  one tagline at 166 chars; merged cleanly on the third attempt ("merged 2 new, 1 updated, 0 held"), 1461
+  items up from 1459. Confirmed via a direct `jq` read of both new items' `snr`/`snr_trace`/`category`/
+  `impact` fields and the Starmind item's grown `sources` (11, up from 9) and `updates` (6, up from 5), plus
+  a parse check on all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held and registry-candidates were untouched (no held entries; neither new item's
+  company, SpaceX or DLR, had a registry profile with a like-for-like crossfeed metric this run). Signals
+  pass covered 12 of 17 fetchable channels; discovery pass ran a 12-query matrix covering the full required
+  coverage plus several targeted verification searches. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
