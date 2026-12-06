@@ -4001,3 +4001,43 @@ a newer entry if a lesson changes.
   pass covered 12 of 17 fetchable channels; discovery pass ran a 12-query matrix covering the full required
   coverage plus several targeted verification searches. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~1h gap, unfiltered full source list (2026-12-06, fourth)
+
+- 2026-12-06-K: Self-caught process bug, the 2026-07-05-J/2026-12-05-L pattern recurring in a new shape:
+  piping a dedup grep for "satsure" through `head -10` to stay within output limits silently cut off the
+  match list before it reached the already-published Nov. 20 `2026-11-20-satsure-antariksh-vc-fund-7m`
+  item (its headline doesn't start with "SatSure wins", so the matching lines sat past the 10-line
+  budget), and the first draft treated a discovery-pass SatSure Series B lead as a brand-new item;
+  `finalize-sweep.ts` caught the same-event collision on the first attempt and named the existing id
+  directly in its rejection message, which is the only reason it didn't ship as a duplicate. When a
+  dedup grep against `items.json` is piped through `head` to manage output size, treat a truncated
+  result as inconclusive, not as "not found" — rerun without a line cap (or grep a more specific phrase)
+  before concluding a story is new.
+- 2026-12-06-L: WebFetch on `bsky.app/profile/<handle>` for the signals pass returned real, correctly-
+  dated post content this run (Josef Aschbacher, Marco Langbroek, Andrew Jones, Andrew Parsonson all
+  rendered via the public `getAuthorFeed` API URL, not the bare profile URL), confirming the
+  2026-12-03-A/2026-12-05-O workaround still holds; the bare profile URL itself was not re-tested. All
+  four accounts' newest posts predated this run's ~1h gap.
+  A near-total-junk queue (SpaceX/Tesla merger stock-reaction spam, launch-schedule bots, a stale
+  AZSPACE "Dier-6/Dier-11" recap of the already-published Dec. 2 Haidian-1 item under translated
+  component names) yielded nothing of its own. Two queue-adjacent leads chased via WebSearch both
+  resolved to already-published facts: an Ars Technica Rocket Report's "Amazon shores up launch
+  capacity" item recapped the already-published Nov. 24 Ariane 6/Falcon 9 reallocation story, and a
+  Google News "Feds approve SpaceX's data center in space" piece was the already-published Nov. 25
+  Starmind FCC item. A genuinely new find, Tesla's Starlink Mini holiday email bundle (Electrek lead,
+  TeslaNorth independent corroboration with a different quote), published cleanly at SNR 4 noise; a
+  Stoke Space Dec. 1 SEC Form D filing ($1.13B sold of a $1.3B target, 66 investors) folded into the
+  existing Sept. 8 Series E item as a no-bump official_record attach, holding at its first-party ceiling
+  of 5.
+- 2026-12-06-M: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the SatSure same-event
+  collision above); merged cleanly on the second attempt, after converting it to a no-bump attach on the
+  existing item, ("merged 1 new, 2 updated, 0 held"), 1462 items up from 1461. Confirmed via a direct
+  `jq` read of the new Tesla/Starlink item's `snr`/`snr_trace`/`category`/`impact` fields (SNR 4: trade
+  base 3 plus `corroboration_2plus`) and both updated items' grown `sources` (SatSure: 3, up from 2;
+  Stoke Space: 6, up from 5) and `updates` (both: 2, up from 1) arrays, plus a `jq empty` parse check on
+  all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held and registry-candidates were untouched (no held entries; neither item's
+  companies had a registry profile with a like-for-like crossfeed metric this run). Signals pass covered
+  6 of 17 fetchable channels (no X handles searched, narrow gap); discovery pass ran a 9-query matrix.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
