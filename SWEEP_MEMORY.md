@@ -3988,3 +3988,40 @@ a newer entry if a lesson changes.
   Signals pass covered 10 of 17 fetchable channels (rotated out 3 months-stale bluesky legs plus 3 legs
   duplicating this run's own harvester feed fetches); discovery pass ran an 8-query matrix. `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~11.9h gap, unfiltered full source list (2026-12-07, third)
+
+- 2026-12-07-G: Two major, unrelated same-day stories broke simultaneously and both traced cleanly through
+  official filings: Blue Origin's first-ever outside funding round ($10B Series A, $140B valuation, Coatue
+  and Bezos co-leading, Amazon/Nvidia/OpenAI participating) and SpaceX/Tesla's formal termination of their
+  merger talks, confirmed via Tesla's own Dec. 7 SEC 8-K ("unable to reach agreement on the terms...with
+  respect to valuation") rather than any of the many secondary writeups. Followed the 2026-12-05-N precedent
+  of switching a living-document item's `source_url` to the dispositive SEC filing via the upgrade path
+  without a `rescore` block; `snr_trace.base` stays pinned to the original lead's class either way (confirmed
+  by re-reading the GPU-financing item's own trace), so the upgrade is cosmetic for the score, just the more
+  authoritative link. blueorigin.com's own newsroom 429'd on three separate attempts across the run; published
+  off three independent secondary outlets (Reuters/Investing.com, Silicon Republic, The Next Web) instead of
+  holding for an unfetchable first-party page.
+- 2026-12-07-H: A Zak bluesky post claiming Russia's new crew-vehicle (PTK, ex-Orel) helicopter drop test
+  ended in an unofficial, uncorroborated "fatal crash" from a parachute failure was directly contradicted by
+  TASS's and Bloomberg's own Roscosmos-sourced accounts of the same Dec. 7 test, both describing successful,
+  on-plan progress through a new testing phase with no failure mentioned; left undrafted both for the
+  contradicted claim and because the program itself (a pure Roscosmos crew vehicle with no named commercial
+  contractor or market angle) fails the human-spaceflight scope test regardless. Worth remembering that an
+  official state-media account explicitly describing a test as successful outweighs an "unofficial sources"
+  claim of failure on the same event, even from an otherwise-reliable signals channel.
+- 2026-12-07-I: Oklo's own newsroom page (oklo.com) classed `trade`, not `first_party`, since neither Oklo
+  nor Zeno Power has a registry organization profile for the anti-spoof domain check to verify against,
+  extending the standing unregistered-actor pattern (Kratos, Caltech, NTT, Nvidia) to a first-party-shaped
+  nuclear-isotope supply announcement.
+- 2026-12-07-J: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 3 updated,
+  0 held"), 1466 items up from 1463. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact` fields (Blue Origin funding: SNR 4 major financial; OneWeb 21 launch: SNR 4 noise
+  launch; Zeno/Oklo: SNR 4 notable contract) and all three updated items' grown `sources`/`updates` arrays
+  (SpaceX/Tesla merger: 20 sources/11 updates; Vantor/Shiyan-33: 3 sources/1 update; Starmind FCC: 12
+  sources/7 updates), the registry-candidates queue's two new `null_fill` proposals for Blue Origin's
+  `funding_latest`/`valuation_latest`, and a `jq empty` parse check on all seven touched data files (items,
+  state, held, source_ledger, sources, candidates, registry-candidates); held was untouched (1 pre-existing
+  entry, unchanged). Signals pass covered 10 of 17 fetchable channels; discovery pass ran a 6-query matrix
+  covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
