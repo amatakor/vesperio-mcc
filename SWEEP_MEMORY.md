@@ -93,118 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~5.3h gap, unfiltered full source list (2026-11-06)
-
-- 2026-11-06-F: A WebSearch-only discovery pass surfaced six seemingly-fresh candidates (NASA Ka-band
-  relay awards to Viasat/SES/Astranis, Northwood Space's $375M Series C, a Satellogic/HEO non-Earth-
-  imaging extension, the FCC/Amazon-Globalstar transfer approval, an FCC spectrum-sharing Federal
-  Register update, and a general Europe-launch roundup) that all turned out to be already published in
-  prior sweeps (2026-11-02 through 2026-11-04) once checked against `items.json` by headline keyword --
-  a reminder that generic "<topic> November 2026" discovery queries mostly re-surface the same week's
-  news the queue/signals legs already caught, so always dedup-check before drafting even when a story
-  reads as brand new.
-- 2026-11-06-G: An ISRO Chairman "first rocket from Kulasekarapattinam in March/April 2027" quote,
-  carried by a cluster of Indian outlets (DT Next, Deccan Chronicle, etvbharat) dated around Nov 2,
-  traced via WebSearch to the *same* March/April 2027 timeline The Week had already reported the ISRO
-  chief stating back in March 2025 -- left undrafted as a recurring stock quote rather than new news,
-  extending the 2026-11-04-J (Telesat/Goldberg) and 2026-11-04-O (SyLEx) stale-quote precedents to
-  periodic government-official restatements, not just social-media resurfacing.
-- 2026-11-06-H: A SemiAnalysis report on SpaceX's AI/data-center buildout pace (13GW in 18 months vs
-  Google's 27-year footprint) picked up by a dozen finance outlets was judged out of scope entirely,
-  not merely low-priority: it is about SpaceX's terrestrial compute business, not any EO/connectivity/
-  launch/human-spaceflight activity, so CLAUDE.md's "financial events of tracked companies" scope
-  clause does not reach it the way it would an actual launch, satellite, or spectrum story.
-- 2026-11-06-I: NASASpaceflight's "final iROSA installed on ISS" spacewalk piece was left undrafted as
-  routine NASA/ISS maintenance with no stated commercial contract, award, or capability-for-sale angle,
-  distinguishing it from the human-spaceflight scope clause's "contracts and outcomes affect commercial
-  providers" test; a future iROSA-adjacent item should still check whether the source names Boeing/
-  Redwire's contract role before defaulting to out-of-scope.
-- 2026-11-06-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (a new Deutsche Telekom
-  CEO commentary item, sharing company SpaceX and category `product` with the existing Oct 30 Starlink
-  pricing-change item inside 7 days, hit the same-company-plus-category dedup false positive seen
-  repeatedly this week); merged cleanly on the second attempt with a `dedup_distinct` attestation
-  ("merged 1 new, 1 updated, 0 held"), 1163 items up from 1162. The update (Ars Technica's cost/
-  manufacturing figures added to the Blue Origin GS3/Northstar item) left the item's SNR at its existing
-  non-first-party ceiling of 4 since the modifiers were already maxed, confirming attaching a 4th
-  corroboration source purely for reader value (new verbatim figures) is still worth a copy-changing
-  `updates[]` entry even when the score itself cannot move. Confirmed via a direct `jq` read of the new
-  item's `snr`/`snr_trace`/`category`/`impact` fields and the updated item's grown `sources` (4, up from
-  3) and `updates` array. A `jq empty` parse check passed on all six touched data files (items, held,
-  state, source_ledger, sources, candidates). `bun run build` was not attempted, per the 2026-09-09
-  CLAUDE.md procedure update.
-
-## Narrow re-check, ~9h gap, unfiltered full source list (2026-11-06, second)
-
-- 2026-11-06-K: `https://www.iceye.com/press` has now 404'd for at least five consecutive sweeps
-  (four Nov 5 notes plus this run), well past the three-failure threshold, but `fail_count` in
-  sources.json had stayed at 0/status `unverified` the whole time -- prior sweeps were logging
-  dated failure notes without actually flipping status via `sourceHealth`. This run reported
-  `status: "dead"` explicitly and it stuck. The newsroom content itself is still live at
-  `https://www.iceye.com/newsroom/press-releases` (the actual press-release path; `/press` appears
-  to be a stale redirect target); worth a reviewed PR to fix the configured URL rather than relying
-  on agents to rediscover the working path every run.
-- 2026-11-06-L: A Payload op-ed by a named non-whitelisted individual (Shield Space's CTO, writing a
-  guest column on Russia's Cosmos 2612/ICEYE-X36 approach) qualifies as commentary under the
-  "named outlet/author" clause even though the author isn't in signals.json; classed the source as
-  `trade` (Payload is the outlet of record) rather than `informal`, scoring the attribution at the
-  outlet's tier. `crawl: "found_none"` cost it one level since no second write-up of his specific
-  argument existed; still publishable per the standing weak-sourcing-is-not-a-hold rule.
-- 2026-11-06-M: Chased a Nov 6 European Spaceflight piece ("Avio Scales Back Demonstrator
-  Programme") to its real event date: the article recaps Avio's September 10, 2026 half-year
-  financial report rather than reporting new news today. Drafted dated 2026-09-10 per the
-  predates-window convention, with `dedup_distinct` against both existing same-day Avio items
-  (FD1 integration-complete, CEO SpaceX-capacity commentary) since all three are different facts
-  from the same company's busy day. Andrew Parsonson's own same-day bluesky post repeating the
-  story doesn't count as independent corroboration (he is European Spaceflight), so the item
-  landed a `crawl: "found_none"` SNR 2.
-- 2026-11-06-N: A near-total-junk 109-candidate queue (SpaceX/Tesla midterm-election stock churn,
-  dozens of Google News financial-reaction pickups, routine Federal Register airworthiness
-  directives, BBC non-space stories) still yielded genuine finds only by chasing items past the
-  queue: the AST SpaceMobile/Firefly $1.3B Blacklift rocket deal was in the queue only as
-  secondary Bloomberg/Barron's Google News redirects (which render as a bare "Google News" shell on
-  direct WebFetch and need either the publisher URL or the `r.jina.ai` proxy to read), while
-  Firefly's own first-party press release with the full financial/engine breakdown had to be found
-  via WebSearch, not the queue. A CGTN "China launches new remote sensing satellites" queue entry
-  and a discovery-pass China query both resolved to the already-published Nov 5 Yaogan-51 07-09
-  item; a SpaceX/Coforge "Grok AI partner network" story was judged out of scope as SpaceX's
-  terrestrial AI/compute business per the 2026-11-06-H precedent, not a satellite/launch event.
-- 2026-11-06-O: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the Russian
-  Security Council/Starlink-OneWeb item tripped the same-company-plus-category dedup heuristic
-  against two unrelated existing geopolitical items sharing company SpaceX within 7 days: Mittal's
-  sovereign-network commentary and the Ukraine Starshield contract-expiry item); merged cleanly on
-  the second attempt with two `dedup_distinct` entries ("merged 5 new, 0 updated, 0 held"), 1168
-  items up from 1163. Confirmed via a direct `jq` read of all five new items'
-  `snr`/`category`/`impact` fields and the sweep log's `signals`/`discovery` blocks. A `jq empty`
-  parse check passed on all seven touched data files (items, held, state, source_ledger, sources,
-  candidates, registry-candidates); no registry-candidates entries were added since none of the
-  five items' crossfeed blocks carried a fact. `bun run build` was not attempted, per the
-  2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~2.4h gap, unfiltered full source list (2026-11-06, third)
-
-- 2026-11-06-P: Vivienne Machi's Nov. 6 Aviation Week piece on AFRL's Oracle-P cislunar-tracking
-  prototype ("due to launch in mid-'27... following a swap in launch providers") read as a fresh
-  schedule update but traced, via a SpaceNews/Potomac Officers Club search, to the same "2027
-  launch" target the program has carried since at least a September 2023 SpaceNews piece on an
-  earlier slip (2025 to 2027); no commercial contractor was named in any directly-fetched source
-  and the "provider swap" detail added nothing dateable beyond the recurring target. Left
-  undrafted as a thin, long-slipping institutional R&D program update, extending the standing
-  stale-recirculation pattern to a years-long (not just weeks- or months-old) recurring delay.
-- 2026-11-06-Q: A Daily Beast piece on the same-day SpaceX/White House Starlink billing item
-  (Washington Post-led, single-sourced at `crawl: found_none`) had its own byline and added a
-  genuinely new fact the original draft didn't carry (Democracy Defenders Fund, not the
-  government, first identified three of the four contracts; a DOGE-installation security-concerns
-  detail; chief counsel Virginia Canter's on-record "pay-to-play access" quote) rather than
-  reading as a bare WaPo rewrite; treated as independent `mainstream` corroboration
-  (`corroboration_2plus`, SNR 2 to 3) per the standing distinct-byline-plus-added-fact test, not
-  the credits-the-original-outlet non-independence rule.
-- 2026-11-06-R: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt ("merged 0
-  new, 1 updated, 0 held"), 1168 items unchanged. Confirmed via a direct `jq` read of the updated
-  item's `snr`/`snr_trace` (2 to 3, `corroboration_2plus` applied cleanly alongside the existing
-  `corroboration_none` modifier) and `sources` (2, up from 1) fields, and the sweep log's
-  `signals`/`discovery` blocks (17-channel signals pass, 4 X handles, 8-query discovery matrix).
-  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~6h gap, unfiltered full source list (2026-11-07)
 
 - 2026-11-07-A: `signalsPass.checked` must list a fetchable channel's canonical `url` from
@@ -4041,3 +3929,33 @@ a newer entry if a lesson changes.
   companies had a registry profile with a like-for-like crossfeed metric this run). Signals pass covered
   6 of 17 fetchable channels (no X handles searched, narrow gap); discovery pass ran a 9-query matrix.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~7.3h gap, unfiltered full source list (2026-12-07)
+
+- 2026-12-07-A: Querying the Bluesky public `getAuthorFeed` API with `actor=jfoust.bsky.social` (Jeff Foust's
+  listed handle in signals.json) returned posts attributed to `spacenewsinc.bsky.social` instead, all genuine
+  SpaceNews trade headlines (Amazon/New Glenn, Tianwen-2, Starmind astronomer pushback) but not Foust's own
+  account; treated the result as a soft handle-resolution quirk rather than Foust's actual feed, used the
+  headlines only as leads to check against items.json rather than as attributed Foust posts, and would not
+  float them as his own on-record statements. Worth rechecking the handle next run before trusting the
+  attribution.
+- 2026-12-07-B: A near-total-junk ~30-candidate queue (SpaceX/Tesla-merger stock-analyst chatter, OneWeb-21/
+  Starlink launch-schedule bots, two off-topic Futurism pieces) yielded nothing of its own. The signals pass
+  and an 8-query discovery matrix surfaced several real-looking leads that all traced to already-published
+  stories once checked directly: Google News redirects recirculating ESA's 2015 CleanSat page and the already-
+  published Sept. 10 ESA/ISRO cooperation extension as if new; a Teslarati "SpaceX's blunt message to FAA"
+  piece and a SpaceNews "astronomers push back on Starmind" piece that were the same Dec. 6 Reagan Forum speech
+  and the already-exhaustively-sourced Starmind astronomer criticism, respectively; Kepler's $430M Series D,
+  Stoke Space's Series E, SatSure's Series B, CAS Space's first sea launch, Hisdesat's Spain contract, the FCC
+  reciprocity NPRM, and Orbex's insolvency all already published (Orbex's WebSearch hit was literally from
+  February). The two genuine finds were a new on-record Shotwell FAA quote from the same Reagan Forum speech
+  (Teslarati, not in the existing item) and ISRO's newly reported January 2027 PSLV return-to-flight target
+  (Bloomberg via Business Today), both folded in as no-bump attaches.
+- 2026-12-07-C: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 2 updated,
+  0 held"), 1462 items unchanged. Confirmed via a direct `jq` read of both updated items' grown `secondary_urls`
+  and `updates` arrays (Shotwell item: 3 secondary URLs up from 2; ISRO PSLV item: 1 secondary URL up from 0)
+  with `snr` unchanged on both, the sweep log's three unrelated persistence-bump `snr_movements` entries, and a
+  `jq empty` parse check on all six touched data files (items, state, held, source_ledger, sources,
+  candidates); held was untouched (no held entries this run). Signals pass covered 12 of 17 fetchable channels;
+  discovery pass ran an 8-query matrix covering the full required coverage. `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
