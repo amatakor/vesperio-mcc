@@ -3959,3 +3959,32 @@ a newer entry if a lesson changes.
   candidates); held was untouched (no held entries this run). Signals pass covered 12 of 17 fetchable channels;
   discovery pass ran an 8-query matrix covering the full required coverage. `bun run build` was not attempted,
   per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4.5h gap, unfiltered full source list (2026-12-07, second)
+
+- 2026-12-07-D: SpaceX's own Nov. 25 commitment to drop one Class A share into every active "Trump Account"
+  (plus a matching Musk personal share, a federal children's-savings program) was never drafted by any prior
+  sweep despite the queue surfacing follow-up coverage of Musk's Dec. 6 "within a week" distribution-timing
+  remark; judged out of scope again here, same test as the Thiel 13F/CalPERS-Grain investor-position
+  precedents (2026-11-14-K/2026-12-01-D region): a philanthropic equity gift tied to a political savings
+  program has no stated transaction terms, acquirer, or market-access change for SpaceX itself, so it fails
+  the "director acts on this" test even though it is a genuine SpaceX corporate action with real dollar
+  exposure. Worth trusting this read on sight if the story keeps resurfacing rather than re-deriving it.
+- 2026-12-07-E: A Spire Global "awarded $33.2M NOAA task order" story recirculated widely because the task
+  order's two-year performance PERIOD begins Dec. 1, 2026, but the press release itself is dated Sept. 22,
+  2026; the ir.spire.com release's own publish timestamp (not the task-order start date in the body text) is
+  what exposed the five-month staleness. Worth checking a contract story's stated effective/start date against
+  its actual publish date whenever they're both present and differ, not just the headline's apparent freshness.
+- 2026-12-07-F: Two Chinese state outlets (china.org.cn and People's Daily Online/en.people.cn) carried the
+  CNSA reusable-rocket-standards story under the IDENTICAL headline ("China launches standards system for
+  reusable carrier rockets"), a same-wire-dispatch tell; used only the People's Daily copy and treated both as
+  one corroboration unit rather than stacking them, while China Daily's own differently-headlined, independently
+  bylined piece and The Paper's (澎湃新闻) separate Chinese-language writeup counted as the two genuinely distinct
+  corroborating legs. `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 0
+  updated, 0 held"), 1463 items up from 1462. Confirmed via a direct `jq` read of the new item's `snr`/
+  `snr_trace`/`category`/`impact` fields (SNR 4: mainstream base 3 plus `corroboration_2plus`) and a parse
+  check on all five touched data files (items, state, source_ledger, sources, candidates); held and
+  registry-candidates were untouched (no held entries; the item named no tracked company or registry entity).
+  Signals pass covered 10 of 17 fetchable channels (rotated out 3 months-stale bluesky legs plus 3 legs
+  duplicating this run's own harvester feed fetches); discovery pass ran an 8-query matrix. `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
