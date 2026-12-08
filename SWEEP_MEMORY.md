@@ -93,115 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~6h gap, unfiltered full source list (2026-11-07)
-
-- 2026-11-07-A: `signalsPass.checked` must list a fetchable channel's canonical `url` from
-  signals-context, not its `rss` field: listing European Spaceflight's substack as
-  `.../feed` (the `rss` value) got the whole draft rejected ("not a fetchable whitelisted signal
-  channel"); the fix was the bare `https://europeanspaceflight.substack.com` URL instead.
-- 2026-11-07-B: The same-company-plus-category dedup false positive fired again for a plain
-  national-security Falcon 9 launch (USSF-432) against the unrelated Oct-31 "700th Falcon 9
-  launch" milestone item, six days earlier, on shared company + category + window alone, extending
-  the standing pattern (first logged 2026-10-07 for Hanwha, SpaceX/NASA/Blue-Origin/etc. before
-  that) to the single most generic possible pairing: two ordinary Falcon 9 launches a week apart.
-  One `dedup_distinct` cleared it.
-- 2026-11-07-C: A days-old wire story (Reuters, Nov 5, on Russian satellites Cosmos 2611/2613
-  approaching a second ICEYE satellite, X37) was a genuinely new item, not an update to the
-  Oct-17 Cosmos 2612/X36 item: 19 days past that item's last `updates[]` entry and well outside
-  both the 7-day same-event window and the 30-day SNR-1-2 reinforcement window (the Oct 17 item is
-  SNR 4). Cross-linked the Oct-17 item's lead source in `secondary_urls` per the "anything else"
-  branch of the dedup rule rather than stretching the living-document pattern past its stated
-  windows. Needed a `dedup_distinct` against a same-week ICEYE/`incident`-category commentary item
-  (Molland/Shield Space jamming op-ed) on event-kind-differs grounds (op-ed speculation vs a new
-  Reuters-sourced satellite-approach report), per the 2026-10-07-I precedent.
-- 2026-11-07-D: For "attack rehearsal"-type quotes recurring identically across several
-  independently-WebFetched outlets (Insider Paper, United24 Media) quoting the same analyst, the
-  repetition across multiple separate direct fetches is reasonable confirmation it's a real
-  verbatim quote in those pages, not a WebSearch-synthesis artifact; treated as citable with
-  outlet attribution rather than discarded on direct-fetch-only purism, since the underlying
-  analyst's own site (fetched separately) used more hedged language dated weeks earlier and was
-  cited separately for that hedged framing instead.
-- 2026-11-07-E: `bun scripts/finalize-sweep.ts` merged cleanly on the fourth attempt after fixing
-  the signals-channel URL, adding one `dedup_distinct`, and trimming two taglines over the
-  140-char cap ("merged 3 new, 1 updated, 0 held"), 1174 items up from 1171. Confirmed via a direct
-  `jq` read of all three new items' `snr`/`impact`/`category` fields and the AST SpaceMobile
-  update's `sources` count (3 to 4) and the sweep log's two automatic persistence `snr_movements`.
-
-## Narrow re-check, ~8h gap, unfiltered full source list (2026-11-07, second)
-
-- 2026-11-07-F: A UK MOD `gov.uk` press release (Titania/ISTARI satellite reaching orbit) failed
-  the `official_record` anti-spoof host check the same way as the 2026-10-15-E `.gov.uk` ClearSpace
-  case; reclassified to `trade` per that same precedent rather than resubmitting. A company's own
-  official X post (@Starlink confirming Router 4 shipping) hit the same wall as 2026-10-29-E
-  (hostname x.com never matches a registry `website` field of spacex.com): reclassified `informal`.
-  Both precedents held up unchanged three weeks later; worth trusting on sight rather than
-  re-deriving from the raw error message each time.
-- 2026-11-07-G: A Bytes Europe/Ynetnews piece on Israel's "Access to Space" program ("will help 15
-  companies... over the next three years", 60M NIS / $19M, 35% subsidy) traced via JNS/JPost to the
-  program's original December 2025 launch announcement, which stated the identical "minimum 15
-  payloads within three years" target and funding figure; left undrafted as stale recirculation of
-  an 11-month-old announcement rather than a genuine new selection-of-15-companies milestone, since
-  no source actually named the selected companies or confirmed the selection had concluded.
-- 2026-11-07-H: SpaceX board member Donald Harrison's resignation (Nov 4, Musk citing "too many
-  conflicts of interest involving Alphabet", filing states no disagreement over operations/policy)
-  was judged routine board-composition governance below the inclusion bar, same tier as the
-  standing routine-executive-hire exclusion, despite a Bloomberg headline framing it as happening
-  "amid Tesla merger discussions" — the actual filing ties the departure to Alphabet's shareholder
-  conflict, not the merger evaluation, and the merger-consideration story itself is already tracked
-  via the 2026-10-20 committees item plus a string of analyst-commentary items.
-- 2026-11-07-I: Galactic Energy's Ceres-2 Y3 (Nov 7, Jiuquan) was the medium-lift vehicle's first
-  successful flight, ten months after a January 17 nozzle-liner failure on its maiden launch;
-  scored `notable` rather than `seismic` since CLAUDE.md reserves "first flight of a new vehicle"
-  for maiden flights, and this is a return-to-flight recovery, not a debut. `china-in-space.com`
-  (Andrew Jones) gave the most complete verbatim figures of any outlet checked (flight count
-  context, exact payload names, nozzle-liner failure detail) and is worth treating as a go-to trade
-  lead for Chinese commercial launch stories alongside CGTN for mainstream pickup.
-- 2026-11-07-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on three grounds at
-  once (the `gov.uk` and `x.com` anti-spoof host failures above, plus a same-company-plus-category
-  dedup false positive pairing the new Starlink router-shipping item against both the Oct-30
-  residential-pricing item and the Nov-5 Deutsche Telekom CEO commentary item on shared
-  company+category alone); merged cleanly on the second attempt after the two reclassifications and
-  one `dedup_distinct` entry covering both prior items ("merged 3 new, 0 updated, 0 held"), 1177
-  items up from 1174. Confirmed via a direct `jq` read of all three new items' `snr`/`impact`/
-  `category` fields and the sweep log's `signals`/`discovery` blocks (17-channel signals pass, 4 X
-  handles, 8-query discovery matrix). A `jq empty` parse check passed on all seven touched data
-  files (items, held, state, source_ledger, sources, candidates, registry-candidates); no
-  registry-candidates entries were added since none of the three items' crossfeed blocks carried a
-  fact. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~5h gap, unfiltered full source list (2026-11-07, third)
-
-- 2026-11-07-K: A near-total-junk 40-candidate queue (SpaceX/Tesla post-midterm stock-reaction
-  spam, a Starship IFT-15 Nov. 13 preview, Pakistani-astronaut-on-Shenzhou-24 wire pickups with no
-  commercial prime) still yielded two genuine commentary finds once chased past the headline:
-  Musk's own Nov. 6 Baron Investment Conference remark that SpaceX could "just acquire that legacy
-  telco" and use its spectrum "ten times more effectively" (24/7 Wall St. lead, TeslaNorth's full
-  interview writeup as independent corroboration), and a Nov. 3 Morgan Stanley note (Adam Jonas,
-  "SPCX Getting Even Cheaper") picked up by TheStreet Nov. 7 that SpaceX now trades cheaper than the
-  S&P 500 on 2028 earnings. TheStreet itself 403'd; `louisvelazquez.com`'s republication explicitly
-  credited TheStreet by name (classed `trade` per the standing republication-attribution pattern),
-  with `finance.biggo.com`'s independently-headlined writeup as genuine corroboration. 24/7 Wall
-  St. had no prior classification precedent in this file; treated as `trade` (same tier as
-  Benzinga/TheStreet/Motley Fool) rather than `informal`.
-- 2026-11-07-L: Both new items shared company SpaceX + category `financial` with a crowded field of
-  12 existing items from the prior two weeks (Q3 earnings, the Tesla-SpaceX merger committee event,
-  and seven distinct analyst/named-voice commentary items); pre-empting all 12 `dedup_distinct`
-  entries on EACH new item (plus cross-referencing each other) got a clean first-attempt merge with
-  zero rejections, confirming the 2026-10-15-J "default to pre-empting whenever a new item shares
-  SpaceX + a common category with any existing item from the last 7 days" practice scales even when
-  the colliding set is this large.
-  Also folded in a no-bump enrichment on the Oct. 6 GPU-financing item: Goldman/Apollo began
-  shopping the $40B deal to outside investors in up-to-$500M slices ahead of formal syndication
-  (24/7 Wall St., corroborated by a Bloomberg pickup on theedgemalaysia.com), with the package now
-  described as ~$47.3B including an $8.3B senior secured loan and a $7B lease prepayment.
-  `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 1 updated, 0
-  held"), 1179 items up from 1177. Confirmed via a direct `jq` read of both new items'
-  `snr`/`category`/`impact`/`kind` fields (both SNR 4: trade base 3 plus `corroboration_2plus`) and
-  the GPU-financing item's grown `sources` (9, up from 7) and `updates` (6, up from 5) arrays. A
-  `jq empty` parse check passed on all six touched data files (items, state, held, source_ledger,
-  sources, candidates). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
-  update.
-
 ## Narrow re-check, ~6.75h gap, unfiltered full source list (2026-11-08)
 
 - 2026-11-08-A: `nasa.gov/news-release/...` is a usable `official_record` lead (base tier 5,
@@ -4025,3 +3916,56 @@ a newer entry if a lesson changes.
   entry, unchanged). Signals pass covered 10 of 17 fetchable channels; discovery pass ran a 6-query matrix
   covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
+
+## Narrow re-check, ~11.75h gap, unfiltered full source list (2026-12-08)
+
+- 2026-12-08-A: A near-total-junk ~140-candidate queue (overwhelmingly Tesla/SpaceX merger-termination
+  rehash across dozens of outlets, already fully captured by the prior same-day sweep's Dec. 7 update)
+  yielded nothing of its own; all five genuine finds came from the signals pass or open-web discovery.
+  Andrew Parsonson's bluesky post on ESA's proposed EUR260M ministerial ask (part of a EUR9B program to
+  launch European astronauts independently by 2036) was the sweep's biggest find, chased to
+  europeanspaceflight.com and orbital-wire.com for the full figures and named Neuenschwander/Aschbacher
+  quotes; neither source is in sources.json yet, worth adding orbital-wire.com as a candidate feed given
+  it has now independently broken or corroborated two genuine stories in one sweep (this and the SatVu/
+  Space42 pieces below).
+- 2026-12-08-B: SatVu (HotSat-3 first-light imagery) and Space42 (an Amazon Leo UAE broadband reseller
+  deal) were both brand-new companies to the feed with no registry entity; both press-style write-ups
+  classed `trade` (Via Satellite, SatNews) rather than `first_party` per the standing no-registry-host
+  workaround. The Space42/Amazon Leo partnership collided with the existing Dec. 2 Allegiant/Amazon Leo
+  in-flight-Wi-Fi item on company+category (`partnership`) alone; one `dedup_distinct` entry (different
+  customer, different market) cleared it on the first attempt.
+- 2026-12-08-C: A India RISAT-1 uncontrolled-reentry story (14 years in orbit, decommissioned SAR
+  satellite) had no mainstream Indian outlet (Times of India, Hindu, ANI) coverage on a dedicated search;
+  only low-tier aggregator sites (GKToday, Startuppedia) carried it, with genuinely different reentry
+  times from different tracking sources (Digantara vs. US Space Command/Space-Track) rather than a wire
+  rewrite. Published anyway at an honest informal-tier SNR 2 per the standing weak-sourcing-is-not-a-hold
+  rule, with both tracking claims attributed rather than picking one; this is the kind of orbital-safety
+  incident CLAUDE.md requires to publish regardless of operator or sourcing tier.
+- 2026-12-08-D: An Axios-exclusive "US moves to cut more rocket launch regs" story (two new FAA Part 450
+  NPRMs: a ground-safety exemption for commercial sites on federal land, and narrowing debris
+  population-exposure analysis to the public) had axios.com itself 403 on every direct-fetch attempt, and
+  the first several mirrors found (politicalwire.com, khanlist.com, upstract.com) all explicitly credited
+  Axios with no added detail or 403'd themselves; FlyingMag (an aviation trade outlet, independently
+  written, with its own 217-operations-in-2025 baseline figure) and GSM Global News (an informal
+  aggregator with a named Sean Duffy quote and the 217-of-329-worldwide figure) gave genuine,
+  independently-reported corroboration once found via a second, more targeted search. Worth remembering
+  an "Exclusive:" story's thin, Axios-crediting mirrors are not proof the story can't be independently
+  corroborated; a second search for the regulatory mechanism itself (not the outlet's headline) found two
+  real trade/informal sources that never mention Axios at all.
+- 2026-12-08-E: Confirmed the signals-pass budget-rotation logic once more (2026-12-04-E and peers): of 17
+  fetchable channels, dropped the three months-stale bluesky accounts (Caleb Henry, Tim Farrar, Eric
+  Berger) plus Marcia Smith's and Andrew Parsonson's own-domain site/substack legs (both already in this
+  run's harvester health block), leaving 10 checked individually; `jfoust.bsky.social`'s `getAuthorFeed`
+  again resolved to `spacenewsinc.bsky.social` posts, not Jeff Foust's own account, extending 2026-12-07-A.
+  Anatoly Zak's Dec. 7 claim of a fatal PTK helicopter-drop-test crash (already flagged contradicted by
+  TASS/Roscosmos official accounts per 2026-12-07-H) was re-surfaced in his feed but correctly left
+  undrafted a second time rather than re-litigated.
+- 2026-12-08-F: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 5 new, 2
+  updated, 0 held"), 1471 items up from 1466. Confirmed via a direct `jq` read of all five new items'
+  `snr`/`category`/`impact` fields (ESA crew-launch: SNR 4 notable; SatVu: SNR 4 noise; Space42/Amazon
+  Leo: SNR 4 notable; RISAT-1: SNR 2 noise; FAA Part 450: SNR 4 notable) and both updated items' grown
+  `sources`/`updates` arrays (Kazakhstan EO constellation: 6 sources/3 updates; SpaceX SDN Backbone: 5
+  sources/2 updates), plus a `jq empty` parse check on all seven touched data files (items, state,
+  source_ledger, sources, candidates, held, registry-candidates); held was untouched (1 pre-existing
+  entry, unchanged; no new held entries, no crossfeed facts on any of the five new items). `bun run build`
+  was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
