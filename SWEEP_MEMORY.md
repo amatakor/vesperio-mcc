@@ -3969,3 +3969,47 @@ a newer entry if a lesson changes.
   source_ledger, sources, candidates, held, registry-candidates); held was untouched (1 pre-existing
   entry, unchanged; no new held entries, no crossfeed facts on any of the five new items). `bun run build`
   was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~11.75h gap, unfiltered full source list (2026-12-08, second)
+
+- 2026-12-08-G: Vantor's own `vantor.com` blog (first-party, already in sources.json) carried a Dec. 8
+  "Space Sentry" product-launch press release that doubled as new, dateable enrichment of the standing
+  Shiyan-33 saga (an Aug. 23 image sequence showing only one of two radar reflectors deployed, plus
+  separate open-payload-bay imagery of a different Chinese spaceplane); drafted the product launch as
+  its own new item (company's own action, distinct event from the Dec. 4 third-party-imagery item) while
+  also attaching the Shiyan-33-specific fact to the existing item as a no-bump update. A WebSearch
+  synthesis claimed this exact product had an earlier Aug. 23, 2026 launch date; the direct fetch of the
+  actual press release said plainly "this is a new product launch" today, confirming the standing
+  trust-the-direct-fetch-over-search-synthesis rule applies to a product's own claimed launch date, not
+  just quoted figures.
+- 2026-12-08-H: China's Ministry of National Defense (spokesperson Jiang Bin) issued an on-record denial
+  ("oppose any attempts to baselessly hype up the so-called 'China space threat'") of the Oct. Shiyan-33
+  weapons-test reporting, via Xinhua; folded into the existing item as a no-bump copy update rather than
+  held or left out, since CLAUDE.md requires attributing the actor's own on-record response once it
+  exists. Classed Xinhua `mainstream`, not `official_record`, consistent with the 2026-12-05-M
+  state-media-fact-of-record precedent (the spokesperson statement is a fact of record that China said
+  this, not a claim about satellite capability itself).
+- 2026-12-08-I: Marco Langbroek's (TU Delft, signals.json whitelisted, verified_active Bluesky) own post
+  questioning the anti-ballistic-missile reading of the Shiyan-33 test on pure orbital-geometry grounds
+  was usable as a direct Bluesky post (not his blog, which 404'd on a guessed URL); fetching the author
+  feed's raw JSON gave the exact post URI/rkey needed for a citable permalink even though the summarized
+  feed view only showed text and timestamp.
+- 2026-12-08-J: An India PIB "Strengthening India's Space Sovereignty" Google News hit (fresh-looking
+  Dec. 8 timestamp) traced via search to a near-identical superkalam.com current-affairs writeup dated
+  15-08-2026; left undrafted as stale recirculation of August statistics, extending the
+  current-dated-URL-recaps-old-content pattern (2026-12-06-F and peers) to an Indian government press
+  release rather than a stock-blog or content-farm post.
+- 2026-12-08-K: A Bloomberg "SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel" piece was
+  left undrafted as an evergreen trend/explainer (fuel-chemistry background, aggregate consumption
+  projections) with no single dateable transaction or filing in the retrievable summary, consistent with
+  the standing evergreen-explainer exclusion; a Craft Prospect SpaceNews "product portfolio" piece was
+  excluded on the same ground (direct fetch confirmed "no specific contracts, funding amounts, or dated
+  product launches").
+- 2026-12-08-L: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (`draft.coverage` must
+  list category values like "product"/"financial", not tag values like "eo"); merged cleanly on the
+  second attempt ("merged 3 new, 1 updated, 0 held"), 1474 items up from 1471. Confirmed via a direct
+  read of all three new items' `snr`/`category`/`impact` fields (Vantor Space Sentry: SNR 5 notable
+  product; EarthDaily Ukraine: SNR 5 notable product; ArianeGroup/LFI: SNR 4 noise financial) and the
+  Shiyan-33 item's grown `sources` (6, up from 3) and `updates` (2, up from 1) arrays. Signals pass
+  covered 7 of 17 fetchable channels; discovery pass ran an 8-query matrix. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
