@@ -18200,3 +18200,180 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   sources, candidates). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
   update.
 
+## Narrow re-check, ~6.75h gap, unfiltered full source list (2026-11-08)
+
+- 2026-11-08-A: `nasa.gov/news-release/...` is a usable `official_record` lead (base tier 5,
+  matching the precedent already set for `science.nasa.gov`): NASA's own Nov. 7 Moon Base press
+  release gave exact dollar figures (a Blue Origin PROMISE rover contract at $94M base + $140M
+  option, $1.3B combined VADR launch task orders to three providers, and the CLPS 2 $10B/10-year
+  vendor-pool ceiling) that trade and mainstream rewrites (NASASpaceflight, Fox Business) only
+  partially carried. One NASA press event with three genuinely distinct stated-value facts split
+  into three items (same pattern as the 2026-11-06 Avio same-day-different-facts precedent);
+  each needed mutual `dedup_distinct` against each other AND against two unrelated pre-existing
+  NASA/SpaceX procurement items from the same week (`2026-11-04-nasa-viasat-ses-astranis-kaband-relay`,
+  `2026-11-06-spacex-white-house-starlink-donation-contracts`) purely on shared company + category
+  "procurement" within 7 days.
+- 2026-11-08-B: WebFetch renders Bluesky profile pages (`bsky.app/profile/...`) as a blank JS
+  shell with no post content, confirming the 2026-11-05-H precedent; the public
+  `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=10` endpoint
+  returns real post text and `createdAt` timestamps and is the reliable way to run the signals
+  pass's fetchable Bluesky channels, not WebFetch on the profile URL itself (which still belongs
+  in `signalsPass.checked` per the 2026-11-07-A canonical-URL rule).
+- 2026-11-08-C: Two "known to MCC" matches landed outside the literal 7-day window from the
+  item's original `date` but inside 7 days of that item's most recent `updates[]` entry: a new
+  Blumenthal Starlink/Starshield statement (24 days after the Oct-14 Ukraine speed-restriction
+  item's first publish, but only 3 days after its Nov-5 update) and a new Hinojosa Boca-Chica
+  land-talks-pause story (16 days after the Oct-20 park-sale-denial item's publish, but 5 days
+  after its Oct-31 update). Both merged cleanly as `updates[]` attaches; confirms the dedup
+  window should be read against the living item's last touch, not its original publish date, for
+  these open-ended saga items.
+- 2026-11-08-D: A BASENOR Nov. 8 "SpaceX Booster 1067 Hits 37 Flights" piece recirculated the
+  identical 37-flight figure already published Aug. 25 (`2026-08-25-spacex-b1067-37th-flight-final-florida-starlink`);
+  left undrafted as stale recirculation, not a new reuse record.
+- 2026-11-08-E: Several low-tier SEO/aggregator sites (gsmgotech.com, rsinc.com,
+  shuttlepresskit.com) covering "Starlink surge pricing" conflated two different, unrelated
+  Starlink programs: the long-running one-time "demand surcharge" sign-up fee in high-congestion
+  areas (unchanged since 2025, per notebookcheck.net) and the newer monthly "dynamic pricing"
+  pilot already covered in `2026-10-30-starlink-dynamic-residential-pricing-maritime-hike`
+  (Missouri/Kansas, per How-To Geek). The figures across these sites were mutually inconsistent
+  and no credible outlet confirmed a genuine nationwide expansion beyond the existing pilot;
+  left undrafted rather than guessing which program a given number belonged to.
+- 2026-11-08-F: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the three NASA
+  Moon Base items each tripped the same-company-plus-category dedup heuristic against two
+  unrelated existing NASA/SpaceX procurement items from the same week); merged cleanly on the
+  second attempt after adding the cross-item `dedup_distinct` entries above ("merged 3 new, 2
+  updated, 0 held"). Confirmed via a direct read of all three new items' `snr`/`category`/
+  `impact` fields (procurement/major, procurement/major, procurement/notable) and the two
+  updated items' grown `sources`/`updates` arrays. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~8.4h gap, unfiltered full source list (2026-11-08, second)
+
+- 2026-11-08-G: A near-total-junk 40-candidate queue (Pakistani-astronaut-on-Shenzhou wire
+  pickups with no commercial prime, SpaceX/Tesla stock chatter, off-topic BBC/CGTN/Futurism
+  science and entertainment pieces) still yielded one genuine find by chasing a Google News
+  pair past the headline: a new "Retailers" page on Starlink's own site (Nov. 6, unfetchable
+  directly, standard JS-shell) invites any US store to apply to sell its kits for commission.
+  TeslaNorth led (`trade`) with Notebookcheck's independently-bylined write-up (different
+  detail: the $300 kit price, the endcap-display requirement) as genuine `corroboration_2plus`;
+  a third queue entry (Mezha.net) 403'd on direct fetch and was left unattached rather than
+  cited unseen. A Motley Fool piece pitting Morgan Stanley's $300 target against Michael
+  Burry "overvalued" quotes read as fresh but the Burry quotes themselves trace to this
+  summer's IPO-prospectus commentary (already stale by the time of the already-published
+  July 7 price-target item); left undrafted as a recap with old quotes, not new news. A
+  FourWeekMBA "$75B" Apollo chip-deals piece turned out to be the already-published $40B/
+  $47.3B SpaceX GPU lease summed with an unrelated $35B Anthropic/Broadcom deal; no new
+  SpaceX-specific fact, left undrafted. A KeepTrack "Starlink Mobile as a Major Carrier"
+  piece and two "NASA's $10B Moon base" Google News hits were pure recaps of already-published
+  facts (Qualcomm deal, Boost Mobile talks, Höttges $200B quote; the Nov. 7 CLPS 2 items),
+  caught by grepping `items.json` by headline keyword before spending search budget on them.
+- 2026-11-08-H: The new Starlink retailer item tripped the standing same-company-plus-category
+  dedup heuristic three ways (the Oct. 30 dynamic-pricing item, the Nov. 5 Deutsche Telekom
+  $200B commentary item, the Nov. 6 Router 4 shipping item, all sharing company SpaceX +
+  category `product` within 7 days); three `dedup_distinct` entries cleared it on the second
+  attempt, each a genuinely distinct fact (a pricing change, a named exec's cost estimate, a
+  new hardware SKU shipping, vs. a new wholesale retail channel).
+- 2026-11-08-I: RussianSpaceWeb's `buro1440-2026-0719.html` page (the existing Rassvet-3
+  item's own lead source, re-fetched) flipped Satellite No. 23's status again: having
+  "revived" and climbed per the Oct. 31 update, it is now forecast to decay within 78 hours
+  of Nov. 6 08:15 UTC. Folded in as a no-bump `updates[].attach: []` + `patch: {}` copy-only
+  enrichment (no new source URL, just updated content on the same already-attached page),
+  matching the item's own prior pattern for this living-document saga.
+- 2026-11-08-J: The 17-fetchable-channel signals pass found nothing new anywhere: every
+  Bluesky/site/substack feed's newest entry predated this run's ~8.4h window (lastSweep
+  2026-11-08T05:32Z), confirming that on a short gap the fetchable leg can legitimately come
+  back empty across the board, not just from a few channels. `europeanspaceflight.substack.com`
+  403'd (covered via the europeanspaceflight.com site URL instead, which did return content).
+  The 10-query discovery matrix (launch, financial, incident, China, India, EO, FCC, Europe,
+  Japan, launch-vehicle-failure) surfaced only already-published items (CesiumAstro, Xona,
+  Northwood, Astranis/NASA Ka-band, Amazon-Globalstar, Meteor 2-7, OHB Sentinel-3) or stale
+  recaps (Landspace megaconstellation contracts recapping Aug/Sept 2025 awards, an ASF/NASA
+  SAR contract from June); one genuinely new funding round (EOS-X Space, $120M, Madrid) was
+  judged out of scope as suborbital stratospheric-balloon tourism, not a first flight or
+  incident.
+- 2026-11-08-K: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on the three
+  same-company-plus-category dedup false positives above; merged cleanly on the second attempt
+  ("merged 1 new, 1 updated, 0 held"), 1183 items up from 1182. Confirmed via a direct `jq`
+  read of the new item's `snr`/`snr_trace`/`category`/`impact` fields (SNR 4: trade base 3
+  plus `corroboration_2plus`) and the updated Rassvet item's grown `sources` (10, unchanged)
+  and `updates` (8, up from 7) arrays. A `jq empty` parse check passed on all seven touched
+  data files (items, state, held, source_ledger, sources, candidates, registry-candidates);
+  only five of the seven (items, state, source_ledger, sources, candidates) actually changed.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~3h15m gap, unfiltered full source list (2026-11-08, third)
+
+- 2026-11-08-L: A near-total-junk 43-candidate queue (FAA airworthiness directives, an FCC
+  Odessa TX broadcast-license notice, NOAA fishery notices, a wall of Google News SpaceX/Tesla
+  midterm-election stock-reaction pieces, three bot/spam Bluesky search hits, off-topic
+  Futurism/Space.com/BBC filler) yielded nothing of its own; two queue entries that looked
+  promising on headline alone both traced to already-published stories once checked: Bloomberg/
+  Barron's "AST SpaceMobile to build its own rocket" is the same Nov. 6 Firefly Blacklift deal
+  already published, and a Payload "NASA Unveils Moon Base Awards" piece recaps the same Nov. 7
+  NASA press event already split into three items. A naive grep for "planet ai app" (literal
+  three-word substring) missed the already-published `2026-11-05-planet-ai-app-launch` item
+  because the actual headline reads "Planet launches free AI App for..." with other words
+  between "Planet" and "AI App"; worth checking a topic with a jq/company-name search rather
+  than a rigid literal-phrase grep before spending research budget on it. An "Eyes Only with Wes
+  O'Donnell" Ukraine "$0-satellite" piece was confirmed stale recirculation of the already-
+  published Himera/GomSpace Oct. 30 test-satellite item.
+- 2026-11-08-M: The one genuine find came entirely from the discovery pass's required ESA/Europe
+  leg: ArianeGroup's Prometheus reusable methane engine completed its first hot-fires on ESA's
+  newly methane-capable P5 test bench at DLR Lampoldshausen on Oct. 29, reported via ESA's own
+  article (official_record, SNR 5, the v2 scorer's found_none-doesn't-penalize-direct-sources
+  rule held since nothing else covered this specific test). Drafted dated on the actual Oct. 29
+  test date despite predating the sweep window, per the don't-drop-a-genuine-gap-as-stale rule,
+  even at `noise` impact (a routine-shaped ground test, not the "important/seismic" case that
+  rule was written for) since every on-scope fact still publishes. ESA's own page reporting on
+  ArianeGroup's (not ESA's) funded-program test result classed `official_record`, extending the
+  2026-11-04-B NASA-blog-on-third-party-program precedent to ESA.
+- 2026-11-08-N: All 17 fetchable signals channels were checked (10 bluesky `getAuthorFeed` API
+  calls, 7 direct site/substack fetches) and 4 X handles searched; everything found predated the
+  ~3h15m window or was already published (Avio STS scope-back, OHB Sentinel-3, PLD Miura 5
+  test, SyLEx, NASA Moon Base items). `europeanspaceflight.substack.com` 403'd again, covered via
+  the `europeanspaceflight.com` site instead per the standing 2026-11-08-J workaround.
+- 2026-11-08-O: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1
+  new, 0 updated, 0 held"), 1184 items up from 1183. Confirmed via a direct `jq` read of the new
+  Prometheus item's `snr`/`snr_trace`/`category`/`impact` fields and a `jq empty` parse check on
+  all five touched data files (items, state, source_ledger, sources, candidates); held and
+  registry-candidates were untouched since this draft had no held entries or crossfeed facts.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h gap, unfiltered full source list (2026-11-08, fourth)
+
+- 2026-11-08-P: A near-total-junk 30-candidate queue (SpaceX/Tesla stock-reaction Google News spam,
+  Pakistani-astronaut-on-Shenzhou-24 wire pickups with no commercial prime, off-topic Futurism
+  AI/climate pieces, a wall of bot-shaped Bluesky posts: a launch-viewing-app promo, an FAA launch
+  schedule bot, a Kalshi prediction-market bot, a Starbase local-opinion rant) yielded one genuine
+  find only via the Launch Library queue entry itself: a provisional "SatNet LEO Group TBD?"
+  listing resolved on direct fetch to a successful Long March 12 launch of the 29th Guowang batch
+  (Nov 8, 20:24 UTC, Wenchang Commercial LC-2). A Chinese-language search surfaced CCTV News
+  coverage (via a Sina portal repost) as genuine corroboration, consistent with the 2026-10-09-G
+  precedent of classing CCTV-sourced Chinese portal reposts as `mainstream` tier 3, not `trade`.
+  Simplywall.st's "SpaceX Lands $45B AI Deal And Moves To Merge xAI" read as new but the $45B
+  figure traces to the already-published Sept 29 Anthropic compute-deal item (now at $120.5B per
+  IPO filing) and the one-sentence "plans to fold xAI into SpaceX" claim carried no attribution,
+  date, or source of its own; left undrafted as thin aggregator rewrite plus unsourced speculation.
+  A Wccftech/TeslaNorth writeup of Musk's Nov 6 Baron-conference remark on ~100k V4 Starlink
+  satellites "outcompeting undersea cables" (paired with an FT/Windward report on Iran-linked ships
+  lingering over Gulf of Oman cables) was judged below the inclusion bar: Musk's own 100-laser
+  figure is explicitly aspirational/unconfirmed per his own caveat, and it is pure forward tech-
+  roadmap hype about hardware that does not exist yet, not a stated commercial action; left
+  undrafted rather than publishing attributed commentary on an unconfirmed spec. A TechCrunch
+  "Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board" item was judged
+  routine board-composition news (same tier as the 2026-11-07-H Donald Harrison precedent), the
+  "reportedly" hedge weakening it further.
+- 2026-11-08-Q: All 17 fetchable signals channels (10 Bluesky `getAuthorFeed` calls, 7
+  site/substack fetches) came back with nothing newer than lastSweep (2026-11-08T17:26Z) across
+  the board on this ~5h gap, extending the 2026-11-08-J/N pattern to a third consecutive narrow
+  sweep; 6 X handles searched (Peter Beck, Tory Bruno, Michael Sheetz, Joey Roulette, Sandra Erwin,
+  Jared Isaacman) likewise surfaced nothing inside the window.
+- 2026-11-08-R: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new,
+  0 updated, 0 held"), 1185 items up from 1184. Confirmed via a direct `jq` read of the new Guowang
+  Group 29 item's `snr`/`category`/`impact` fields (SNR 4: aggregator base 4, `corroboration_2plus`
+  offset by nothing else) and a `jq empty` parse check on all five touched data files (items, state,
+  source_ledger, sources, candidates); held and registry-candidates were untouched (no held entries,
+  no crossfeed facts: the item stated only a batch count, not a cumulative total, so
+  `sats_launched_total` could not be crossfed). `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
+
