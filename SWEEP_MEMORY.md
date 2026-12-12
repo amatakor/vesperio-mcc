@@ -3618,3 +3618,45 @@ a newer entry if a lesson changes.
   unchanged; no new held entries, no crossfeed facts attested on any of the three new items). Signals pass
   covered 7 of 17 fetchable channels; discovery pass ran a 10-query matrix covering the full required
   coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h13m gap, unfiltered full source list (2026-12-12, third)
+
+- 2026-12-12-J: A 52-candidate post-junk queue (dominated by Starship-booster-convoy photo spam, SpaceX/
+  Tesla merger-termination stock chatter, bot-shaped Bluesky "spacex launch" accounts, evergreen ISRO
+  interview pieces) yielded zero drafts of its own; a Google News "ESA commissions world's first space
+  debris removal" hit (fresh-looking Dec. 11 timestamp) traced via WebSearch to ESA's actual Dec. 2019
+  ClearSpace-1 contract-award press release, a six-year-stale resurfacing, extending the
+  current-dated-search-recaps-old-content caution (2026-12-06-F and many peers) to ESA's own newsroom
+  getting recirculated by Google News, not just blogs or content farms.
+- 2026-12-12-K: Both genuine new items this run came from legs the queue never surfaced. NASA's own blog
+  (first-party, SNR 5) announced a Northrop Grumman CASTOR 30B kick-stage development proposal for Orion,
+  found only via a discovery-pass query after SpacePolicyOnline's bluesky feed flagged "NASA announced
+  today..." same-day; the only other coverage found (orbital-wire.com) was confirmed, on a direct check, to
+  be an AI-written rewrite of NASA's own release with no independent fact added, so the crawl landed
+  `found_none` at no penalty (first-party lead). Separately, a discovery-pass "earth observation contract
+  award" query surfaced ASI's Dec. 9 VHR satellite contract to Thales Alenia Space (Leonardo/Telespazio/OHB
+  Italia subcontracting), reported only by Italian trade/financial outlets (AstroSpace.it, Teleborsa.it,
+  MilanoFinanza.it via the `r.jina.ai` proxy after a direct 403) with no ASI or Thales Alenia Space first-
+  party page found despite a targeted site: search on both domains; published dated on the actual Dec. 9
+  event per the standing chase-a-notable-gap rule rather than today's discovery date.
+- 2026-12-12-L: Karman Industries' $320M Series B (rocket-engine-inspired turbomachinery heat pumps for
+  AI data centers, SpaceX/Rocket Lab/Tesla/Rivian alumni) was left undrafted despite ranking near the top
+  of a funding-round discovery query: it is a terrestrial data-center cooling company, not a launch or
+  satellite hardware maker, the same out-of-scope read as SpaceX's own Arizona AI-data-center stories;
+  "rocket-inspired" branding alone does not pull a company into scope.
+  Two same-company/category dedup collisions (NASA/human-spaceflight against the Dec. 8 NASA-Italy lunar
+  habitat item; Leonardo/contract against the Dec. 4 Anduril/Leonardo HYDRA item) both cleared on the first
+  submit with `dedup_distinct` attested up front rather than discovered via a rejection.
+- 2026-12-12-M: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (a missing `dedup_distinct`
+  on the NASA kick-stage item against the Dec. 8 NASA/Italy lunar-habitat item, same company plus category);
+  merged cleanly on the second attempt ("merged 2 new, 1 updated, 0 held"), 1511 items up from 1509.
+  Confirmed via a direct `jq` read of both new items' `snr`/`snr_trace`/`category`/`impact` fields (NASA/
+  Northrop kick stage: SNR 5 first-party; ASI/Thales Alenia VHR: SNR 4, trade base plus
+  `corroboration_2plus` from 3 distinct sources) and the Gateway/CR item's grown `sources` (5, up from 3)
+  and `updates` (1) arrays, plus a `jq empty` parse check on all seven touched data files (items, held,
+  state, source_ledger, sources, candidates, registry-candidates); held (19 entries) and registry-candidates
+  (5 entries) were both unchanged (no held entries; neither new item attested a crossfeed fact despite both
+  companies, Northrop Grumman and Thales Alenia Space, having registry organization profiles, since neither
+  source stated an organization-vitals metric). Signals pass covered 10 of 17 fetchable channels; discovery
+  pass ran an 8-query matrix covering the full required coverage. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
