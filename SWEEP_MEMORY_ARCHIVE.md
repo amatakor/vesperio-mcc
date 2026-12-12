@@ -18674,3 +18674,133 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   sources, candidates); held and registry-candidates were untouched (no held entries, no crossfeed
   facts). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
 
+## Narrow re-check, ~5h18m gap, unfiltered full source list (2026-11-11)
+
+- 2026-11-11-A: A near-total-junk 47-candidate queue (SpaceX/Tesla stock-reaction spam, the
+  Starbase $24B gas-plant/data-center buildout already excluded per 2026-11-06-H, Starlink Mini 2
+  review pieces recapping the already-published Nov. 10 launch item, dozens of bot-shaped "Starship
+  Flight 15 squeeze test" Bluesky reposts) still yielded one genuine queue find (Cosmoserve's Base
+  1 facility, via a Google News redirect to Electronics For You) plus a continuation of the
+  standing Terafab records-lawsuit saga (KBTX's own follow-up, chased past the headline to confirm
+  SpaceX's amended petition now also targets KBTX's own records request, not just the residents'
+  and citizens-group's requests already in the item). A Ninth Circuit arbitration ruling on SpaceX
+  harassment claims and an India-France "Strategic Space Dialogue" (vague "reviewed progress,
+  discussed avenues" diplomatic language, no named program or figure) were both left undrafted,
+  the former as routine personnel-legal news, the latter as a vague-institutional-MOU non-event.
+- 2026-11-11-B: An Isaacman NSF "Flame Trench" interview on standardizing SLS, the Centaur V
+  switch, and cancelling Mobile Launcher 2 (`nasaspaceflight.com`) 403'd on every direct WebFetch
+  attempt, and no alternate directly-fetchable mirror with verbatim quotes ever turned up despite
+  two dedicated searches; the genuinely new thread in it (industry RFI responses on future
+  commercial lunar transportation pointing to the 2030s, not an earlier end-to-end replacement)
+  was left undrafted entirely rather than sourced from WebSearch-synthesis paraphrase, per the
+  standing never-cite-an-unfetched-page rule. Worth a same-topic re-check if a mirror surfaces.
+- 2026-11-11-C: The signals pass's X-search leg (not the queue or the 8-query discovery matrix)
+  surfaced the sweep's highest-impact item: a Sandra Erwin SpaceNews byline search turned up AST
+  SpaceMobile's $100M Space Force SB-AMTI sensing-contract disclosure from its own Nov. 10 Q3
+  earnings exhibit. The company's own SEC 8-K Ex. 99.1 frames the award as flowing directly to AST
+  SpaceMobile, while SpaceNews's reporting on the same disclosure describes AST as a subcontractor
+  to prime contractor Systems & Technology Research (STR); copy used the official_record lead's
+  figures but noted SpaceNews's subcontractor framing rather than picking one reading as fact.
+  Needed three `dedup_distinct` entries against a crowded same-week AST SpaceMobile field (Firefly
+  Blacklift rocket deal, Q3 results, Rakuten JV) despite differing categories, consistent with the
+  standing practice of pre-empting the heuristic whenever a prolific actor has multiple items in
+  the trailing 7 days.
+- 2026-11-11-D: An AFP wire story on Isar Aerospace CEO Daniel Metzler's "could overtake SpaceX in
+  18 years" remarks was carried near-verbatim by Brussels Times, France24, TheLocal.de and others
+  with DIFFERENT headlines each (no SimHash title-collapse triggered); rather than stack several
+  wire-identical mirrors as false corroboration, attached only the single clearest mirror
+  (Brussels Times) and attested `crawl: "found_none"`, consistent with the standing
+  many-copies-of-one-wire-source-is-not-corroboration practice (2026-10-25-K and peers) even when
+  the gate's own title-collapse wouldn't have caught it. A WebFetch of a second mirror (France24)
+  mis-dated the event "October 11" where the URL's own date segment (`20261110`) and a separate
+  mirror's byline both confirmed Nov. 10; trusted the hard URL/byline evidence over the fetch tool's
+  own date interpretation.
+- 2026-11-11-E: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new,
+  1 updated, 0 held"), 1215 items up from 1211. Confirmed via a direct `jq` read of all four new
+  items' `snr`/`category`/`impact`/`kind` fields and the updated Terafab item's grown `sources` (6,
+  up from 5) and `updates` (2, up from 1) arrays, plus a `jq empty` parse check on all seven touched
+  data files (items, state, held, source_ledger, sources, candidates, registry-candidates); held
+  and registry-candidates were untouched (no held entries; none of the four items' companies had a
+  registry profile with a like-for-like crossfeed metric). `bun run build` was not attempted, per
+
+## Narrow re-check, ~9.5h gap, unfiltered full source list (2026-11-11, second)
+
+- 2026-11-11-F: Reading an FCC PDF public notice directly via the Read tool (after WebFetch returned
+  only garbled binary text) recovered the exact docket/date/figures cleanly; worth defaulting straight
+  to that path for any `docs.fcc.gov/public/attachments/*.pdf` link rather than retrying WebFetch
+  variations, since the PDF renders as unreadable binary through WebFetch every time.
+- 2026-11-11-G: Two Senate Commerce Committee press releases on the same bill passage (the Democratic
+  whip's "Cantwell Leads..." release and the bipartisan committee's "Senate Unanimously Approves..."
+  release, both on commerce.senate.gov) collapsed into one corroboration unit at finalize
+  (`same_domain` rule) despite covering the same vote from two press offices; treat same-domain
+  institutional press releases about one action as one source going in, not two, since the gate
+  will collapse them anyway.
+- 2026-11-11-H: `bsky.app/profile/<handle>` profile pages render as an empty JS shell through
+  WebFetch (handle only, zero posts), confirming the pattern already seen for spacex.com/updates;
+  `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=15` reliably
+  returns real post text and timestamps for the same accounts and should be the default fetch for
+  every bluesky signals-pass channel, not the profile URL itself.
+- 2026-11-11-I: A near-total-junk queue (SpaceX/Tesla stock reaction, Starship Flight 15 preview
+  spam, dozens of Starlink Mini 2 review pieces) again yielded real stories almost entirely from the
+  discovery pass and signals pass rather than the queue itself: a SpaceX SDA $9.9M Plaser
+  laser-comms risk-reduction study (found via an "FCC satellite license order" discovery query,
+  not the queue's own SpaceNews entry, which undersold the story without the dollar figure), the
+  UAE's Arab Satellite 813 clearing its post-launch review, and the Senate's unanimous Weather Act
+  passage codifying NOAA's commercial weather-data program (surfaced via Marcia Smith's bluesky
+  feed, not the queue). Several queue leads traced to already-published stories on sight: an
+  "Israel Defense" France-EO-satellite headline was the already-published Nov. 5 DGA/Airbus-Thales
+  IRIS contract; "OHB stock gets EUR 554 million ESA contract for Sentinel-3" was the already-
+  published Nov. 4 item; "Pentagon Backs Rocket Lab With $150M Loan" was the already-published
+  Nov. 10 OSC loan item; an "Airbus awarded contract for two additional Galileo satellites" piece
+  (evertiq.com, dated Nov. 2) traced to the same underlying Oct. 26 Airbus order already folded into
+  the published "four more Galileo Second Generation satellites" item, just reported from the
+  Airbus side with a different satellite count framing.
+- 2026-11-11-J: An IHI/Nikkei Asia "to mass-produce dual-use satellites in Japan" piece was left
+  undrafted: the only fetchable content was a single paywall-truncated paragraph with no figures,
+  dates, or satellite counts, and the fuller picture found via search traced to IHI's own July 22
+  press release (an already-stale ICEYE assembly-training milestone), not new reporting. A
+  PierSight Varuna 2.0 SAR-AIS vibration-test pass was judged below the inclusion bar as a routine
+  qualification-test milestone, consistent with the standing ISRO-engine-test-fire precedent.
+  EOS-X Space's $120M raise (stratospheric balloon flights, diversifying into a dual-use-satellite
+  division) and Firehawk Aerospace's $150M raise (tactical rocket/artillery motors, not orbital
+  launch vehicles) were both judged out of scope as non-orbital, extending the standing
+  balloon/missile-motor exclusion precedents to two funding-round candidates specifically.
+- 2026-11-11-K: `bun scripts/finalize-sweep.ts` rejected the first attempt (`coverage` must be
+  drawn from the Category enum, not freeform strings like "non-US") and the second attempt (a
+  `dedup_distinct` gap: the new SpaceX SDA contract item collided with two same-week SpaceX
+  `contract`-category items, the Singulus solar-cell order AND the Nov. 2 STIF valve order, and
+  only the first was attested); merged cleanly on the third attempt ("merged 3 new, 1 updated, 0
+  held"), 1218 items up from 1215. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact` fields and the Grain-spectrum item's grown `sources` (9, up from 7) and
+  `updates` (4, up from 3) arrays, the sweep log's `corroboration_collapses` entry confirming the
+  two Senate press releases collapsed to one source, and a `jq empty` parse check on all six
+  touched data files (items, state, held, source_ledger, sources, candidates). `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+  the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~2.3h gap, unfiltered full source list (2026-11-11, third)
+
+- 2026-11-11-L: A WebSearch synthesis for "ISS Progress maneuver debris avoidance November 11
+  2026" confidently returned a same-day-shaped NASA/Roscosmos debris-avoidance maneuver, but
+  direct fetches of both cited articles (Aviation Week, Space.com) showed the actual event was
+  from November 19, 2024, two years stale; the synthesis had silently re-dated an old story to
+  match the query's requested date. Extends the standing WebSearch-fabricates-and-conflates-dates
+  pattern specifically to a recurring headline shape (ISS debris-avoidance maneuvers happen
+  periodically, so a vague-dated hit is easy to mistake for today's news); always direct-fetch and
+  check the byline date before drafting this shape of story.
+  A Bloomberg/GovExec/Forbes thread on Democrats-controlled Congress scrutinizing SpaceX's Golden
+  Dome contracts (post-midterm) was investigated but left undrafted: every directly-fetched piece
+  hedged ("could," "likely," "going to have a closer eye") with no stated investigation, vote, or
+  contract action yet, the same forward-looking-political-speculation shape as the 2026-11-03-I/
+  2026-11-04-I precedents. A GF Securities/SemiAnalysis-sourced "SpaceX designs Kessel rack for
+  orbital data centers" rumor (Tom's Hardware, FourWeekMBA, et al.) was left undrafted as an
+  unconfirmed hardware leak ("report claims," unnamed sourcing, ambiguous terrestrial-vs-orbital
+  scope) with no SpaceX confirmation.
+- 2026-11-11-M: `bun scripts/finalize-sweep.ts` merged cleanly on the first attempt ("merged 2
+  new, 0 updated, 0 held"), 1220 items up from 1218. Confirmed via a direct `jq` read of both new
+  items' `snr`/`category`/`impact`/`sources` fields (NASA ESCAPADE powered Earth flyby: SNR 5,
+  official_record base, science/notable; Sierra Space Dream Chaser FAA reentry license: SNR 4,
+  trade base plus `corroboration_2plus`, regulatory/notable) and a `jq empty` parse check on all
+  five touched data files (items, state, source_ledger, sources, candidates); held was untouched
+  (no held entries, no crossfeed facts).
+
