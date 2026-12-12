@@ -3638,3 +3638,38 @@ a newer entry if a lesson changes.
   crossfeedable organization-vitals figure). Signals pass covered 9 of 17 fetchable channels; discovery
   pass ran a 12-query matrix covering the full required coverage. `bun run build` was not attempted,
   per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~6h17m gap, unfiltered full source list (2026-12-11, fourth)
+
+- 2026-12-11-F: `jfoust.bsky.social`'s `getAuthorFeed` resolved correctly to Jeff Foust's own posts this run
+  (two genuinely his, including a Voyager 1 "frame sync" town-hall quote from project manager Suzanne Dodd),
+  not `spacenewsinc.bsky.social`'s as in the 2026-12-07-A/2026-12-08-E quirk two sweeps running; treat the
+  misresolution as intermittent, not a standing handle-mapping fault, and re-check the actual per-post author
+  field each run rather than assuming either outcome.
+- 2026-12-11-G: A bot-shaped account (`marsdailyreport.bsky.social`, mixing stock-ticker posts for space
+  companies with off-topic filler) surfaced the sweep's biggest find, NASA ending the 25-year Mars Odyssey
+  mission, a full sweep before any trade outlet's RSS feed carried it in this run's queue; worth not writing
+  off an automated-looking account's feed on format alone when it's nominally space-adjacent.
+- 2026-12-11-H: NASA's own mission blogs continue to bundle two distinct dateable facts in one post
+  (`nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science`): Odyssey's end-of-mission
+  and Perseverance's unrelated radio recovery. Drafted Odyssey as a new item and folded Perseverance's
+  recovery into the existing Nov. 19 technical-issues item as a no-bump attach from the same URL; one
+  first-party page can be the lead source for a new item and a corroboration attach for a different item in
+  the same draft when it states two separate facts.
+- 2026-12-11-I: A Texas Tribune Boca Chica park-sale update is syndicated near-verbatim by partner stations
+  (WFAA, KXAN, KSAT, KRGV, TPR, San Antonio Current) crediting "The Texas Tribune" by name; none of these
+  count as independent corroboration for an update attach, consistent with the standing wire-rewrite
+  practice, extending it specifically to Tribune's own regional-partner redistribution model.
+- 2026-12-11-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (one `explainer.tagline` at
+  162 chars; a first trim only reached 144, still over, before a second trim to 128 cleared it); merged
+  cleanly on the second submitted attempt ("merged 2 new, 5 updated, 0 held"), 1505 items up from 1503.
+  Confirmed via a direct `jq` read of both new items'
+  `snr`/`category`/`impact` fields (Gaofen-7 02: SNR 4, mainstream base plus aggregator corroboration,
+  launch/noise; Mars Odyssey: SNR 5, first-party base, science/notable) and all five updated items' grown
+  `sources`/`updates` arrays (Starlink/Ukraine: 110 sources/52 updates; Boca Chica: 9/6; Voyager 1: 5/1;
+  Perseverance/Odyssey: 3/1; BEAD: 7/3), the sweep log's one unrelated persistence-bump `snr_movements`
+  entry, and a `jq empty` parse check on all seven touched data files (items, state, held, source_ledger,
+  sources, candidates, registry-candidates); held and registry-candidates were untouched (19 pre-existing
+  held entries, unchanged; neither new item's company, CASC or NASA, had a registry profile with a
+  like-for-like crossfeed metric this run). Signals pass covered 11 of 17 fetchable channels; discovery pass
+  ran an 8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
