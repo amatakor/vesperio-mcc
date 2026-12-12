@@ -3582,3 +3582,39 @@ a newer entry if a lesson changes.
   channels (narrow gap, rotated out legs overlapping this run's own harvester feed fetches and months-stale
   accounts); discovery pass ran a 9-query matrix covering the full required coverage. `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~12h gap, unfiltered full source list (2026-12-12, second)
+
+- 2026-12-12-E: Two of three genuine finds this run came from the signals pass's fetchable legs, not the
+  queue or discoveryPass searches: Vivienne Machi's Aviation Week author page (a fetchable channel the
+  harvester does not cover) surfaced the Dec. 9 Space Force Golden Dome interceptor-test story standalone,
+  and Andrew Parsonson's own bluesky (distinct from his site/substack RSS the harvester already pulls)
+  independently confirmed the Themis delay as a whitelist observer. Worth checking author-page/bluesky legs
+  even in a near-total-junk queue; they found what ~100 queue entries and a 10-query discovery matrix did not.
+- 2026-12-12-F: A WebSearch-surfaced "fresh" techspot.com Starlink/Kinetica-1 200m-near-miss lead, fetched via
+  the `r.jina.ai` proxy (direct WebFetch 403'd), self-dated to December 12, **2025** in its own body text, a
+  full year stale despite ranking as a top hit for a "December 2026" query. Extends the stale-content caution
+  (2026-12-06-F, 2026-12-08-J, 2026-12-09-B, 2026-12-12-B) to a mainstream-shaped tech outlet, not just blogs
+  or content farms, and matches the exact unverifiable claim already discarded in 2026-12-09-C; worth reading
+  the fetched body's own dateline before trusting a query's apparent recency.
+- 2026-12-12-G: africa.com's rewrite of TechAfrica News' Ethiopia ET-RSS2 assembly story explicitly named and
+  linked techafricanews.com as its source twice; digitaleconomymag.com carried the identical facts same-day.
+  Confirms African tech-news sites commonly syndicate one original verbatim rather than reporting
+  independently, so a same-day second hit from a different domain still needs a check for an explicit
+  "per [original outlet]" citation before counting as corroboration.
+- 2026-12-12-H: `WebFetch` on two `news.google.com/rss/articles/...` redirect URLs (British Airways Starlink,
+  Ethiopia ET-RSS2) returned only a bare "Google News" header with no article text or redirect target both
+  times; switching to WebSearch for the same story found the actual publisher pages directly. The documented
+  redirect-then-fetch procedure (prompts/update-items.md) didn't resolve here; WebSearch is the reliable
+  fallback when a Google News redirect URL itself won't render.
+- 2026-12-12-I: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 2 updated,
+  0 held"), 1509 items up from 1506. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact` fields (British Airways Starlink: SNR 2 informal-corroborated, partnership/noise;
+  Ethiopia ET-RSS2: SNR 2 trade with found_none penalty, constellation/notable; Space Force interceptor: SNR 4
+  trade-corroborated, procurement/notable) and both updated items' `updates` arrays (Themis: a `copy`-kind
+  entry resurfacing the confirmed delay; Pad 2 deluge: a `copy`-kind entry resurfacing the Booster 23
+  resolution), plus a `jq empty` parse check on all seven touched data files (items, state, held,
+  source_ledger, sources, candidates, registry-candidates); held was untouched (19 pre-existing entries,
+  unchanged; no new held entries, no crossfeed facts attested on any of the three new items). Signals pass
+  covered 7 of 17 fetchable channels; discovery pass ran a 10-query matrix covering the full required
+  coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
