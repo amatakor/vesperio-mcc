@@ -18804,3 +18804,182 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   five touched data files (items, state, source_ledger, sources, candidates); held was untouched
   (no held entries, no crossfeed facts).
 
+## Narrow re-check, ~7.5h gap, unfiltered full source list (2026-11-12)
+
+- 2026-11-12-A: A near-total-junk 95-candidate queue (SpaceX/Tesla stock-reaction spam, Starship
+  Flight 15 preview pieces, the already-excluded Starbase data-center saga) again yielded real
+  stories mostly outside the queue: a "SpaceX, Rocket Lab blast higher as NASA hands out $10
+  billion in moon base awards" headline traced entirely to the already-published Nov 7 CLPS-2/
+  VADR/PROMISE items (stock-reaction piece on stale news, not a new event); the four genuine finds
+  (MDA/Globalstar on-orbit testing, Skylo/KT SAT, Gilat guidance cut, Kratos/Thaicom-10) all came
+  from Via Satellite/satellitetoday.com trade coverage reachable only via the discovery pass's own
+  WebSearch chase, not the queue entries themselves (satellitetoday pieces don't appear to be
+  harvested into the queue at all; worth checking whether it needs an RSS feed added to
+  sources.json).
+- 2026-11-12-B: For both the MDA/Globalstar and Kratos/Thaicom-10 trade-press finds, chasing the
+  company's own newsroom past the trade writeup upgraded the lead source class: MDA Space's own
+  mda.space/article/... press release (first_party, verified against its registry profile domain)
+  and Kratos' own kratosdefense.com press release both existed and stated the same facts with a
+  named quote, confirming the standing practice of checking for a first-party original behind
+  every trade-press rewrite before accepting trade as the lead. Kratos' own press release still
+  classed `trade`, not `first_party`, because Kratos has no registry organization profile for the
+  anti-spoof domain check to verify against (same non-registered-actor precedent as Caltech/NTT,
+  2026-11-10-R/2026-11-09-A) -- a first-party-shaped page from an unregistered actor is not a
+  first-party source until that actor gets a profile.
+- 2026-11-12-C: Gilat's own SEC Form 6-K (filed same day as the Via Satellite writeup) stated the
+  new 2026 guidance figures directly and classed `official_record` at base tier 5; the prior
+  ($500-520M) guidance figure needed for the "cut" framing came only from the trade writeup, not
+  the filing itself, confirming a single item can mix an official-record lead for the headline fact
+  with a trade source for necessary comparison context, each fact attributed to the source that
+  actually stated it.
+- 2026-11-12-D: Skylo's South Korea/KT SAT distribution deal collided on the company+category
+  dedup heuristic with the unrelated Nov 4 KT SAT/ST Engineering iDirect maritime satcom item
+  (both `partnership`, both touching KT SAT); `dedup_distinct` at the item's top level cleared it,
+  consistent with the standing prolific-actor pre-emption practice (2026-11-10-V, 2026-11-11-C).
+- 2026-11-12-E: An Ars Technica piece on Anduril's night-vision satellite sensor (fetched via the
+  `r.jina.ai/<url>` proxy, since arstechnica.com itself remains unfetchable directly) added a named,
+  on-record quote from VP/GM Adam Thurn describing the exact eclipse-tracking gap the LWIR sensor
+  closes, genuinely new attributable content beyond the Nov 10 "calibrated imagery from all three
+  sensors" update already on the Aug 14 Anduril item; patched into `why_it_matters` as the living-
+  document convention requires (2026-11-10-O) rather than appended as stale duplicate text.
+- 2026-11-12-F: A Pakistani-astronaut-to-fly-on-Shenzhou-24 story (CMSA announcement via Xinhua/AP,
+  Nov 7, first foreign national to visit China's Tiangong station) was held, not drafted or
+  discarded: it is government-to-government human-spaceflight diplomacy with no stated contract or
+  outcome touching a commercial provider, reseller, or prime, so it doesn't fit CLAUDE.md's
+  commercial-angle-gated human-spaceflight scope, and isn't a sovereign EO/connectivity
+  constellation program either (the exception that would otherwise let a sovereign program in). A
+  genuine scope question for Florian, same shape as the Serbia/Artemis Accords and Singapore space
+  agency precedents, not a sourcing-quality hold.
+- 2026-11-12-G: A CalPERS/Bloomberg story confirming its $500M+ Grain Management investment "nearly
+  doubled" following the SpaceX 800MHz spectrum deal (an update angle on the existing Oct 8 Grain
+  item) was left undrafted: Bloomberg and Benzinga both 403'd on direct WebFetch, and the only
+  reachable mirror (a biztoc snippet) couldn't confirm a precise multiple or dollar distribution
+  beyond "$500M" and "nearly doubled," too thin to add confidently as a sourced update fact. A
+  SpaceX/AST SpaceMobile FCC unlicensed-D2D-band comment filing (Broadband Breakfast, named
+  spokespeople quoted) was also left undrafted: filed comments on an August 2026 NPRM with no
+  vote or decision are procedural, below the inclusion bar's "a director acts or briefs today" test
+  even at `noise` tier, distinct from an actual grant/denial.
+- 2026-11-12-H: `bun scripts/finalize-sweep.ts` rejected the first attempt (invalid JSON from a
+  stray brace in the `held[]` entry, and a missing `dedup_distinct` on the Skylo/KT SAT item) and
+  the Kratos source's `first_party` misclassification (above); merged cleanly on the second attempt
+  ("merged 4 new, 1 updated, 1 held"), 1224 items up from 1220. Confirmed via a direct `jq` read of
+  all four new items' `snr`/`category`/`impact` fields (MDA/Globalstar: SNR 5 official-equivalent
+  first-party base; Skylo/KT SAT: SNR 4; Gilat: SNR 5 official_record base; Kratos: SNR 4), the
+  Anduril item's grown `sources` (4, up from 3) and `updates` (2, up from 1) arrays, the held
+  queue's growth to 19 entries, and a `jq empty` parse check on all seven touched data files
+  (items, held, state, source_ledger, sources, candidates, registry-candidates). `bun run build`
+  was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h gap, unfiltered full source list (2026-11-12, second)
+
+- 2026-11-12-I: A TechTimes piece claiming a Nov. 9 SDA Transport Layer launch reached "105 of 126
+  (83%)" did not survive verification: nextspaceflight independently placed the only Nov. 9 Vandenberg
+  Falcon 9 slot as USSF-627 (delayed to Nov. 11, then actually flown Nov. 12), the article itself
+  could not name which contractor built the 21 satellites despite claiming to, and no other outlet
+  (SpaceNews, Defense Daily, Breaking Defense, SDA.mil's own news page) carried a 5th Tranche 1
+  Transport Layer mission; left undrafted as unverifiable/likely-conflated rather than amplify a
+  single uncorroborated outlet's numbers, extending the standing WebSearch-synthesis-conflates-
+  stories caution (2026-11-11-L) to a case caught only by cross-checking a competing confirmed
+  launch's own timeline.
+- 2026-11-12-J: Google News redirect URLs again failed to resolve via WebFetch (bare header, no
+  content); re-finding the publisher's own URL via a second, more specific WebSearch (the exact
+  headline plus outlet name) recovered a clean direct-fetchable URL every time this run, for both
+  the Anadolu Agency USSF-627 piece and the Greek-language ICEYE/HIIF coverage.
+- 2026-11-12-K: An ESA EOGS architecture-study contract to ICEYE and Leonardo read as a fresh
+  Nov. 2026 story via a media-advisory URL, but the underlying contracts were signed Sept. 17, 2026
+  with no stated dollar value; left undrafted per the standing chase-it-only-for-notable/seismic-gaps
+  rule (early-stage study contract, not a production award).
+- 2026-11-12-L: A govinfo.gov Federal Register PDF (FAA's Nov. 10 Starbase PEIS scoping-meeting
+  update, same docket FAA-2026-12808 as the existing Oct. 13 item) read cleanly via the Read tool
+  after WebFetch returned only raw PDF structure, continuing the 2026-11-11-F pattern; the matching
+  federalregister.gov HTML deep link (not the govinfo PDF) was used as the cited source, and that
+  HTML host scored `official_record` without an anti-spoof rejection, same as the Oct. 13 item's
+  existing federalregister.gov source.
+- 2026-11-12-M: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new,
+  1 updated, 0 held"), 1226 items up from 1224. Confirmed via a direct `jq` read of both new items'
+  `snr`/`category`/`impact` fields (USSF-627: SNR 4 noise launch; ICEYE/Greece HIIF investment: SNR 4
+  major financial, 4 sources) and the FAA Starbase item's grown `sources` (4, up from 3) and
+  `updates` (1) arrays; a requested `corroboration_4plus` bump on the FAA update had no visible
+  effect on the trace (already at its non-first-party ceiling of 4 via `corroboration_2plus`),
+  consistent with the 2026-11-10-O capped-modifier precedent. A `jq empty` parse check passed on all
+  seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
+
+## Narrow re-check, ~10.1h gap, unfiltered full source list (2026-11-12, third)
+
+- 2026-11-12-N: An "FCC approves SpaceX's move on Grain's spectrum" (Advanced Television) and
+  several mirror headlines overstated the action: the FCC's own Nov. 10 notice only accepted the
+  transfer application for filing and opened a public comment period (petitions to deny due Dec. 1,
+  oppositions due Dec. 8), confirmed by Total Telecom's more careful framing; patched the existing
+  Grain item's copy to say "accepted for filing," not "approved," rather than repeat the outlet's
+  overclaim.
+- 2026-11-12-O: `payloadspace.com` direct-URL queue entries (Spaceium's $1 OpenPort refueling
+  license, NeuralSat's €2.9M pre-seed, OwlO Cloud's stealth launch) and a European Spaceflight
+  direct entry (MaiaSpace's still-unsigned ESA Launcher Challenge contract, three weeks past ESA's
+  "question of days" promise) were the queue's only non-Google-News, non-Bluesky items in a
+  near-total SpaceX/Tesla-stock-reaction and Starship-preview-spam ~129-candidate queue; all four
+  were genuinely new and none needed a Google News redirect workaround.
+- 2026-11-12-P: `blueorigin.com/news/gs1-3-hotfire-updates` 429'd on every direct fetch attempt
+  (three tries), and no independent trade outlet had written up that specific Nov. 10
+  valve-qualification-complete update (only WebSearch's own synthesis of the unfetched page);
+  left undrafted per the never-cite-an-unfetched-page rule despite it being a genuinely new,
+  dateable fact about the New Glenn/Vulcan BE-4 valve fix. Worth a direct re-fetch next sweep once
+  the rate limit clears.
+- 2026-11-12-Q: A second Zelenskyy Starshield-restriction claim (speed capped to 161 kph again,
+  timed with the Kushner/Witkoff Moscow-Putin talks, "helps Russians kill more Ukrainians") landed
+  on the same living-document item that already carried 91 sources and 40 updates; patched the
+  top-level explainer to the new claim per the standing living-document convention (2026-11-10-O)
+  rather than just logging an `attach`, since the quote was substantially more pointed than the
+  prior BT-delay update it was superseding at the top of the explainer.
+- 2026-11-12-R: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 7 new,
+  2 updated, 0 held"), 1233 items up from 1226. Confirmed via a direct `jq` read of all seven new
+  items' `snr`/`category`/`impact` fields and both updated items' grown `sources` (Grain: 11, up
+  from 9; Starshield: 92, up from 91) and `updates` (Grain: 5, up from 4; Starshield: 41, up from
+  40) arrays, and a `jq empty` parse check on all five touched data files (items, state,
+  source_ledger, sources, candidates); held and registry-candidates were untouched (no held
+  entries; none of the seven new items' companies had a registry profile with a like-for-like
+  crossfeed metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
+
+## Narrow re-check, ~1h23m gap, unfiltered full source list (2026-11-12, fourth)
+
+- 2026-11-12-S: A same-day NASA Moon Base release (the Nov. 7 bundle already feeding three
+  existing items: VADR task orders, CLPS 2, and the PROMISE rover) also named a fourth, distinct
+  task order to SpaceX only, the Cislunar Communications Deployment Demonstration (Starship
+  launching Starlink-based comms satellites to cislunar space in 2028, no stated dollar value),
+  surfaced only via an open-web discovery query five days after the fact; needed `dedup_distinct`
+  against FOUR existing items at once (VADR, CLPS 2, PROMISE rover, plus an unrelated Nov. 4
+  NASA/Viasat/SES/Astranis Ka-band relay item and an unrelated Nov. 6 White House/SpaceX Starlink-
+  donation item, both sharing company+category "procurement" only) before it merged clean.
+  Aviation Week's own coverage of the same NASA release added a genuinely new fact (the satellites
+  are Starlink-based) that NASA's own release never specified, confirming a trade write-up of a
+  primary release can still carry an independent, citable detail worth attaching as corroboration
+  even when the primary source is already at its official_record ceiling.
+- 2026-11-12-T: A Star Vision/Oman Lens $200M+, 20-satellite China-Oman deal (per SCMP, itself
+  unfetchable, picked up only by content-mill mirrors crediting SCMP by name) looked like a
+  genuine new gap but could not be confidently separated from the already-published Nov. 2
+  StarVision Aerospace/Adasat Oman item: both trace to the same Beijing state-visit week, share a
+  near-identical Chinese company name, and one source describes "Oman Lens" as itself an
+  "affiliated entity of STAR.VISION" rather than an arms-length third party. Left undrafted rather
+  than risk either double-counting one deal under two company-name spellings or citing an
+  unfetchable paywalled source's dollar figure through an unverified mirror; worth a dedicated
+  re-check with a working SpaceNews or SCMP fetch (both 429'd/403'd this run) before concluding
+  either way.
+- 2026-11-12-U: A U-Space "€24 million Series A" funding-round hit read as a fresh Nov. 12
+  announcement but several independent mirrors (satellitetoday.com, fundz.net, globalautomobility.com)
+  carry the identical figure with an explicit `2025-11-12` or `2025-11-13` date in their own URLs/
+  bylines, a year-stale story; left undrafted. A second, unrelated U-Space/Tenchijin EO partnership
+  item was already published 2026-09-10, confirming the funding hit was the stale story, not a
+  missed dedup.
+- 2026-11-12-V: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on three
+  unattested same-company-plus-category dedup collisions on the Cislunar-comms item (see -S
+  above); merged cleanly on the second attempt ("merged 3 new, 1 updated, 0 held"), 1236 items up
+  from 1233. Confirmed via a direct `jq` read of all three new items' `snr`/`category`/`impact`
+  fields and the AST SpaceMobile Blacklift item's grown `sources` (5, up from 4) and `updates` (2,
+  up from 1) arrays, plus a `jq empty` parse check on all seven touched data files (items, held,
+  state, source_ledger, sources, candidates, registry-candidates); held and registry-candidates
+  were untouched (no held entries; none of the three new items' companies had a registry profile
+  with a like-for-like crossfeed metric). `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
+
