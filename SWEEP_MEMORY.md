@@ -3568,3 +3568,44 @@ a newer entry if a lesson changes.
   Hanwha Systems/Hanwha Aerospace, and Kazakhstan named no companies). Signals pass covered 10 of 17
   fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage. `bun run
   build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h50m gap, unfiltered full source list (2026-12-13, second)
+
+- 2026-12-13-B: A widely-syndicated "Chinese spacecraft nearly slammed into a Starlink satellite" story
+  (SlashGear, Tom's Hardware, DataCenterDynamics, Eurasian Times, Wonderful Engineering, all with
+  current-looking December 2026 datelines) traced via a direct Gizmodo fetch to its own stated publish
+  date of December 15, **2025**, a full year stale; several of these outlets further conflated it with a
+  separate, genuinely-January-2026 SpaceX statement about lowering ~4,400 Starlink satellites from 550km
+  to 480km (itself prompted by an unrelated Dec. 17, 2025 debris anomaly), producing a multi-site "current"
+  narrative built entirely from two different year-old stories stitched together. Extends the standing
+  current-dated-search-recaps-old-content caution (2026-12-06-F and many peers) to a case where multiple
+  independent-looking outlets all got the same stale conflation wrong, not just one content-mill site;
+  worth fetching the originating article directly (not just a search snippet) whenever a "near miss"
+  or "debris" story's own cited figures (satellite counts, altitudes) match a previously-published item
+  almost exactly.
+- 2026-12-13-C: Confirmed the signals-pass budget-rotation logic again: of 17 fetchable channels, dropped
+  Marcia Smith's and Andrew Parsonson's own-site legs (both duplicate this run's own harvester feed
+  fetches of spacepolicyonline.com and europeanspaceflight.com) plus Caleb Henry/Tim Farrar/Eric Berger's
+  bluesky legs (months-stale per 2026-12-08-E), leaving 12 checked individually; `jfoust.bsky.social`'s
+  `getAuthorFeed` again resolved to `spacenewsinc.bsky.social`'s repost rather than Jeff Foust's own
+  posts, continuing the intermittent pattern first flagged 2026-12-07-A (correct again on 2026-12-11-F and
+  2026-12-12-C, wrong again here).
+- 2026-12-13-D: The sweep's one genuine new item, NASA's Dec. 7 Roman Space Telescope first-images
+  release, was found via the `Signals YouTube: Scott Manley` queue entry (his video pointed at NASA's own
+  first-images page) rather than the discoveryPass or fetchable signals legs; chased and published dated
+  on the actual Dec. 7 release date per the standing chase-a-notable-gap rule despite being 6 days stale
+  relative to the window. Five separate discoveryPass leads that looked fresh on a WebSearch snippet (a
+  Stoke Space SEC-filing funding update, ESA's Rome ministerial vote, the stale Kinetica-1/Starlink
+  near-miss above, a KBR/USGS contract, and an ISRO 30-satellite assembly EOI) were all confirmed stale,
+  not-yet-decided, or already-flagged-stale (2026-12-09-B) once fetched directly, rather than drafted on
+  search-snippet recency alone.
+- 2026-12-13-E: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 1
+  updated, 0 held"). Confirmed via a direct `jq` read of the new Roman Space Telescope item's
+  `snr`/`snr_trace`/`category`/`impact` fields (SNR 5, first_party base from NASA's own page, no
+  modifiers) and the Starship Florida item's patched headline and grown `sources` (6, up from 4) and
+  `updates` (1) arrays, plus a `jq empty` parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates); held and registry-candidates were untouched
+  (no held entries; the Roman Space Telescope item named no registry-metric fact, correctly noted rather
+  than left silent). Signals pass covered 12 of 17 fetchable channels; discovery pass ran an 8-query
+  matrix covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
