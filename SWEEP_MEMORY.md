@@ -3533,3 +3533,38 @@ a newer entry if a lesson changes.
   Space/Astroscale, had a registry profile with a like-for-like crossfeed metric this run). Signals pass
   covered 10 of 17 fetchable channels; discovery pass ran a 10-query matrix covering the full required
   coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~12h gap, unfiltered full source list (2026-12-13, second)
+
+- 2026-12-13-F: A 92-candidate post-junk queue (Tesla/SpaceX merger-termination stock chatter dominating
+  "Google News: launch", a wall of bot-shaped Bluesky "spacex launch" accounts, repetitive Starship
+  booster-transit photo spam, a cluster of near-identical ISRO free-online-training press items) yielded
+  nothing of its own. Both genuine new items came from legs outside the queue: Jeff Foust's and Andrew
+  Jones's bluesky feeds both independently surfaced the same SpaceNews repost of Kazakhstan's Artemis
+  Accords signing (confirmed first-party via NASA's own release), and a discovery-pass EO-contract query
+  surfaced Hanwha Systems' K-DEX 2026 unveiling of a self-funded 64-satellite SAR constellation and orbital
+  AI data center, dated to the Dec. 7 Korea Times/Seoul Economic Daily report rather than today.
+- 2026-12-13-G: A WebFetch summarization of spaceflightnow.com's "rolls off at Kennedy" live-coverage page
+  hallucinated wrong weekday-to-date mappings (claimed arrival "Saturday, Dec. 14" and rolloff "Sunday,
+  Dec. 15" when today is Dec. 13); the harvester's own `raw_excerpt` for the same URL, read directly, gave
+  the correct and internally consistent dates (arrived Saturday Dec. 12, rolling off Sunday Dec. 13),
+  matching the already-published item's Dec. 12 Port Canaveral arrival. Extends the standing practice of
+  trusting `raw_excerpt`/direct fetch over a WebFetch summary specifically to date arithmetic, not just
+  quoted figures.
+- 2026-12-13-H: A Guardian piece on PEER's NEPA petition against the Starmind FCC grant (new critic/legal
+  angle, attorney Isabella Dietz quoted across several secondary aggregators) could not be verified against
+  a directly fetched primary or mainstream page: theguardian.com is an unfetchable domain for this tool,
+  and every alternate outlet found (qz.com, newsy-today.com, executivegov.com) 403'd on direct WebFetch.
+  Left undrafted rather than attach a quote sourced only from WebSearch snippets; the existing Starmind item
+  already carries eight prior critic-voice updates, so the marginal loss is small.
+- 2026-12-13-I: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 2
+  updated, 0 held"), 1516 items up from 1514. Confirmed via a direct `jq` read of both new items'
+  `snr`/`snr_trace`/`category`/`impact` fields (Kazakhstan/Artemis Accords: SNR 5 first-party NASA;
+  Hanwha K-DEX: SNR 4, mainstream base plus `corroboration_2plus` from 3 distinct sources) and both updated
+  items' last `updates` entries (Booster 24 Gigabay rollout; Ship 43 Flight 16 static-fire progress), plus a
+  `jq empty` parse check on all seven touched data files (items, held, state, source_ledger, sources,
+  candidates, registry-candidates); held (19 entries, unchanged) and registry-candidates (3 entries,
+  unchanged) were both untouched (neither new item attested a crossfeed fact: no registry profile for
+  Hanwha Systems/Hanwha Aerospace, and Kazakhstan named no companies). Signals pass covered 10 of 17
+  fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage. `bun run
+  build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
