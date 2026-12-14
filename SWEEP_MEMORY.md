@@ -3448,3 +3448,39 @@ a newer entry if a lesson changes.
   2026" is a calendar-year count, not the registry's all-time `flights_total`). Signals pass covered 12 of
   17 fetchable channels; discovery pass ran a 9-query matrix covering the full required coverage. `bun run
   build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~12h gap, unfiltered full source list (2026-12-14, second)
+
+- 2026-12-14-D: `finalize-sweep.ts`'s `host === base || host.endsWith("." + base)` anti-spoof rule means a
+  subdomain of a registry-recorded website passes as `first_party` as long as it shares the registered
+  APEX domain (www-prefix stripped): `investors.planet.com` matched Planet Labs' recorded
+  `https://www.planet.com` (apex `planet.com`) and cleared as first-party on the first attempt, unlike the
+  JAXA `global.jaxa.jp`/`www.jaxa.jp` case (2026-11-20-H) where neither host is a subdomain of the other.
+  Worth checking whether a press-release subdomain shares the registry's apex domain before defaulting to
+  `trade` on the no-registry-host/domain-mismatch precedents; it can still be a clean first-party hit.
+- 2026-12-14-E: A near-total-junk queue (SpaceX/Tesla merger-termination stock chatter, Trump Account
+  SpaceX-share-donation coverage, out of scope per the standing personal-philanthropy precedent) still
+  yielded eight genuinely new items, split evenly between trade-press queue entries (Via Satellite's EMSA/
+  Airbus/EUSI and AST SpaceMobile/AT&T pieces, European Spaceflight's IRIS2/Arianespace piece) and
+  open-web discovery past thin queue headlines (the EU's 22nd Russia sanctions package naming Bureau 1440/
+  Rassvet, Rocket Lab's $591M Viasat/Equatys bus order, ICEYE's own Tactical Access release, Planet's own
+  Brazilian Federal Police renewal). The Rocket Lab/BlackSky Gen-3 #6 "confidential customer" launch
+  resolved cleanly via Launch Library's own mission title ("Insight In Shining Armor (BlackSky Gen-3 6)"),
+  the same aggregator-confirms-an-unannounced-payload pattern as prior Rocket Lab/BlackSky launches.
+- 2026-12-14-F: The gate's coarse same-company+category+7-day dedup heuristic fired on company Rocket Lab
+  (vs. the Dec 8 NASA/Impulse Space contract), company Viasat (vs. the Dec 8 Viasat/Australia SGS-E
+  contract) for the Equatys item, and company Planet Labs (vs. the Dec 10 Europe defense deal) for the
+  Brazil item; all three cleared with `dedup_distinct` on the first submit after a pre-draft `jq` scan of
+  the trailing week by company+category, consistent with the standing prolific-actor pre-emption practice.
+- 2026-12-14-G: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on one tagline at 141
+  chars (one over the limit); merged cleanly on the second attempt ("merged 8 new, 3 updated, 0 held"),
+  1526 items up from 1518. Confirmed via a direct `jq` read of all eight new items' `snr`/`category`/
+  `impact` fields (ICEYE and Planet/Brazil both SNR 5 first-party ceiling; the rest SNR 4 off
+  `corroboration_2plus` or a `wire_pr` base) and all three updated items' grown `sources`/`updates` arrays
+  (Rocket Lab/Iridium: 9 sources/5 updates; Boca Chica: 11 sources/7 updates; NASA/Italy: 5 sources/1
+  update), plus a `jq empty` parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates); held was untouched (no held entries; none of
+  the eight new items' companies had a registry profile with a like-for-like crossfeed metric this run).
+  Signals pass covered 10 of 17 fetchable channels; discovery pass ran a 12-query matrix well beyond the
+  8-query matrix requirement. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
