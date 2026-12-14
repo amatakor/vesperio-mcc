@@ -122,15 +122,15 @@
     "tier": "canonical"
   },
   "flights_total": {
-    "value": 100,
+    "value": 102,
     "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/26/",
-    "as_of": "2026-11-16",
+    "as_of": "2026-12-14",
     "snr": 4,
     "snr_trace": {
       "base": {
         "tier": 4,
         "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/26/",
-        "reason": "established aggregator, single reference (launcher config record's total_launch_count field now reads 100, weekly registry maintenance 2026-11-16); independently matches the Launch Library launch record for \"The Mountain God Rises\" (iQPS Launch 10), the crossfeed candidate proposed for this field (2026-11-14-rocket-lab-electron-100th-launch:electron.flights_total), which itself stated the 100th cumulative launch"
+        "reason": "established aggregator, single reference (launcher config record's total_launch_count field now reads 102, weekly registry maintenance 2026-12-14); confirms and exceeds crossfeed candidate 2026-11-27-rocket-lab-synspective-strix-14:electron.flights_total (value 101, stocktitan reprint of Rocket Lab's own release, tier 3), landed here at the stronger aggregator figure reflecting two further flights since (StriX Launch 14 on 2026-11-27 and BlackSky Gen-3 6 on 2026-12-14, both Launch Successful per Launch Library)"
       },
       "modifiers": [],
       "final": 4,
@@ -139,15 +139,15 @@
     "tier": "canonical"
   },
   "flights_successful": {
-    "value": 96,
+    "value": 98,
     "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/26/",
-    "as_of": "2026-11-16",
+    "as_of": "2026-12-14",
     "snr": 4,
     "snr_trace": {
       "base": {
         "tier": 4,
         "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/26/",
-        "reason": "established aggregator, single reference (weekly registry maintenance 2026-11-16; successful_launches 96 direct from the launcher config record, consistent with the 100th launch, \"The Mountain God Rises,\" succeeding per Launch Library)"
+        "reason": "established aggregator, single reference (weekly registry maintenance 2026-12-14; successful_launches 98 direct from the launcher config record, consistent with both flights since the last pass, StriX Launch 14 (2026-11-27) and BlackSky Gen-3 6 (2026-12-14), succeeding per Launch Library's previous-launches record). Crossfeed candidate 2026-11-27-rocket-lab-synspective-strix-14:electron.flights_successful (value 101) was rejected, not landed: its source states a 100% mission-success rate scoped to \"Synspective\"-dedicated missions only (\"Maintaining a 100% mission success rate for Synspective, Rocket Lab has been the sole launch provider for all 14 StriX satellites to date\"), not a cumulative all-time Electron figure; applying it would silently erase the vehicle's 4 documented launch failures, so this is not the same metric despite the candidate's same_metric flag"
       },
       "modifiers": [],
       "final": 4,
@@ -156,15 +156,15 @@
     "tier": "canonical"
   },
   "last_flight_date": {
-    "value": "2026-11-14",
-    "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/?search=Electron&limit=5&mode=normal",
-    "as_of": "2026-11-16",
+    "value": "2026-12-14",
+    "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/?search=Electron&limit=3&ordering=-net&mode=normal",
+    "as_of": "2026-12-14",
     "snr": 4,
     "snr_trace": {
       "base": {
         "tier": 4,
-        "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/?search=Electron&limit=5&mode=normal",
-        "reason": "established aggregator, single reference (weekly registry maintenance 2026-11-16; \"The Mountain God Rises (iQPS Launch 10)\", net 2026-11-14, Launch Successful, the 100th cumulative Electron flight)"
+        "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/?search=Electron&limit=3&ordering=-net&mode=normal",
+        "reason": "established aggregator, single reference (weekly registry maintenance 2026-12-14; \"Insight In Shining Armor (BlackSky Gen-3 6)\", net 2026-12-14, Launch Successful, the 102nd cumulative Electron flight)"
       },
       "modifiers": [],
       "final": 4,
@@ -173,21 +173,9 @@
     "tier": "canonical"
   },
   "next_flight_date": {
-    "value": "2026-11-27",
-    "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100",
-    "as_of": "2026-11-23",
-    "snr": 4,
-    "snr_trace": {
-      "base": {
-        "tier": 4,
-        "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100",
-        "reason": "Launch Library 2 record, deterministic weekly enrichment (null-fill only)"
-      },
-      "modifiers": [],
-      "final": 4,
-      "scorer_version": 1
-    },
-    "tier": "canonical"
+    "value": null,
+    "source": null,
+    "as_of": "2026-12-14"
   },
   "status": {
     "value": "active",
@@ -223,7 +211,7 @@
     },
     "tier": "canonical"
   },
-  "notes": "Launch Library records Electron as not reusable; Rocket Lab booster recovery efforts are not reflected in that flag. Weekly maintenance 2026-09-21: flights_total refreshed to 96 via the Launch Library launcher config's total_launch_count field, an aggregator upgrade over the prior provisional press-wire figure and consistent with a same-day crossfeed flag_refresh candidate sourced from Rocket Lab's own mission-success release (\"96th Electron flight\"); flights_successful, last_flight_date, and next_flight_date refreshed from the same Launch Library pass. Weekly maintenance 2026-11-05: crossfeed candidate 2026-11-02-rocket-lab-iqps-10th-launch (flights_total=99, StockTitan/GlobeNewswire reprint of Rocket Lab's own release) landed; flights_total/flights_successful refreshed to 99/95 citing the Launch Library launcher config record, which independently confirms the same figure at an equal or stronger aggregator tier. Weekly maintenance 2026-11-16: crossfeed candidate 2026-11-14-rocket-lab-electron-100th-launch:electron.flights_total (value 100) landed; flights_total/flights_successful refreshed to 100/96 and last_flight_date to 2026-11-14 citing the Launch Library launcher config record and previous-launches endpoint, both confirming \"The Mountain God Rises (iQPS Launch 10)\" as the 100th cumulative Electron flight, successful. next_flight_date nulled: the prior value (2026-09-26) has since flown; the upcoming manifest now lists only month/quarter-level NETs (StriX Launch 14, BlackSky Gen-3 6/7, iQPS Launch 11, LOXSAT 1), no source states a specific next-flight date this run.",
+  "notes": "Launch Library records Electron as not reusable; Rocket Lab booster recovery efforts are not reflected in that flag. Weekly maintenance 2026-09-21: flights_total refreshed to 96 via the Launch Library launcher config's total_launch_count field, an aggregator upgrade over the prior provisional press-wire figure and consistent with a same-day crossfeed flag_refresh candidate sourced from Rocket Lab's own mission-success release (\"96th Electron flight\"); flights_successful, last_flight_date, and next_flight_date refreshed from the same Launch Library pass. Weekly maintenance 2026-11-05: crossfeed candidate 2026-11-02-rocket-lab-iqps-10th-launch (flights_total=99, StockTitan/GlobeNewswire reprint of Rocket Lab's own release) landed; flights_total/flights_successful refreshed to 99/95 citing the Launch Library launcher config record, which independently confirms the same figure at an equal or stronger aggregator tier. Weekly maintenance 2026-11-16: crossfeed candidate 2026-11-14-rocket-lab-electron-100th-launch:electron.flights_total (value 100) landed; flights_total/flights_successful refreshed to 100/96 and last_flight_date to 2026-11-14 citing the Launch Library launcher config record and previous-launches endpoint, both confirming \"The Mountain God Rises (iQPS Launch 10)\" as the 100th cumulative Electron flight, successful. next_flight_date nulled: the prior value (2026-09-26) has since flown; the upcoming manifest now lists only month/quarter-level NETs (StriX Launch 14, BlackSky Gen-3 6/7, iQPS Launch 11, LOXSAT 1), no source states a specific next-flight date this run. Weekly maintenance 2026-12-14: flights_total/flights_successful refreshed to 102/98 via the Launch Library launcher config record, two flights ahead of the last pass (StriX Launch 14, 2026-11-27; BlackSky Gen-3 6, 2026-12-14; both successful per Launch Library), and last_flight_date refreshed to 2026-12-14 citing the previous-launches endpoint. Crossfeed candidate 2026-11-27-rocket-lab-synspective-strix-14:electron.flights_successful (proposing 101, i.e. a 100% all-time record) was rejected: its stocktitan source states the 100% mission-success figure specifically for Synspective-dedicated missions, not cumulative Electron history, which still carries 4 documented failures; the companion flights_total candidate (101) was superseded by Launch Library's own newer, higher-tier count (102) rather than landed at the press-wire figure. next_flight_date renulled: the prior value (2026-11-27) has since flown; the only Electron-branded upcoming entry with any end-of-month precision (iQPS Launch 11, NET 2026-12-31) carries the same year/day-only placeholder precision flagged in the prior pass, not a stated specific date.",
   "height_m": {
     "value": 18,
     "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/?limit=100&mode=detailed&offset=100",
