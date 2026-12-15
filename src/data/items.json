@@ -111659,19 +111659,46 @@
       "source_url": "https://www.basenor.com/blogs/news/spacex-pad-2-deluge-system-hits-anomaly-in-first-apex-test-since-flight-15",
       "secondary_urls": [
         "https://www.basenor.com/blogs/news/spacex-moves-booster-23-into-position-for-flight-16-static-fire",
-        "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
+        "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+        "https://bsky.app/profile/spacepolicyonline.bsky.social/post/3n4nnwwiruc7v",
+        "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/",
+        "https://x.com/SpaceX/status/2132551060375933140"
       ],
       "kind": "event",
-      "snr": 1,
+      "snr": 4,
       "snr_trace": {
         "base": {
           "tier": 1,
           "source": "https://www.basenor.com/blogs/news/spacex-pad-2-deluge-system-hits-anomaly-in-first-apex-test-since-flight-15",
           "reason": "base tier 1 from lead source class \"informal\" (BASENOR)"
         },
-        "modifiers": [],
-        "final": 1,
-        "scorer_version": 2
+        "modifiers": [
+          {
+            "type": "corroboration_2plus",
+            "delta": 1,
+            "reason": "5 distinct sources (>=2)"
+          },
+          {
+            "type": "corroboration_4plus",
+            "delta": 1,
+            "reason": "5 distinct sources (>=4)"
+          },
+          {
+            "type": "whitelist_floor",
+            "delta": 1,
+            "reason": "whitelist floor: whitelisted observer (4)"
+          }
+        ],
+        "final": 4,
+        "scorer_version": 2,
+        "history": [
+          {
+            "date": "2026-12-15",
+            "from": 1,
+            "to": 4,
+            "reason": "SpacePolicyOnline reports SpaceX's own website now targets Dec. 20 for Flight 16's first attempt to catch both the Super Heavy booster and the Starship upper stage on the same flight, carrying 24 Starlink V3 satellites."
+          }
+        ]
       },
       "sources": [
         {
@@ -111693,6 +111720,27 @@
           "outlet": "NASASpaceflight",
           "class": "trade",
           "added": "2026-12-13",
+          "via": "corroboration"
+        },
+        {
+          "url": "https://bsky.app/profile/spacepolicyonline.bsky.social/post/3n4nnwwiruc7v",
+          "outlet": "SpacePolicyOnline (Marcia Smith)",
+          "class": "whitelist",
+          "added": "2026-12-15",
+          "via": "corroboration"
+        },
+        {
+          "url": "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/",
+          "outlet": "Starlust",
+          "class": "informal",
+          "added": "2026-12-15",
+          "via": "corroboration"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2132551060375933140",
+          "outlet": "SpaceX (X)",
+          "class": "informal",
+          "added": "2026-12-15",
           "via": "corroboration"
         }
       ],
@@ -111720,6 +111768,15 @@
           "date": "2026-12-13",
           "kind": "copy",
           "note": "Ship 43 completed its static fire tests Dec. 4-5 and is being prepped with Starlink V3 satellites before stacking on Booster 23 for the Flight 16 attempt, per NASASpaceflight."
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "score",
+          "note": "SpacePolicyOnline reports SpaceX's own website now targets Dec. 20 for Flight 16's first attempt to catch both the Super Heavy booster and the Starship upper stage on the same flight, carrying 24 Starlink V3 satellites.",
+          "score": {
+            "from": 1,
+            "to": 4
+          }
         }
       ]
     },
@@ -116780,6 +116837,192 @@
         }
       ],
       "image": null
+    },
+    {
+      "id": "2026-12-04-x-bow-launch-systems-190m-raise",
+      "date": "2026-12-04",
+      "headline": "X-Bow Launch Systems raises $190.6 million in new funding",
+      "explainer": {
+        "tagline": "X-Bow Launch Systems sold $190.6 million of a $340.6 million securities offering, per its SEC Form D filing.",
+        "what_happened": "X-Bow Launch Systems Inc. filed a Form D with the SEC on Dec. 4 reporting it had sold $190.6 million of a $340.6 million exempt securities offering to 42 investors, with the first sale dated Nov. 20. Morgan Stanley and William Blair are the placement agents. The filing does not state an intended use of proceeds.",
+        "why_it_matters": "The disclosed amount already exceeds X-Bow's previously reported largest round, a $105 million Series B led by Lockheed Martin in May 2025, per Starlust, making this the solid-rocket-motor and small-launch-vehicle maker's biggest raise to date even before the rest of the $340.6 million offering is sold."
+      },
+      "tags": [
+        "launch",
+        "smallsat-launch",
+        "funding"
+      ],
+      "category": "financial",
+      "impact": "major",
+      "companies": [
+        "X-Bow Launch Systems"
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1926742/000192674226000001/xslFormDX01/primary_doc.xml",
+      "secondary_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1926742/000192674226000001/0001926742-26-000001-index.htm",
+        "https://starlust.org/lockheed-martin-backs-x-bow-systems-with-35-million-in-105-million-funding-round/"
+      ],
+      "kind": "event",
+      "snr": 5,
+      "snr_trace": {
+        "base": {
+          "tier": 5,
+          "source": "https://www.sec.gov/Archives/edgar/data/1926742/000192674226000001/xslFormDX01/primary_doc.xml",
+          "reason": "base tier 5 from lead source class \"official_record\" (SEC EDGAR (Form D))"
+        },
+        "modifiers": [],
+        "final": 5,
+        "scorer_version": 2
+      },
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1926742/000192674226000001/xslFormDX01/primary_doc.xml",
+          "outlet": "SEC EDGAR (Form D)",
+          "class": "official_record",
+          "added": "2026-12-15",
+          "via": "initial"
+        },
+        {
+          "url": "https://starlust.org/lockheed-martin-backs-x-bow-systems-with-35-million-in-105-million-funding-round/",
+          "outlet": "Starlust",
+          "class": "informal",
+          "added": "2026-12-15",
+          "via": "corroboration"
+        }
+      ],
+      "publishDate": "2026-12-15T05:29:27.272Z",
+      "image": {
+        "src": "/img/items/2026-12-04-x-bow-launch-systems-190m-raise.webp",
+        "credit": "Image: starlust.org",
+        "origin_url": "https://starlust.org/lockheed-martin-backs-x-bow-systems-with-35-million-in-105-million-funding-round/",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "id": "2026-12-14-one-stop-systems-acquires-novi-space",
+      "date": "2026-12-14",
+      "headline": "One Stop Systems acquires Novi Space for $32 million",
+      "explainer": {
+        "tagline": "One Stop Systems bought space-computing startup Novi Space for about $32 million in cash and stock.",
+        "what_happened": "One Stop Systems signed an Agreement and Plan of Merger to acquire Novi Space on Dec. 14, paying about $32.0 million, split between $19.0 million in cash and $13.0 million in roughly 2.6 million OSS shares, per OSS's own SEC 8-K filing. The deal carries up to $18.0 million more in earnout payments tied to fiscal 2027-2029 performance. Novi Space builds radiation-tolerant onboard computers and integrated satellite mission systems, becoming a wholly owned OSS subsidiary.",
+        "why_it_matters": "OSS called the deal part of a strategy to build toward larger, multi-year programs in specialized markets with high barriers to entry, per its filing. Combining Novi's space-qualified computing hardware with OSS's edge-computing architectures gives OSS a direct foothold in onboard satellite data processing, a segment EO and defense customers are increasingly specifying for autonomous, data-intensive missions."
+      },
+      "tags": [
+        "m-and-a"
+      ],
+      "category": "financial",
+      "impact": "notable",
+      "companies": [
+        "One Stop Systems",
+        "Novi Space"
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-ex99_1.htm",
+      "secondary_urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-20261214.htm"
+      ],
+      "kind": "event",
+      "snr": 5,
+      "snr_trace": {
+        "base": {
+          "tier": 5,
+          "source": "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-ex99_1.htm",
+          "reason": "base tier 5 from lead source class \"official_record\" (One Stop Systems (SEC 8-K exhibit press release))"
+        },
+        "modifiers": [],
+        "final": 5,
+        "scorer_version": 2
+      },
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-ex99_1.htm",
+          "outlet": "One Stop Systems (SEC 8-K exhibit press release)",
+          "class": "official_record",
+          "added": "2026-12-15",
+          "via": "initial"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-20261214.htm",
+          "outlet": "One Stop Systems (SEC 8-K)",
+          "class": "official_record",
+          "added": "2026-12-15",
+          "via": "corroboration"
+        }
+      ],
+      "publishDate": "2026-12-15T05:29:27.272Z",
+      "image": {
+        "src": "/img/items/2026-12-14-one-stop-systems-acquires-novi-space.webp",
+        "credit": "Image: sec.gov",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-ex99_1.htm",
+        "width": 1200,
+        "height": 403
+      }
+    },
+    {
+      "id": "2026-12-14-satnet-guowang-group-31-launch",
+      "date": "2026-12-14",
+      "headline": "China SatNet launches 31st Guowang satellite group from Hainan",
+      "explainer": {
+        "tagline": "China's Long March 12 placed Guowang's 31st satellite-internet batch into orbit from Hainan, per Xinhua.",
+        "what_happened": "A Long March 12 rocket lifted off from the Hainan Commercial Aerospace Launch Site at 15:25 Beijing time on Dec. 14, placing the 31st group of SatNet's Guowang low-Earth-orbit broadband satellites into their planned orbits, per Xinhua and confirmed as a launch success on Launch Library. State media said it was the Long March 12's 11th flight and the 686th Long March launch overall. Neither source stated how many satellites were aboard this particular batch.",
+        "why_it_matters": "The launch keeps Guowang's state-backed megaconstellation on its roughly monthly cadence as China builds out broadband capacity to compete with Starlink and other commercial networks; each group adds to the capacity SatNet can eventually offer government and commercial customers once service begins."
+      },
+      "tags": [
+        "launch",
+        "connectivity",
+        "china"
+      ],
+      "category": "launch",
+      "impact": "noise",
+      "companies": [
+        "China SatNet"
+      ],
+      "source_url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+      "secondary_urls": [
+        "https://www.news.cn/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html"
+      ],
+      "kind": "event",
+      "snr": 4,
+      "snr_trace": {
+        "base": {
+          "tier": 4,
+          "source": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+          "reason": "base tier 4 from lead source class \"aggregator\" (Launch Library 2 (TheSpaceDevs))"
+        },
+        "modifiers": [],
+        "final": 4,
+        "scorer_version": 2
+      },
+      "sources": [
+        {
+          "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+          "outlet": "Launch Library 2 (TheSpaceDevs)",
+          "class": "aggregator",
+          "added": "2026-12-15",
+          "via": "initial"
+        },
+        {
+          "url": "https://www.news.cn/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html",
+          "outlet": "Xinhua",
+          "class": "mainstream",
+          "added": "2026-12-15",
+          "via": "corroboration"
+        }
+      ],
+      "publishDate": "2026-12-15T05:29:27.272Z",
+      "entities": [
+        {
+          "name": "China SatNet",
+          "ref": "organizations/china-satnet"
+        }
+      ],
+      "image": {
+        "src": "/img/items/2026-12-14-satnet-guowang-group-31-launch.webp",
+        "credit": "Image: news.cn",
+        "origin_url": "https://www.news.cn/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html",
+        "width": 1010,
+        "height": 602
+      }
     }
   ]
 }

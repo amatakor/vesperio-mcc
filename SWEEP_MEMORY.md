@@ -3372,3 +3372,48 @@ a newer entry if a lesson changes.
   attesting rather than after a rejection). Signals pass covered 12 of 17 fetchable channels; discovery
   pass ran a 7-query matrix covering the full required coverage. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~2h14m gap, unfiltered full source list (2026-12-15, second)
+
+- 2026-12-15-E: An 18-candidate near-total-junk queue (SpaceX stock-reaction/Goldman-Sachs-upside pieces, a
+  Trump-Account stock-gift story, a Grok/xAI child-sexual-abuse-image MDL consolidation against "SpaceX
+  Super Intelligence Corp" correctly left out as a terrestrial-AI legal matter rather than a space-business
+  event, and several bot-shaped Bluesky posts) yielded nothing of its own; every lead traced to an
+  already-published item (the Nov. 25 Starmind 1M-satellite FCC authorization, the Nov. 6 AST
+  SpaceMobile/Firefly Blacklift deal, the standing Boca Chica park-sale saga) once chased past the headline.
+  `www.spacex.com/launches/starship-flight-16/` still renders as a bare "SpaceX" JS shell on direct WebFetch,
+  continuing the standing 2026-07-05-I dead pattern for spacex.com.
+- 2026-12-15-F: SpacePolicyOnline's bluesky post citing "per its website" that SpaceX now targets Dec. 20 for
+  Flight 16 (first double-catch attempt, 24 Starlink V3 satellites) gave a clean path to a `whitelist`/
+  `observer` floor on the standing Pad 2 deluge item (SNR 1 to 4) without ever needing x.com or spacex.com
+  to pass anti-spoof directly: Marcia Smith (signals.json whitelist "yes", verified_active bluesky) reporting
+  a third party's on-the-record statement earns the observer floor on her own channel's URL, sidestepping
+  the fact that x.com's host never matches a registry website and spacex.com itself won't render. A `rescore`
+  that adds a whitelist-floor source must restate the item's FULL prior source list (not just the new
+  attachments) since `rescore.sources` wholesale replaces `merged.sources`; built the list from the item's
+  existing 3 sources plus 3 new ones (the whitelist bluesky post, Starlust, and the @SpaceX X post via the
+  `cdn.syndication.twimg.com` endpoint, the latter two landing as plain `informal`) rather than only the new
+  attachments.
+- 2026-12-15-G: The open-web discovery pass (8-query full matrix) surfaced three genuine misses the queue
+  never carried: X-Bow Launch Systems' $190.6 million (of a $340.6 million offering) SEC Form D, filed Dec.
+  4 with a Nov. 20 first-sale date (chased and dated to the actual filing date per the standing
+  predates-window rule, since a nine-figure raise clears the `major` bar); One Stop Systems' $32 million
+  acquisition of Novi Space (SEC 8-K exhibit as lead, informal/mainstream secondary fetches both
+  403'd/timed-out, landing an honest `crawl: "found_none"` at no penalty since the lead is official_record);
+  and China's 31st Guowang/SatNet batch launch (Long March 12, Dec. 14, Xinhua plus Launch Library,
+  routine-cadence `noise` per the standing never-discard-megaconstellation-cadence rule). All other
+  discovery hits (Blue Origin's $10B round, Stoke Space, Kepler, KMI Space, Meridian/ESA, Planet/EU,
+  Satellogic, MaiaSpace, the SpaceX/Tesla merger collapse, Rocket Lab's Dec. 14 "Insight In Shining Armor"
+  Electron mission) all traced to already-published items on a direct `items.json` grep before drafting.
+- 2026-12-15-H: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 1
+  updated, 0 held"), 1533 items up from 1530. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact` fields (X-Bow: SNR 5 official_record ceiling, financial/major; One Stop
+  Systems/Novi Space: SNR 5 official_record ceiling, financial/notable; SatNet Group 31: SNR 4, aggregator
+  base plus `corroboration_2plus`, launch/noise) and the Pad 2 item's rescore (SNR 1 to 4, 6 sources, 3
+  updates), the sweep log's two same-domain `corroboration_collapses` entries (OSS's own two SEC exhibit
+  pages; BASENOR's two blog posts), and a `jq empty` parse check on all seven touched data files (items,
+  held, state, source_ledger, sources, candidates, registry-candidates); held was untouched (no held
+  entries; none of the four touched items' companies had a registry profile with a like-for-like crossfeed
+  metric, correctly noted rather than left silent for the Guowang item despite its registry entity existing).
+  Signals pass covered 15 of 17 fetchable channels; discovery pass ran an 8-query matrix covering the full
+  required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.

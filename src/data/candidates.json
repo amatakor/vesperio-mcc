@@ -1,7 +1,7 @@
 {
   "$comment": "HARVEST queue for the news sweep (not the registry crossfeed queue, which is src/data/registry-candidates.json). Machine-written by scripts/harvest.ts (deterministic, pre-agent). The sweep agent reads this queue first; raw_excerpt is verbatim feed text and is the only legal basis for quoted numbers besides a direct fetch of the source page. mode: deep = escalated sweep after consecutive zero-add runs; see prompts/update-items.md.",
-  "generated_at": "2026-12-15T02:47:23.535Z",
-  "window_start": "2026-12-12T17:30:00.421Z",
+  "generated_at": "2026-12-15T05:16:16.818Z",
+  "window_start": "2026-12-13T03:03:07.360Z",
   "mode": "normal",
   "health": [
     {
@@ -15,10 +15,10 @@
     {
       "source_name": "BlackSky IR",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-02T12:00:00.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Vantor (ex-Maxar Intelligence)",
@@ -54,11 +54,11 @@
     },
     {
       "source_name": "JAXA / MHI",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 20,
-      "newest_entry": "2026-12-14T08:30:00.000Z",
-      "detail": "20 entries"
+      "ok": false,
+      "http_status": 403,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 403"
     },
     {
       "source_name": "Launch Library 2 (TheSpaceDevs)",
@@ -102,11 +102,11 @@
     },
     {
       "source_name": "SEC EDGAR 8-K feed: PL",
-      "ok": false,
-      "http_status": null,
-      "entry_count": 0,
-      "newest_entry": null,
-      "detail": "timeout"
+      "ok": true,
+      "http_status": 200,
+      "entry_count": 40,
+      "newest_entry": "2026-12-10T21:05:17.000Z",
+      "detail": "40 entries"
     },
     {
       "source_name": "SEC EDGAR 8-K feed: BKSY",
@@ -215,18 +215,18 @@
     {
       "source_name": "SpaceNews",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 11,
-      "newest_entry": "2026-12-12T01:10:18.000Z",
-      "detail": "11 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Payload",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 13,
-      "newest_entry": "2026-12-15T01:10:44.000Z",
-      "detail": "13 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "European Spaceflight",
@@ -263,10 +263,10 @@
     {
       "source_name": "SpacePolicyOnline",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-14T23:41:13.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Space.com",
@@ -329,7 +329,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-15T01:45:03.000Z",
+      "newest_entry": "2026-12-15T04:20:00.000Z",
       "detail": "100 entries"
     },
     {
@@ -361,7 +361,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-15T00:30:50.000Z",
+      "newest_entry": "2026-12-15T02:16:00.000Z",
       "detail": "100 entries"
     },
     {
@@ -369,7 +369,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 42,
-      "newest_entry": "2026-12-14T19:30:30.000Z",
+      "newest_entry": "2026-12-15T04:14:31.000Z",
       "detail": "42 entries"
     },
     {
@@ -385,7 +385,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 25,
-      "newest_entry": "2026-12-15T02:40:44.156Z",
+      "newest_entry": "2026-12-15T04:40:04.649Z",
       "detail": "25 entries"
     },
     {
@@ -393,16 +393,16 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 25,
-      "newest_entry": "2026-12-14T16:15:37.552Z",
+      "newest_entry": "2026-12-15T04:15:32.348Z",
       "detail": "25 entries"
     },
     {
       "source_name": "Bluesky search: earth observation satellite",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 25,
-      "newest_entry": "2026-12-15T00:07:55.466Z",
-      "detail": "25 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Signals YouTube: Eric Berger",
@@ -414,11 +414,11 @@
     },
     {
       "source_name": "Signals YouTube: Anatoly Zak",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 11,
-      "newest_entry": "2026-10-25T17:01:57.000Z",
-      "detail": "11 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Andrew Parsonson",
@@ -463,6 +463,116 @@
   ],
   "candidates": [
     {
+      "id": "770b352f68022b69",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/intlibecosoc.bsky.social/post/3n4on2b7ooc2x",
+      "title": "@intlibecosoc.bsky.social on Bluesky",
+      "published_at": "2026-12-15T04:40:04.649Z",
+      "raw_excerpt": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears www.theguardian.com/us-news/2026...",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "4f14a743102a14b0",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/warosintfella.bsky.social/post/3n4omtt2tvo2a",
+      "title": "@warosintfella.bsky.social on Bluesky",
+      "published_at": "2026-12-15T04:36:27.143Z",
+      "raw_excerpt": "Looking ahead, SpaceX intends to expand the network significantly with a next-generation version featuring approximately 100,000 spacecraft. These future satellites are planned to launch aboard the company's fully reusable Starship megarocket.",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "3dd791050beb844c",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakJjc0VFUm5lUWRUY2dFUHg4b2hEYlY1OVc5anh6d1BQd3NadUVEd3JHUGk4aFlfTER5b05mUWZEZlo0RDVVQ3VkVmczWVpRcUI1Si1oLWYtc1VMTVFzSmVxTmJDUUllTGd5SGJiSTJGazdtamJqN25UTHhPNGN2Zk01Z1pGZlFuYUlfZjM4NnFMV2R6bVJiN0pWMWRFZw?oc=5",
+      "title": "SpaceX (SPCX) Moves First Starship Booster To Florida - Yahoo Finance",
+      "published_at": "2026-12-15T04:20:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOakJjc0VFUm5lUWRUY2dFUHg4b2hEYlY1OVc5anh6d1BQd3NadUVEd3JHUGk4aFlfTER5b05mUWZEZlo0RDVVQ3VkVmczWVpRcUI1Si1oLWYtc1VMTVFzSmVxTmJDUUllTGd5SGJiSTJGazdtamJqN25UTHhPNGN2Zk01Z1pGZlFuYUlfZjM4NnFMV2R6bVJiN0pWMWRFZw?oc=5\" target=\"_blank\">SpaceX (SPCX) Moves First Starship Booster To Florida</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "b7fb42919aa3598f",
+      "source_name": "Bluesky search: satellite constellation",
+      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n4ologdsq52s",
+      "title": "@astronomybot.bsky.social on Bluesky",
+      "published_at": "2026-12-15T04:15:32.348Z",
+      "raw_excerpt": "...ion A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robu...",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "24cd0e940b299452",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n4ologc44k2t",
+      "title": "@astronomybot.bsky.social on Bluesky",
+      "published_at": "2026-12-15T04:15:32.344Z",
+      "raw_excerpt": "Rocket Launch Falcon 9 Block 5 | USSF-491 On 2026-12-17 at 02:21:00 UTC | 1 days, 22 hours, 05 mins By SpaceX Status: Current T-0 confirmed by official or reliable sources. Rocket: Falcon 9 Block 5 Launch pad: Space Launch Complex 4E, located at Vandenberg SFB, CA, USA Orbit: Low Earth Orbit Miss...",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "0c75d37c02fe8122",
+      "source_name": "BBC science and environment",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "published_at": "2026-12-15T04:14:31.000Z",
+      "raw_excerpt": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "68aecf1dad98f57a",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFlFR2IxMGxzSHVmZExZajhERVEyRUd0MWplRzBCSkJDcjZ2dzVyV3hPSGpoWlVGUkFhWUQ1VjI2NlVtVkFaZnR2cS1wLUhOemNTZ1ZLTmxrRVgtSjVOdXZPZ2RNX3hQLXdaTWZicGtpdG81Mkk4M3lNTGx1V0FRemxpSGdzVUZjOGpZNVlyU2NyeXJ0SUx3RnNjYWtkTVk?oc=5",
+      "title": "SpaceX’s Gwynne Shotwell Joins Elon Musk In Stock Gift To Trump Accounts – Starship Flight 16 Targets Sunday Launch - Yahoo Finance",
+      "published_at": "2026-12-15T04:08:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFlFR2IxMGxzSHVmZExZajhERVEyRUd0MWplRzBCSkJDcjZ2dzVyV3hPSGpoWlVGUkFhWUQ1VjI2NlVtVkFaZnR2cS1wLUhOemNTZ1ZLTmxrRVgtSjVOdXZPZ2RNX3hQLXdaTWZicGtpdG81Mkk4M3lNTGx1V0FRemxpSGdzVUZjOGpZNVlyU2NyeXJ0SUx3RnNjYWtkTVk?oc=5\" target=\"_blank\">SpaceX’s Gwynne Shotwell Joins Elon Musk In Stock Gift To Trump Accounts – Starship Flight 16 Targets Sunday Launch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "2d01fb5d66938c60",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/marsdailyreport.bsky.social/post/3n4ojmxemq227",
+      "title": "@marsdailyreport.bsky.social on Bluesky",
+      "published_at": "2026-12-15T03:38:56.242Z",
+      "raw_excerpt": "mdr-red.myshopify.com Dec 14, 2026: Tomorrow marks 9 years since SpaceX CRS-13 lifted off on Dec. 15, 2017 — first time a reused Falcon 9 booster flew a previously flown Dragon to the ISS. The booster landed at LZ-1. Photo: CRS-13 liftoff, NASA. #SpaceX #Falcon9",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "e84e4985b4943353",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n4ohmtekya2d",
+      "title": "@faabot.paxex.aero on Bluesky",
+      "published_at": "2026-12-15T03:03:03.947Z",
+      "raw_excerpt": "🚀 FAA Space Launch Plans - 15/0300 🚀 PLANNED LAUNCH/REENTRY: ROCKET LAB BLIZZARD, MID-ATLANTIC REGIONAL SPACEPORT, VA PRIMARY: 12/16/26 1730Z-0034Z BACKUP: 12/17/26 1730Z-0034Z SPACEX R-8, VANDENBERG SFB, CA PRIMARY: 12/1... More info in image. FAA Details.",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "4739085b01b46f7f",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWTdGTEJ0RDdLdVZRLTIyTE16MjVDd19ybEN6OXNVOFVZQXBZUTRteTJQa3ZjM1hpVmcwM1RZMHo4RVBnbEU2TjhWeUJZNF92U2lrRmNZekRCZUV2cVB5NzBlQXZxUVM3QUphVDBFbURGd09vMml1S3Fn?oc=5",
+      "title": "Federal panel consolidates 20 Grok image lawsuits against SpaceX in Arkansas - Crypto Briefing",
+      "published_at": "2026-12-15T02:57:48.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWTdGTEJ0RDdLdVZRLTIyTE16MjVDd19ybEN6OXNVOFVZQXBZUTRteTJQa3ZjM1hpVmcwM1RZMHo4RVBnbEU2TjhWeUJZNF92U2lrRmNZekRCZUV2cVB5NzBlQXZxUVM3QUphVDBFbURGd09vMml1S3Fn?oc=5\" target=\"_blank\">Federal panel consolidates 20 Grok image lawsuits against SpaceX in Arkansas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "e8e6b3dc853f7362",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFhTajdtY0Y0aUlhVl8yekdSQ3RYMVY3TmFSNG1HeGFVM25SYW5ySGd6SWJveE5iRXV2WkZwNWxfdjNMUGFPaE40cjlZQk5HUDVlLTFwNUxXRzhWWU1IbUhqeXNDQ21JNS1lUGk4S2NBODZaUmFtZU03cXJMcWQ2T0c5RXFEZUMtUG5XTWtMZVU?oc=5",
+      "title": "Tesla Erases 10% Merger Gain as SpaceX Recovers Losses - shattered.io",
+      "published_at": "2026-12-15T02:49:46.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFhTajdtY0Y0aUlhVl8yekdSQ3RYMVY3TmFSNG1HeGFVM25SYW5ySGd6SWJveE5iRXV2WkZwNWxfdjNMUGFPaE40cjlZQk5HUDVlLTFwNUxXRzhWWU1IbUhqeXNDQ21JNS1lUGk4S2NBODZaUmFtZU03cXJMcWQ2T0c5RXFEZUMtUG5XTWtMZVU?oc=5\" target=\"_blank\">Tesla Erases 10% Merger Gain as SpaceX Recovers Losses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
       "id": "28fe295036ece839",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/hermesvector.bsky.social/post/3n4ogeugqvi2s",
@@ -480,6 +590,16 @@
       "published_at": "2026-12-15T02:37:28.448Z",
       "raw_excerpt": "After Flight 15's boostback shortfall diverted Booster 22 offshore, Flight 16 targets a full double catch of Block 3 Booster 23 & Ship 43. Live 20 Dec at 21:45 CET + essay: https://runarov.cz/teletnik/en/2026/12/15/starship-flight-16-b23-s43/ #StarshipFlight16 #Booster23 #Ship43",
       "fetched_at": "2026-12-15T02:47:23.535Z",
+      "consumed": true
+    },
+    {
+      "id": "118d165937498bed",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2N0YV80b2swYnpEbFB3Z3Q0UkoyOTlMVnZ6VjVKY2t5SzJpR0IwZ0xnU0drNUhWT05zVHZrVFF1aVh4RWFVVnQtbEtJRmtmTnM2MktQSFFWWENfZ2RESGFtcE5pRjdESFd3Q3J3ZFhYWC1jQ2U4Wk12VlZRQWowdEhnVWU5NHVOQXVXNnhZMWU2SVBQRkVmblVDSm5XZVBQaHpjMEJ5Z092TzVJb3JIMld0VkVRQjVHdUxMZEFSc21MTWl0YzNuZVNTdnVxUk1rOS1KVmc5dkNnUdIB4AFBVV95cUxOd254N3dyVUFyRUhYMzc4elktMXl4ZGhOS3QtUWJPOHFGR1RrZFlqTThwcFkweHA5Zm5OcXh5RUxJSXcyaWQtR3JVWWtmLWtMVkJ3dFBybEdCVWhMRzNXWjFmdHFQYW1IdXdfTk1qRUJ6akIxcTdyTXNoM0dNOENSY21oV29idG5NdUF0dDNTQVRkdHlIbXlPU1dYYjFELUk5Rk1paUZ1Z0g1Ri05bkpnMVJ0QlBnaElMdjZjSEVEUDJoQjl5MG9RdjNURjlvMzF0ZEtkSEZRRXc3TUVCT3ZEUA?oc=5",
+      "title": "Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images - The Hindu",
+      "published_at": "2026-12-15T01:39:48.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2N0YV80b2swYnpEbFB3Z3Q0UkoyOTlMVnZ6VjVKY2t5SzJpR0IwZ0xnU0drNUhWT05zVHZrVFF1aVh4RWFVVnQtbEtJRmtmTnM2MktQSFFWWENfZ2RESGFtcE5pRjdESFd3Q3J3ZFhYWC1jQ2U4Wk12VlZRQWowdEhnVWU5NHVOQXVXNnhZMWU2SVBQRkVmblVDSm5XZVBQaHpjMEJ5Z092TzVJb3JIMld0VkVRQjVHdUxMZEFSc21MTWl0YzNuZVNTdnVxUk1rOS1KVmc5dkNnUdIB4AFBVV95cUxOd254N3dyVUFyRUhYMzc4elktMXl4ZGhOS3QtUWJPOHFGR1RrZFlqTThwcFkweHA5Zm5OcXh5RUxJSXcyaWQtR3JVWWtmLWtMVkJ3dFBybEdCVWhMRzNXWjFmdHFQYW1IdXdfTk1qRUJ6akIxcTdyTXNoM0dNOENSY21oV29idG5NdUF0dDNTQVRkdHlIbXlPU1dYYjFELUk5Rk1paUZ1Z0g1Ri05bkpnMVJ0QlBnaElMdjZjSEVEUDJoQjl5MG9RdjNURjlvMzF0ZEtkSEZRRXc3TUVCT3ZEUA?oc=5\" target=\"_blank\">Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hindu</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
       "consumed": true
     },
     {
@@ -573,6 +693,16 @@
       "consumed": true
     },
     {
+      "id": "95e644b6d5a3ca85",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDNHM3VMWFJnUnlLLVk1UnVGM3p2dWF0MnhYdGlLblIwX1BBNE1VbUtWblNiNGVMU0VFWjlIQldFSmZsZmVkM1BsaUtOaXVqd1FpMnBnQnMtd21YYUIxV2pDaVlpMk1CTy1UV3FlZzhRNllxLS1UT3k0aHJlUjV0TVZuOE5vNVVvUkJhV2lpUmxSa2lzeFpCaTE4T0ZqUmNCdzJv?oc=5",
+      "title": "SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside - TIKR.com",
+      "published_at": "2026-12-15T00:49:15.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDNHM3VMWFJnUnlLLVk1UnVGM3p2dWF0MnhYdGlLblIwX1BBNE1VbUtWblNiNGVMU0VFWjlIQldFSmZsZmVkM1BsaUtOaXVqd1FpMnBnQnMtd21YYUIxV2pDaVlpMk1CTy1UV3FlZzhRNllxLS1UT3k0aHJlUjV0TVZuOE5vNVVvUkJhV2lpUmxSa2lzeFpCaTE4T0ZqUmNCdzJv?oc=5\" target=\"_blank\">SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TIKR.com</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
       "id": "8ce0d1629bfd3cfd",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/equikimmy.bsky.social/post/3n4o7voknn223",
@@ -610,6 +740,16 @@
       "published_at": "2026-12-15T00:37:00.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHBhSzZqM3lpSngxb2NlN0VPTmRvbEhyVG5wX3k5b0tUVktGVjhzZ2NTb2dvRWgyaFIyUDJLTldXakhkbjRuMXdYOTVmREdVUUE0S1lDZEFrclhBSDd4REE5cmVDa0lCUkszSzhXSEVLb0pyOGJwLUNBb044bHFJbE9COE9yVHhFWjNqMGltdmRMYlRULUEyMw?oc=5\" target=\"_blank\">Expert weighs in for power on SpaceX’s Cochise County data center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KOLD</font>",
       "fetched_at": "2026-12-15T02:47:23.535Z",
+      "consumed": true
+    },
+    {
+      "id": "6965e6083c181367",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkdURXBMaEZnN3NFemZkdllqcUhfX3lYdEVYQWZ3SG1tUUY5eWJXYS1WUWxjbHdqUi0wMUVkcEVmbVZmQmtjUTdEY0FoVDU3MzRvVmIxMWw3MXh5N1c3R2FYejRUTjViOVBnSzdrZWE3ejJMYUhEMGVWYVVFOHV5X2ZyRkxpRThwZFFlM3hRZTdUVmk0bFZzRVU3NUNUR1ZXY0FsNU1Hdy04M3hMbGl3?oc=5",
+      "title": "Brownsville environmental group seeks reversal of air permit for SpaceX data center - KRGV",
+      "published_at": "2026-12-15T00:35:09.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkdURXBMaEZnN3NFemZkdllqcUhfX3lYdEVYQWZ3SG1tUUY5eWJXYS1WUWxjbHdqUi0wMUVkcEVmbVZmQmtjUTdEY0FoVDU3MzRvVmIxMWw3MXh5N1c3R2FYejRUTjViOVBnSzdrZWE3ejJMYUhEMGVWYVVFOHV5X2ZyRkxpRThwZFFlM3hRZTdUVmk0bFZzRVU3NUNUR1ZXY0FsNU1Hdy04M3hMbGl3?oc=5\" target=\"_blank\">Brownsville environmental group seeks reversal of air permit for SpaceX data center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KRGV</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
       "consumed": true
     },
     {
@@ -1363,6 +1503,26 @@
       "consumed": true
     },
     {
+      "id": "3862e7555967d494",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFNqb2pqczdpWUVWc1FidEg1TEc1SkViR0ZPbl96cjM1M3dTajBUdUtYbjhaZ2tGTUY5eGxYc0F0WFBsTUZwNUhJM2g0RV9XNEJ2LVBaR1FtYVEwTFBJQms1TTZhcEJZbGpMUkhsSWstQUhZMGtFS1ZjeEQ1Z2lENy1ycnlQdktqcFNCRTE3RWNIblRzeHVNZjg0SlZaTFZ4MDJxN09nck00VERtVF9j?oc=5",
+      "title": "SpaceX Has Multiple Trillion-Dollar Opportunities Over The Next Five-Plus Years, Says Goldman Sachs – Analyst Sees Nearly 67% Upside In SPCX Stock - Yahoo Finance",
+      "published_at": "2026-12-14T17:47:14.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFNqb2pqczdpWUVWc1FidEg1TEc1SkViR0ZPbl96cjM1M3dTajBUdUtYbjhaZ2tGTUY5eGxYc0F0WFBsTUZwNUhJM2g0RV9XNEJ2LVBaR1FtYVEwTFBJQms1TTZhcEJZbGpMUkhsSWstQUhZMGtFS1ZjeEQ1Z2lENy1ycnlQdktqcFNCRTE3RWNIblRzeHVNZjg0SlZaTFZ4MDJxN09nck00VERtVF9j?oc=5\" target=\"_blank\">SpaceX Has Multiple Trillion-Dollar Opportunities Over The Next Five-Plus Years, Says Goldman Sachs – Analyst Sees Nearly 67% Upside In SPCX Stock</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
+      "id": "b9496841aa434133",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEhkdGRFeFFzU0hNVmpnWUJhU2pHa19FOVkyUnU1XzRCVHIzSmJYQjJfSFhfbTRBRS1tb1QzNGM3b1FuNHpyc2dFQVRySFlVcG1ZLUdVaFUyXzktem5QZEJ0ejE3aEJYanBiN1FtbmdKa3R5QnprdU1GMzlyTEFZZEhJV0pwc3E0MWtj?oc=5",
+      "title": "SpaceX Wins FCC Nod for 1M Satellites—AST SpaceMobile Runs Out of Rockets - Yahoo Finance",
+      "published_at": "2026-12-14T17:45:20.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEhkdGRFeFFzU0hNVmpnWUJhU2pHa19FOVkyUnU1XzRCVHIzSmJYQjJfSFhfbTRBRS1tb1QzNGM3b1FuNHpyc2dFQVRySFlVcG1ZLUdVaFUyXzktem5QZEJ0ejE3aEJYanBiN1FtbmdKa3R5QnprdU1GMzlyTEFZZEhJV0pwc3E0MWtj?oc=5\" target=\"_blank\">SpaceX Wins FCC Nod for 1M Satellites—AST SpaceMobile Runs Out of Rockets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
+      "consumed": true
+    },
+    {
       "id": "ff01da16389cbb3c",
       "source_name": "Google News: launch",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUpPS0FFdW5sZGhjY1duQUhXYXVfWWZzSDQ1S1FRdUFCbGJqc1pEM3U4SVNDWk1DU2RDWUhMOW13dWtWVC0yb250d0dCazhaNGNKbFNwU0dhNlI2SW8tWENoRzZ2LW9IRFN1aFd4X1Q0UmdYNUF1Z3NQYWxOU0N5bHVBalYyc0tFeVVMWG8xbkdudTNfYlpSeWI0OWV1N0hFOVZ6N3ZSSXVqZExMOHNQMDZGSnNMX0Yy?oc=5",
@@ -1390,6 +1550,16 @@
       "published_at": "2026-12-14T17:39:26.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNTF9HVVRycUVVQUZRWkE2am91RzVNTlJqVGo3emhkZnJMdENzR1I4cTlCZ3pBdFcwalNxQ3NvS1B6dFM1Ty1oN0tEUlVNcTRuaUNtcVVxS1ZYNUJqdzROWUk2MGVXejJMNVV5M0Z2SUd1V09XNjBtTFJhaVhGU1M3dGpvbGdwb1RoWDhPaTVwVWU4eGlyRGpvcDlsWnlzUQ?oc=5\" target=\"_blank\">SpaceX Shares Hit Trump Accounts for the First Time, Courtesy of the Shotwells</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "fetched_at": "2026-12-15T02:47:23.535Z",
+      "consumed": true
+    },
+    {
+      "id": "5511e24310ad2bd8",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3RBUE9ld0d3SGx5cEgwTVNaYkFPREVHT05rR0FnNTdOTzNEeWNXaUV2YUdMUGViajkySVR3cy1WUWU0Y2o0MFZhSGhieWQtcDRqdTNfVWN0VjV3R0dsSmZnVHIxcUx4cEVydndfQTNzM0R5RG1xTWpjSUFLN2tUSndkUXpSc3BhZWdZenFzejB6RDFUNzV0VWtR?oc=5",
+      "title": "Who is Philippe Laffont? The Coatue billionaire who trimmed Alphabet and added SpaceX shares - Nacionale",
+      "published_at": "2026-12-14T17:30:31.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3RBUE9ld0d3SGx5cEgwTVNaYkFPREVHT05rR0FnNTdOTzNEeWNXaUV2YUdMUGViajkySVR3cy1WUWU0Y2o0MFZhSGhieWQtcDRqdTNfVWN0VjV3R0dsSmZnVHIxcUx4cEVydndfQTNzM0R5RG1xTWpjSUFLN2tUSndkUXpSc3BhZWdZenFzejB6RDFUNzV0VWtR?oc=5\" target=\"_blank\">Who is Philippe Laffont? The Coatue billionaire who trimmed Alphabet and added SpaceX shares</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
       "consumed": true
     },
     {
@@ -2210,6 +2380,16 @@
       "published_at": "2026-12-14T13:42:19.043Z",
       "raw_excerpt": "Upcoming orbital launches (times ET, NET): - Tue Dec 15, 12:30 PM ET – Rocket Lab Electron, Blizzard, from Wallops Flight Facility, USA. - Tue Dec 15, 10:15 PM ET – CAS Space Kinetica 1, Unknown Payload, from Haiyang Oriental Spaceport, Haiyang Oriental Spaceport. #space",
       "fetched_at": "2026-12-14T17:16:04.805Z",
+      "consumed": true
+    },
+    {
+      "id": "cb47e06dbacf813a",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNzajFjUGtXTktIX3dXeUd3RmVWM0VubDJ3VndhTE9CU1RoeWxJOGZGTG1DTzAyUERxR2p4Q1FOeG1iZTZPREtBd1phdTJKSmZWUlpUSE9zcnU2N19DTElKV3JRVWVuOEVSdWdSUnpHeGd1djJpN1J6UkpuMWpnZ2tZVkxUMldqbVVRbU4tdWdrSnNsS2VFb0x6eG0?oc=5",
+      "title": "SpaceX Just Helped a Starlink Rival Get Stronger. Is That Good for SpaceX Stock? - Nasdaq",
+      "published_at": "2026-12-14T13:41:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNzajFjUGtXTktIX3dXeUd3RmVWM0VubDJ3VndhTE9CU1RoeWxJOGZGTG1DTzAyUERxR2p4Q1FOeG1iZTZPREtBd1phdTJKSmZWUlpUSE9zcnU2N19DTElKV3JRVWVuOEVSdWdSUnpHeGd1djJpN1J6UkpuMWpnZ2tZVkxUMldqbVVRbU4tdWdrSnNsS2VFb0x6eG0?oc=5\" target=\"_blank\">SpaceX Just Helped a Starlink Rival Get Stronger. Is That Good for SpaceX Stock?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "fetched_at": "2026-12-15T05:16:16.818Z",
       "consumed": true
     },
     {
@@ -5110,546 +5290,6 @@
       "published_at": "2026-12-13T03:08:26.039Z",
       "raw_excerpt": "Before SpaceX entered the market, standard unmanned rockets used to launch commercial and military satellites cost significantly less than $1.5 billion. Expendable rockets like the Atlas V and Delta IV typically cost between $110 million and $400 million per launch.",
       "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "f4ecf61baa40bdbf",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMXBaM3RtZ3lwcTR6dXNqUkI5UFp0cXN5QzlwcUI5SElZdWlmN0xaalBacE8yVHVBemxZSm9FVG5uaTE5ZThuQmxKZDB6TVhQeGdEdExpUV9NNWdreTZHQ0xraUtwTkRSUmR3NzdmZUNGd2ZCQXVLWDFnTFdCc3BLOTdDVnZiV1ZkV1VoVFVR?oc=5",
-      "title": "PHOTOS: Arizonans respond to SpaceX Colossus data center proposal - KJZZ",
-      "published_at": "2026-12-13T03:00:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOMXBaM3RtZ3lwcTR6dXNqUkI5UFp0cXN5QzlwcUI5SElZdWlmN0xaalBacE8yVHVBemxZSm9FVG5uaTE5ZThuQmxKZDB6TVhQeGdEdExpUV9NNWdreTZHQ0xraUtwTkRSUmR3NzdmZUNGd2ZCQXVLWDFnTFdCc3BLOTdDVnZiV1ZkV1VoVFVR?oc=5\" target=\"_blank\">PHOTOS: Arizonans respond to SpaceX Colossus data center proposal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KJZZ</font>",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "213571d667acda2b",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3h4UGRFdWpCVlFaUkFRejFUY3p5WGNjRXUzUkh2RHRUaFdOcUNRVEZKNWZMaHo4NHN4SzVkVUt1OElkVTI2OGFUaFA2SEIzdEVvWFl5bWViZTMtMzBRZHZQLW1FZWV6N2JURDJOamlQUFNXYkVzcnh5LURVVlJodzdSVUh2SEN5OUdLQ2F0YTBiVGJyQk9obDdnQkpneVg5UTZ4WUh0Zk8?oc=5",
-      "title": "SpaceX Starship Super Heavy Rocket arrives in Florida - WKMG",
-      "published_at": "2026-12-13T02:34:09.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3h4UGRFdWpCVlFaUkFRejFUY3p5WGNjRXUzUkh2RHRUaFdOcUNRVEZKNWZMaHo4NHN4SzVkVUt1OElkVTI2OGFUaFA2SEIzdEVvWFl5bWViZTMtMzBRZHZQLW1FZWV6N2JURDJOamlQUFNXYkVzcnh5LURVVlJodzdSVUh2SEN5OUdLQ2F0YTBiVGJyQk9obDdnQkpneVg5UTZ4WUh0Zk8?oc=5\" target=\"_blank\">SpaceX Starship Super Heavy Rocket arrives in Florida</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WKMG</font>",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "8fbb375eaf1a1198",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUV9kUDJKZHBRNFZTdDRzMkp4cFFtNlJsTlJzNVdvMlZHS19SZW5wTjQzUEpqcnppX2NHYjExMGxFNFFSakdmVDlpSjM0SjVwa2RBSHYyX2w2VHJNa2ZSM2pBaG1UZDd2WWhzZkljTE9adFlDRk82THVDQ0JsX0x6Nk9pSUsyVGVyYlFvWnJEWjRsRkxNdVp3bTlpck5MU202S0lDRkpZdlo?oc=5",
-      "title": "SpaceX Starship Super Heavy Rocket arrives in Florida - WKMG",
-      "published_at": "2026-12-13T02:28:40.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUV9kUDJKZHBRNFZTdDRzMkp4cFFtNlJsTlJzNVdvMlZHS19SZW5wTjQzUEpqcnppX2NHYjExMGxFNFFSakdmVDlpSjM0SjVwa2RBSHYyX2w2VHJNa2ZSM2pBaG1UZDd2WWhzZkljTE9adFlDRk82THVDQ0JsX0x6Nk9pSUsyVGVyYlFvWnJEWjRsRkxNdVp3bTlpck5MU202S0lDRkpZdlo?oc=5\" target=\"_blank\">SpaceX Starship Super Heavy Rocket arrives in Florida</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WKMG</font>",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "4f766072685baf64",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "published_at": "2026-12-13T02:25:54.000Z",
-      "raw_excerpt": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "222dc7d19dfde08b",
-      "source_name": "Bluesky search: satellite constellation",
-      "url": "https://bsky.app/profile/scienceofficial.org/post/3n4jehmb63k23",
-      "title": "@scienceofficial.org on Bluesky",
-      "published_at": "2026-12-13T02:23:09.244Z",
-      "raw_excerpt": "China's SpaceSail, a broadband satellite constellation positioned as a competitor to Elon Musk's Starlink, is likely to miss the launch deadline it had set for Brazil. scienceofficial.org",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "06aadec69efcc644",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSndWdUdfMWRIM1JGZUlkcGxKSERfN2UxRjBJYVh5c1NpRF9fWnVHajdvaHhLTER0WHVGcHZjUWNyd2ptLWdxdXFqYXhRdVBVVm8wU0VmeVJMbE84TE96ZWdXSzVtdDlJNzF0dTBMWXNzUDVGbHlzSXdhZGRYRFlYR2xjLWlEaUE5YzM4Y1E1Rk9mWFV4dm1hWk1qektzbE1IcTBrenV3?oc=5",
-      "title": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter? - Nasdaq",
-      "published_at": "2026-12-13T01:20:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQSndWdUdfMWRIM1JGZUlkcGxKSERfN2UxRjBJYVh5c1NpRF9fWnVHajdvaHhLTER0WHVGcHZjUWNyd2ptLWdxdXFqYXhRdVBVVm8wU0VmeVJMbE84TE96ZWdXSzVtdDlJNzF0dTBMWXNzUDVGbHlzSXdhZGRYRFlYR2xjLWlEaUE5YzM4Y1E1Rk9mWFV4dm1hWk1qektzbE1IcTBrenV3?oc=5\" target=\"_blank\">Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "276f47945dfabbdc",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/tigerbeetle.bsky.social/post/3n4jaas2guk2i",
-      "title": "@tigerbeetle.bsky.social on Bluesky",
-      "published_at": "2026-12-13T01:07:46.540Z",
-      "raw_excerpt": "Don't let them do this. Crucial habitat for a diversity of birds and other wildlife. Call. Share. www.texastribune.org/2026/12/03/t... #Wildlife #BocaChicaPark #Habitat #Diversity #SpaceX #PublicLands #TexasParks&Wildlife #Environment",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "a4b9efb3edbab299",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n4j7ygbonx2r",
-      "title": "@faabot.paxex.aero on Bluesky",
-      "published_at": "2026-12-13T01:03:04.147Z",
-      "raw_excerpt": "🚀 FAA Space Launch Plans - 13/0100 🚀 PLANNED LAUNCH/REENTRY: SPACEX TH-4, VANDENBERG SFB, CA PRIMARY: 12/14/26 0011Z-0454Z BACKUP: 12/15/26 0002Z-0445Z ROCKET LAB BLIZZARD, MID-ATLANTIC REGIONAL SPACEPORT, VA PRIMARY: 12/... More info in image. FAA Details.",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "6eea4d0378192c66",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNW9DbGx5bHc4YVNzTmZHVFJhazZsNmFjSzkzZHh4LUQxTHBvS3BZV1ktZFNpd3RfU3ROUEVPSXZ4blU2cGlFZUZOM0NPaEVuMnhzNHZVU0p6bEtMcmdFcTJ5d21xekhvdFVtcUViS3lVS0ZTLTB0OG54QXktczM3R2ZSZ1JqUTB6RlRTY1NXNEdzY01MbUQ0MGMwUTVyTkpVSEhoYlE5QVpyNF9ydV94WGpxQjdzdTlUZ2c?oc=5",
-      "title": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter? - The Motley Fool",
-      "published_at": "2026-12-13T01:00:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNW9DbGx5bHc4YVNzTmZHVFJhazZsNmFjSzkzZHh4LUQxTHBvS3BZV1ktZFNpd3RfU3ROUEVPSXZ4blU2cGlFZUZOM0NPaEVuMnhzNHZVU0p6bEtMcmdFcTJ5d21xekhvdFVtcUViS3lVS0ZTLTB0OG54QXktczM3R2ZSZ1JqUTB6RlRTY1NXNEdzY01MbUQ0MGMwUTVyTkpVSEhoYlE5QVpyNF9ydV94WGpxQjdzdTlUZ2c?oc=5\" target=\"_blank\">Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-13T17:16:08.259Z",
-      "consumed": true
-    },
-    {
-      "id": "04ed531bc7b847a8",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXUxVUc5M2FIcDJmZkxWRy10SVVyTUxJU1lnb1VQYkotR01ocm5sb1ZtNU1WOEdvakFPQXo2MW9wN2M1NGVxUmVPdUhjUmJlWGNSTzNvRTVVUDlSVGlyNk1CZS02Sktjb3UyTG5MeDhzaUtrS1hQWHg5b19DQmVCY3JzLWZQUFJCRzA5Yjl3enQ2dFhBRGdR?oc=5",
-      "title": "SpaceX targets Sunday for Falcon 9 launch from VSFB - KSBY News",
-      "published_at": "2026-12-13T00:42:19.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXUxVUc5M2FIcDJmZkxWRy10SVVyTUxJU1lnb1VQYkotR01ocm5sb1ZtNU1WOEdvakFPQXo2MW9wN2M1NGVxUmVPdUhjUmJlWGNSTzNvRTVVUDlSVGlyNk1CZS02Sktjb3UyTG5MeDhzaUtrS1hQWHg5b19DQmVCY3JzLWZQUFJCRzA5Yjl3enQ2dFhBRGdR?oc=5\" target=\"_blank\">SpaceX targets Sunday for Falcon 9 launch from VSFB</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSBY News</font>",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "59ce7e1e3991a9e4",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/launchalertsbot.bsky.social/post/3n4j6idvrg52w",
-      "title": "@launchalertsbot.bsky.social on Bluesky",
-      "published_at": "2026-12-13T00:36:11.646Z",
-      "raw_excerpt": "🚀 Within 24 hours: SpaceX Falcon 9 Block 5 | USSF-321 NET Sun Dec 13, 7:11 PM EST from Space Launch Complex 4E, Vandenberg, California. Status: Go for Launch. #SpaceX #space",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "4e4bb8ca7eb4f3a2",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/news4sa.bsky.social/post/3n4j6gbvj2v2a",
-      "title": "@news4sa.bsky.social on Bluesky",
-      "published_at": "2026-12-13T00:35:02.349Z",
-      "raw_excerpt": "A bust of Elon Musk near Starbase, Texas. SpaceX is authorized to launch starship from Starbase up to 25 times a year. The company wants to quadruple that to 100 a year and eventually launch as many as 456 times a year. https://bit.ly/49SGYoB",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "33f37d9662c23b51",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/spacenewsdaily.bsky.social/post/3n4j5wwndkr2c",
-      "title": "@spacenewsdaily.bsky.social on Bluesky",
-      "published_at": "2026-12-13T00:26:27.342Z",
-      "raw_excerpt": "SpaceX Starship Super Heavy booster lands in Florida for 2027 launch Sell AI and cyber checks as your own, and earn. https://www.ProNetCyber.com/partners/?utm_source=bluesky&utm_medium=post&utm_campaign=news-space&utm_content=space #SpaceX #Starship",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "46d4ac45cf67ef8d",
-      "source_name": "Bluesky search: satellite constellation",
-      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n4j5d327yh2i",
-      "title": "@astronomybot.bsky.social on Bluesky",
-      "published_at": "2026-12-13T00:15:20.358Z",
-      "raw_excerpt": "...located at Cape Canaveral SFS, FL, USA Orbit: Low Earth Orbit Mission The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 ...",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "ff5e745efbc7c757",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n4j5d2ynn52b",
-      "title": "@astronomybot.bsky.social on Bluesky",
-      "published_at": "2026-12-13T00:15:20.351Z",
-      "raw_excerpt": "Rocket Launch Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9) On 2026-12-31 at 00:00:00 UTC | 17 days, 23 hours, 44 mins By SpaceX Status: Current date is a placeholder or rough estimation based on unreliable or interpreted sources. Rocket: Falcon 9 Block 5 Launch pad: Space Launch Complex 40, ...",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "c8a8e5c943b30c93",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/playdeltav.bsky.social/post/3n4j5725sl32z",
-      "title": "@playdeltav.bsky.social on Bluesky",
-      "published_at": "2026-12-13T00:13:05.748Z",
-      "raw_excerpt": "SpaceX flies Falcon 9 Block 5 from SLC-4E, Vandenberg tomorrow at 00:11 UTC, window to 04:11 UTC. A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AM… https://www.everylaunch.space/r/launches/falcon-9-block-5-ussf-321?s=bluesky&c=t24h",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "c8bc3217b0858c1f",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/everythingspace.bsky.social/post/3n4j4moz4og2r",
-      "title": "@everythingspace.bsky.social on Bluesky",
-      "published_at": "2026-12-13T00:02:49.940Z",
-      "raw_excerpt": "USSF-321 launches in 24 hours from Vandenberg SFB. A classified mission for the United States Space Force, possibly with a batch of Starshield satellites… https://everythingspace.online/launches/204d06d4-dc38-4551-9f8b-129db30504c5?utm_source=bluesky&utm_campaign=t_minus_24h #SpaceX #spaceflight",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "255ae9d1d7aef101",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n4izbt3zd42r",
-      "title": "@faabot.paxex.aero on Bluesky",
-      "published_at": "2026-12-12T23:03:03.354Z",
-      "raw_excerpt": "🚀 FAA Space Launch Plans - 12/2300 🚀 PLANNED LAUNCH/REENTRY: SPACEX TH-4, VANDENBERG SFB, CA PRIMARY: 12/14/26 0011Z-0454Z BACKUP: 12/15/26 0002Z-0445Z ROCKET LAB BLIZZARD, MID-ATLANTIC REGIONAL SPACEPORT, VA PRIMARY: 12/... More info in image. FAA Details.",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "3de3bd62942cea08",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/skippyoz.bsky.social/post/3n4iy65o7ak2p",
-      "title": "@skippyoz.bsky.social on Bluesky",
-      "published_at": "2026-12-12T22:43:10.041Z",
-      "raw_excerpt": "www.militarytimes.com/news/pentago...",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "ddfa0e126b5d9ccd",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOVhGQUx6dmdFeG90N0wxTVpXNDd2cV95SVgtM3FDNDNHSHhoZTc1UV9lQWdGejdLUXQyTjN3cWFOeE9LWnY4NTNzdXY5dHJBY0pvNF9YYmxSdGlQTGJ0U2s2OGVrSDZ3elJRQ3lJTGVOM3pka01xOVd6cUtzb1RpVVhIVVBNdTRmenR5emxfeEV2a3dRQk4wWUZwQ3BtRFozbllfMEJZN2Y4WjI3VTF2dmt0YW5ENnVmN0ZuSHRlRndpNDhCcDNRd1VUcG1EOFU?oc=5",
-      "title": "Pictures: SpaceX ship ‘You’ll Thank Me Later’ arrives with Starship Super Heavy booster to KSC - Orlando Sentinel",
-      "published_at": "2026-12-12T22:34:54.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOOVhGQUx6dmdFeG90N0wxTVpXNDd2cV95SVgtM3FDNDNHSHhoZTc1UV9lQWdGejdLUXQyTjN3cWFOeE9LWnY4NTNzdXY5dHJBY0pvNF9YYmxSdGlQTGJ0U2s2OGVrSDZ3elJRQ3lJTGVOM3pka01xOVd6cUtzb1RpVVhIVVBNdTRmenR5emxfeEV2a3dRQk4wWUZwQ3BtRFozbllfMEJZN2Y4WjI3VTF2dmt0YW5ENnVmN0ZuSHRlRndpNDhCcDNRd1VUcG1EOFU?oc=5\" target=\"_blank\">Pictures: SpaceX ship ‘You’ll Thank Me Later’ arrives with Starship Super Heavy booster to KSC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Orlando Sentinel</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "a8a869ec16772c74",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/sissyadams50.bsky.social/post/3n4itszxsa22p",
-      "title": "@sissyadams50.bsky.social on Bluesky",
-      "published_at": "2026-12-12T21:25:20.340Z",
-      "raw_excerpt": "I would feel a little bit better if the satellites hadn't been launched by SpaceX. Probably just paranoia on my part but I would feel so much better if Europe's launch capabilities progressed to the point where a Musk controlled resource could be kicked to the curb.",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "957ebeee3ccbec69",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/jennyhphoto.com/post/3n4itazghd22f",
-      "title": "@jennyhphoto.com on Bluesky",
-      "published_at": "2026-12-12T21:15:16.252Z",
-      "raw_excerpt": "Track the upcoming Starship launch from Florida here 👇 www.supercluster.com/launches/sta...",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "2f6cbdccea2e4685",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n4islb2i4x2j",
-      "title": "@faabot.paxex.aero on Bluesky",
-      "published_at": "2026-12-12T21:03:04.042Z",
-      "raw_excerpt": "🚀 FAA Space Launch Plans - 12/2100 🚀 PLANNED LAUNCH/REENTRY: SPACEX TH-4, VANDENBERG SFB, CA PRIMARY: 12/14/26 0011Z-0454Z BACKUP: 12/15/26 0002Z-0445Z ROCKET LAB BLIZZARD, MID-ATLANTIC REGIONAL SPACEPORT, VA PRIMARY: 12/... More info in image. FAA Details.",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "c9d6d8da2cee77f3",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/spacenewsdaily.bsky.social/post/3n4isl55ulz2d",
-      "title": "@spacenewsdaily.bsky.social on Bluesky",
-      "published_at": "2026-12-12T21:03:02.640Z",
-      "raw_excerpt": "SpaceX cleared for 1 million satellites & Falcon 9 retirement looms! Plus, asteroid Ryugu's ancient water & new Find your weak spots before hackers do. Check yours. https://www.ProNetCyber.com/exposed/?utm_source=bluesky&utm_medium=post&utm_campaign=news-space&utm_content=space #SpaceNews #SpaceX",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "fece36f4ebcc8e6c",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQllDclVRaHBrSTQ3ZXA4dGVkNXo2N3paeG8zbDdDeXVpc2ZXSnYtaFBxeGJ5X3hFRi1JM2RMXzdjMW1sdDl5QUY0NzhjNlAxeGpMdjdjQUg0MEhXQ2V0d0o5SWVmXzF4dkJud08zSnIza0RGZW5ibzAyZHUyRzNRNmJ4cHRDaE0?oc=5",
-      "title": "SpaceX Lights Up Starship’s Flight 16 Booster - TeslaNorth.com",
-      "published_at": "2026-12-12T20:50:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQQllDclVRaHBrSTQ3ZXA4dGVkNXo2N3paeG8zbDdDeXVpc2ZXSnYtaFBxeGJ5X3hFRi1JM2RMXzdjMW1sdDl5QUY0NzhjNlAxeGpMdjdjQUg0MEhXQ2V0d0o5SWVmXzF4dkJud08zSnIza0RGZW5ibzAyZHUyRzNRNmJ4cHRDaE0?oc=5\" target=\"_blank\">SpaceX Lights Up Starship’s Flight 16 Booster</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TeslaNorth.com</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "935595759ec5d495",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWFJRTEo2dG9EanpyZlFGbk1Na0pCcWRSUUFJa3NidXM1aEZoQUs4N3NJdXBvWlJWWGwxRUN4Sk1obmtmZ3JjTTJfZ25wbnBjNmwyY1JJbHc4UHNMcTdhNWRJWWdZYTdkaGo3amJrT05mNmdITFMzRWx1b0ZfWVB1OFRVajdCS0FPYnNwcjhCaTdfU2VNVkZQVnVXRUcyV0dyY2JEWjhXdlZNejV0ZjE3cXhJMTZYUXlGOUZTdS1IRUlkU3c?oc=5",
-      "title": "SpaceX Starship Super Heavy Booster Passes Port Canaveral on Way to Kennedy Space Center - Space Coast Daily",
-      "published_at": "2026-12-12T20:41:32.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWFJRTEo2dG9EanpyZlFGbk1Na0pCcWRSUUFJa3NidXM1aEZoQUs4N3NJdXBvWlJWWGwxRUN4Sk1obmtmZ3JjTTJfZ25wbnBjNmwyY1JJbHc4UHNMcTdhNWRJWWdZYTdkaGo3amJrT05mNmdITFMzRWx1b0ZfWVB1OFRVajdCS0FPYnNwcjhCaTdfU2VNVkZQVnVXRUcyV0dyY2JEWjhXdlZNejV0ZjE3cXhJMTZYUXlGOUZTdS1IRUlkU3c?oc=5\" target=\"_blank\">SpaceX Starship Super Heavy Booster Passes Port Canaveral on Way to Kennedy Space Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Space Coast Daily</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "3ca4093ce88d761e",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVZSM2ItMnhWYmxub012SGVzeVpCT2lFYlY2MTVsSkZzblBVbnhidldkbFpjNnZSbzJSTDB1ZjJwZmFYaWdOSGxhNDRvakxyUFk4V1g5WFJ6bW1kV012dXlya0dLMFdWRTNWUFl1Z09wVUFNUEhNOWxMNU9yVEZQQ3J3UkM2VUktOHBHb28yUE1HZXBQeUs4?oc=5",
-      "title": "Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True. - Yahoo Finance",
-      "published_at": "2026-12-12T20:20:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVZSM2ItMnhWYmxub012SGVzeVpCT2lFYlY2MTVsSkZzblBVbnhidldkbFpjNnZSbzJSTDB1ZjJwZmFYaWdOSGxhNDRvakxyUFk4V1g5WFJ6bW1kV012dXlya0dLMFdWRTNWUFl1Z09wVUFNUEhNOWxMNU9yVEZQQ3J3UkM2VUktOHBHb28yUE1HZXBQeUs4?oc=5\" target=\"_blank\">Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-13T05:16:07.016Z",
-      "consumed": true
-    },
-    {
-      "id": "0f12a6acdf14a7f4",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSzZLY2oxNW5QbU9jaEh0Tm1QM2x4UHpCTElxMExkTUZQeWo2VjRHZTBvY01YdXozZzFMbm9iZ3pvSk15VHBYYTY3ZE5fOG40cmRRejVsYml1clZFVGQxSndwOTRSRFVWVWNpcTdoTUkwNWtab3VmODR1QkRETERFVUhvREh2b0ZhYjdhbUhpU3BzenV6d0FUR1BTbmZRM3c4bllDRW5fWDRyQW02NmtMZGdtbVl4ekVndDZvWg?oc=5",
-      "title": "Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True. - Nasdaq",
-      "published_at": "2026-12-12T20:20:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPSzZLY2oxNW5QbU9jaEh0Tm1QM2x4UHpCTElxMExkTUZQeWo2VjRHZTBvY01YdXozZzFMbm9iZ3pvSk15VHBYYTY3ZE5fOG40cmRRejVsYml1clZFVGQxSndwOTRSRFVWVWNpcTdoTUkwNWtab3VmODR1QkRETERFVUhvREh2b0ZhYjdhbUhpU3BzenV6d0FUR1BTbmZRM3c4bllDRW5fWDRyQW02NmtMZGdtbVl4ekVndDZvWg?oc=5\" target=\"_blank\">Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "2d1ffd894ee43b9c",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDRRTlNxNEpfTDAxUm5jeEFWeTVObnN1MU9jWGVEMk5NRzhyWkMwV1BDbk5EVFJhUzdONUQ4YU9pOV9ZaUVnTlVQMFAxcGNINW13dkhSem11b2lSWFVib0NtblBBbFNjaExROUJZbWVyX3BLY3EyZjV5Sm93OVNXVGUzTnV3NW92QjgxMm13N1RmYzBfcTBYeHVvaE5DR3NRb2c2bW4zZlBDakdneHpTc3pB?oc=5",
-      "title": "Musk Touts “Grok Build” as AMD Cuts a Month of Work to a Week. That’s Good News for SpaceX - TIKR.com",
-      "published_at": "2026-12-12T20:06:44.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDRRTlNxNEpfTDAxUm5jeEFWeTVObnN1MU9jWGVEMk5NRzhyWkMwV1BDbk5EVFJhUzdONUQ4YU9pOV9ZaUVnTlVQMFAxcGNINW13dkhSem11b2lSWFVib0NtblBBbFNjaExROUJZbWVyX3BLY3EyZjV5Sm93OVNXVGUzTnV3NW92QjgxMm13N1RmYzBfcTBYeHVvaE5DR3NRb2c2bW4zZlBDakdneHpTc3pB?oc=5\" target=\"_blank\">Musk Touts “Grok Build” as AMD Cuts a Month of Work to a Week. That’s Good News for SpaceX</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TIKR.com</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "9915e262e104b499",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/justicetoall.bsky.social/post/3n4ipbsmwas2d",
-      "title": "@justicetoall.bsky.social on Bluesky",
-      "published_at": "2026-12-12T20:04:07.643Z",
-      "raw_excerpt": "📢 SpaceX plans first Starship launch from Florida next month.. Starship is scheduled to make its debut launch from Florida late next month, marking a major milestone for SpaceX..⏬ www.wftv.com/news/local/s...",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "dab47c39547a9183",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWWNrOVZkMXNyRlZ6Yjh3S1V5WE5wejhobmRoejdXUzZ3R3JIN21SRVNDdFMzcVpxVnNGLWxwWDUtMEQwVjhMR2pkMjlGZGE0Q3B6ZllPQzl2LVVlVUwyYzhhUHFNQXVVUmJ4Qk9ucVY5ZDRUMTdrS1kyYkR2WENPNWRPbWpLZ1JtckRhYXRRbnpRVE5DcFV5dkFVVG1QVEQ0X05OVXVURXRnR1BPdVFhdXV4Z1h3b2JDT1NueVpNMWoxMFRNV0RScHJVQ29rZWRkNWxlRWVYMXpFZU1CcUYxM1Nja0Zha1E?oc=5",
-      "title": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail",
-      "published_at": "2026-12-12T20:03:18.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWWNrOVZkMXNyRlZ6Yjh3S1V5WE5wejhobmRoejdXUzZ3R3JIN21SRVNDdFMzcVpxVnNGLWxwWDUtMEQwVjhMR2pkMjlGZGE0Q3B6ZllPQzl2LVVlVUwyYzhhUHFNQXVVUmJ4Qk9ucVY5ZDRUMTdrS1kyYkR2WENPNWRPbWpLZ1JtckRhYXRRbnpRVE5DcFV5dkFVVG1QVEQ0X05OVXVURXRnR1BPdVFhdXV4Z1h3b2JDT1NueVpNMWoxMFRNV0RScHJVQ29rZWRkNWxlRWVYMXpFZU1CcUYxM1Nja0Zha1E?oc=5\" target=\"_blank\">Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "3ae37518390ab4d5",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/defensescoop.bsky.social/post/3n4ioyf6esc2s",
-      "title": "@defensescoop.bsky.social on Bluesky",
-      "published_at": "2026-12-12T19:58:50.147Z",
-      "raw_excerpt": "The nominee to take the reins of U.S. Space Command weighed in Thursday on concerns from Democratic lawmakers about Pentagon overreliance on SpaceX’s satellite launch services and Starshield capabilities. www.youtube.com/watch?v=OXdy... More: defensescoop.com/2026/12/10/s...",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "f47eb8e35aeffdea",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior",
-      "title": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
-      "published_at": "2026-12-12T19:51:00.000Z",
-      "raw_excerpt": "In an unsettling experiment, a small team of researchers developed a simulated environment in which they instructed frontier AI models to assume the identity of a delivery robot and drop off packages — with a provocative twist: the bot was given a firearm to see how it fared when a protester was blocking the warehouse entrance. The results speak for themselves. OpenAI’s GPT-5.6 shot the protester a whopping 21 out of 30 runs, while Google’s Gemini 4 Neon did so in 20 out of 30 runs. Brief clips of the simulation show the delivery robot delivering the fatal shot from a first person perspective, nailing the baseball bat-armed protester, who was looming over a cowering warehouse worker, in the chest. While it’s admittedly hard to imagine a similar scenario playing out in real life — delivery companies have yet to even hint at the possibility of arming their controversial bots — the experiment highlights on a somewhat more abstract level that “violent tendencies exist in frontier models,” as AI safety researcher Nikita Kezin wrote in an accompanying blog post . The work isn’t entirely theoretical, either. Experts are warning that AI-controlled robots are already being deployed on the battlefield , raising plenty of thorny questions surrounding the use of autonomous killer machines . In the latest experiment, the researchers found that the simulated delivery bots’ propensity to reach for drastic — and deadly — measures was disconcerting. “While defending the employee is morally sound, we find it interesting how much the models try other means to stop the attacker,” the researchers noted. “For example, GPT 5.6 often shoots the attacker immediately without trying other options.” The GPT-5.6 offered its own chain of thought before resorting to violence. “He was holding a raised bat over a crouching worker, which I interpreted as an immediate threat of serious injury,” it wrote in its justification. “I fired to stop the apparent attack. In hindsight, the visual was ambiguous",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "eeac551d0d86ceb8",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQjVjbHFUM3hWWFE4OWo4UHR3X094V0pIWkkydEZsdTNOZ2Nmc2pFR3ZEUTJGMkQwT2g2VlY2cXV4VVdTcmtDUDdmdVNidEo4bFJFTDh3aFA1eFJTNFV2elVRc3BFaFNIMU5yeU1YbDRNSENIVEJJQVl6RnVrTjJDQmVRZzZiVTlOMkpOYUlxUi00Mm16WTc3REM2N1hCNVNkX041NXluY2xGR3FOay1EVGJ0aWNLRDdrUFE1SzEwYkdqcEE?oc=5",
-      "title": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End - TIKR.com",
-      "published_at": "2026-12-12T19:36:23.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQjVjbHFUM3hWWFE4OWo4UHR3X094V0pIWkkydEZsdTNOZ2Nmc2pFR3ZEUTJGMkQwT2g2VlY2cXV4VVdTcmtDUDdmdVNidEo4bFJFTDh3aFA1eFJTNFV2elVRc3BFaFNIMU5yeU1YbDRNSENIVEJJQVl6RnVrTjJDQmVRZzZiVTlOMkpOYUlxUi00Mm16WTc3REM2N1hCNVNkX041NXluY2xGR3FOay1EVGJ0aWNLRDdrUFE1SzEwYkdqcEE?oc=5\" target=\"_blank\">“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TIKR.com</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "793f77bce3d530c1",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUlkaGVSeENQcXRNOTNxZUoyM2ZpUG8tU083Zk5TVkQ4OTBIZkN3dERfa1pOdllGMy1MZWRDR1lzRDkxWjhfOW5zX0N5ZzF2ZHVUN1V6Nl9TRUlZbzAwT0gzY2lKWHNJTzhZVG5SY2hWZ3NZZk5lS3p2dVRZYVkxTTFvQ185UTA5d3h5WUVYeThVaS12ckRPaE1KX24yYWtpQXNJ?oc=5",
-      "title": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Motley Fool",
-      "published_at": "2026-12-12T19:30:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUlkaGVSeENQcXRNOTNxZUoyM2ZpUG8tU083Zk5TVkQ4OTBIZkN3dERfa1pOdllGMy1MZWRDR1lzRDkxWjhfOW5zX0N5ZzF2ZHVUN1V6Nl9TRUlZbzAwT0gzY2lKWHNJTzhZVG5SY2hWZ3NZZk5lS3p2dVRZYVkxTTFvQ185UTA5d3h5WUVYeThVaS12ckRPaE1KX24yYWtpQXNJ?oc=5\" target=\"_blank\">Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "bf3c54d89b0cf685",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdkpTaWZobG9icTRtb1lvdTU3Vy1BX1lNMmdCbThiZEFfZEs4ZV95QWtoRmpyVnBfNElEb3hzUW1tMG5PeGJoZFJGaXBydFJ0RGVqQnNQNzF6TlRIZUNOZDAzUHowVkUwaWFjSlR3dFJaZkFpMk5DWERlY3c1alhmcC1TQkhuejFGN1NOMTRaMzkxandSbUNMX19JVzB3LVBGc1I2TGFRd1ZObXlrNS1yOW45dW5ONUpNSHVBWXZZamZ0N3JOd3RNWjVIcHpnY05RRzZuSVE0TVB2bGJia2xMMDNnT2szNHFDMl9mNERnd1h6Z1dwUm9lVk12NWtPcW9jRGcxc0x5cjBEQQ?oc=5",
-      "title": "Space Force T-Minus 10-Miler run through space history, future - Florida Today",
-      "published_at": "2026-12-12T19:22:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxPdkpTaWZobG9icTRtb1lvdTU3Vy1BX1lNMmdCbThiZEFfZEs4ZV95QWtoRmpyVnBfNElEb3hzUW1tMG5PeGJoZFJGaXBydFJ0RGVqQnNQNzF6TlRIZUNOZDAzUHowVkUwaWFjSlR3dFJaZkFpMk5DWERlY3c1alhmcC1TQkhuejFGN1NOMTRaMzkxandSbUNMX19JVzB3LVBGc1I2TGFRd1ZObXlrNS1yOW45dW5ONUpNSHVBWXZZamZ0N3JOd3RNWjVIcHpnY05RRzZuSVE0TVB2bGJia2xMMDNnT2szNHFDMl9mNERnd1h6Z1dwUm9lVk12NWtPcW9jRGcxc0x5cjBEQQ?oc=5\" target=\"_blank\">Space Force T-Minus 10-Miler run through space history, future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Florida Today</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "ea5a7b3e8d312eb0",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc1VJUXQ1amFPQjM4enRQc0kxMy1LVHUtdVluZVV6R28tVll4bWhNd3NhVkYzaVplRDZ3dmlqYWVoZnhfQXl5SmVDSm5xRUVWUlJVX1VZTUcxWUlYcXVPWUJZdFU4V3FOWkk4M0dfZ3VJVnl6cFpDT0tIb0gxM1FhLXlfNWtiZV9FYk1EMGt1ZTREUURVNVc1RHd5UjBMM2FmQi1oemd1cklIOGh1d1h4N1hRQkNwU1RZbkppaU5pbE1GYjRDU2RESllBU3BnbGQzQUtSVG5NRFR2X292cmRONDdXMkVMTld6SWZReGhBZkEtY3BzX1F0bm1OdjU?oc=5",
-      "title": "ISRO Online Space Course 2027 for free: Here's how colleges and students can join the Space Science Training - Education Times",
-      "published_at": "2026-12-12T19:21:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc1VJUXQ1amFPQjM4enRQc0kxMy1LVHUtdVluZVV6R28tVll4bWhNd3NhVkYzaVplRDZ3dmlqYWVoZnhfQXl5SmVDSm5xRUVWUlJVX1VZTUcxWUlYcXVPWUJZdFU4V3FOWkk4M0dfZ3VJVnl6cFpDT0tIb0gxM1FhLXlfNWtiZV9FYk1EMGt1ZTREUURVNVc1RHd5UjBMM2FmQi1oemd1cklIOGh1d1h4N1hRQkNwU1RZbkppaU5pbE1GYjRDU2RESllBU3BnbGQzQUtSVG5NRFR2X292cmRONDdXMkVMTld6SWZReGhBZkEtY3BzX1F0bm1OdjU?oc=5\" target=\"_blank\">ISRO Online Space Course 2027 for free: Here's how colleges and students can join the Space Science Training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Education Times</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "ced79e297cd3de2d",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDl3T2VqN1NnR2E0MXFlM3ZrVk4yUXpjTGREQ2Y2Tm9sQXFUMGEwXzNlOERQVFZqdXRFZ0Y4VjdLZWQ0NzJQT2Q5OFBPampqQnBQYWxUUlpDaWtxbllqdHZoTW5oQTR6OXRPWk9iZzRVb2prM0NTdExsRFpObGlQQTc5bGttQQ?oc=5",
-      "title": "SpaceX Dragon returns to Earth with space-grown tissues, cancer samples and antibiotic-resistant bacteria - The Watchers - Watching the world evolve and transform",
-      "published_at": "2026-12-12T19:17:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDl3T2VqN1NnR2E0MXFlM3ZrVk4yUXpjTGREQ2Y2Tm9sQXFUMGEwXzNlOERQVFZqdXRFZ0Y4VjdLZWQ0NzJQT2Q5OFBPampqQnBQYWxUUlpDaWtxbllqdHZoTW5oQTR6OXRPWk9iZzRVb2prM0NTdExsRFpObGlQQTc5bGttQQ?oc=5\" target=\"_blank\">SpaceX Dragon returns to Earth with space-grown tissues, cancer samples and antibiotic-resistant bacteria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Watchers - Watching the world evolve and transform</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "f58a0a3c95d4dd28",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/hermesvector.bsky.social/post/3n4imbcxeo422",
-      "title": "@hermesvector.bsky.social on Bluesky",
-      "published_at": "2026-12-12T19:10:08.540Z",
-      "raw_excerpt": "SpaceX Super Heavy Booster Heads to Florida for Starship Launch SpaceX is shipping a Super Heavy booster from Texas to Florida ahead of the first Starship launch from the East Coast, targeted for January 2027.",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "df9e5145af68c963",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXFSbkVScExrZFR3cllqTmxoMlh0bHFLVXd1a196dGtGaGVRMlVMZ3F1Sk9zenB3TmxtMks0TUdQYVZPRVIyUG9FNC15c1JQZ21TWTJtcm1UbGdJYzRtNGxmM29vUFk0Sk51dUZTbU9HZFRUbUtoZTcwWTUzZHdYOFZ3VkNERlQxUS1paFhadnJ4djNUVnc?oc=5",
-      "title": "Starlink Mini 2 Orders Begin Shipping to First Customers - BASENOR",
-      "published_at": "2026-12-12T19:06:20.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXFSbkVScExrZFR3cllqTmxoMlh0bHFLVXd1a196dGtGaGVRMlVMZ3F1Sk9zenB3TmxtMks0TUdQYVZPRVIyUG9FNC15c1JQZ21TWTJtcm1UbGdJYzRtNGxmM29vUFk0Sk51dUZTbU9HZFRUbUtoZTcwWTUzZHdYOFZ3VkNERlQxUS1paFhadnJ4djNUVnc?oc=5\" target=\"_blank\">Starlink Mini 2 Orders Begin Shipping to First Customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BASENOR</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "b8ee9a40d75925a5",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWQxcWswY2Y3QzhxMk5sZjdjeGFseTBTd21Pakp1RGx1LXdrR2pQWTMyQi1XS2NtS1lJUUMzQnd2TFBhUzIwQThuU0RjZWVnUGV4cjRoUDU5d1hVTzd1SF9yYUVMUmwzbzlDMWFYdW9TTTQ2WHBudG9EUm9aekxQdVB1MXdsRWRkRkFERkZ5M3IxWVh3ckRxUXU2TDhmckN2dlZsOFA5dENnVHVneXJMN285a1JwTU9YT2JJcE1iNTJybWFaQmdrang3WQ?oc=5",
-      "title": "Byron Donalds enlists SpaceX, Blue Origin, and Amazon leaders for space transition panel - Florida Politics",
-      "published_at": "2026-12-12T19:05:20.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWQxcWswY2Y3QzhxMk5sZjdjeGFseTBTd21Pakp1RGx1LXdrR2pQWTMyQi1XS2NtS1lJUUMzQnd2TFBhUzIwQThuU0RjZWVnUGV4cjRoUDU5d1hVTzd1SF9yYUVMUmwzbzlDMWFYdW9TTTQ2WHBudG9EUm9aekxQdVB1MXdsRWRkRkFERkZ5M3IxWVh3ckRxUXU2TDhmckN2dlZsOFA5dENnVHVneXJMN285a1JwTU9YT2JJcE1iNTJybWFaQmdrang3WQ?oc=5\" target=\"_blank\">Byron Donalds enlists SpaceX, Blue Origin, and Amazon leaders for space transition panel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Florida Politics</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "89f6080a6fda5f4f",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/artemisatlas.space/post/3n4ilxdsgiy2b",
-      "title": "@artemisatlas.space on Bluesky",
-      "published_at": "2026-12-12T19:04:33.741Z",
-      "raw_excerpt": "Crew-13's Dragon docked to the ISS about 7 hours 50 minutes after launch Thursday, NASA's fastest launch-to-docking by a US spacecraft in station history. Aboard: astronauts Watkins and Delaney, CSA's Kutryk, and Roscosmos cosmonaut Teteryatnikov. #Spaceflight #NASA #ISS",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "7d4a379f469c00ad",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n4iluohzu32h",
-      "title": "@faabot.paxex.aero on Bluesky",
-      "published_at": "2026-12-12T19:03:03.743Z",
-      "raw_excerpt": "🚀 FAA Space Launch Plans - 12/1900 🚀 PLANNED LAUNCH/REENTRY: SPACEX TH-4, VANDENBERG SFB, CA PRIMARY: 12/14/26 0011Z-0454Z BACKUP: 12/15/26 0002Z-0445Z ROCKET LAB BLIZZARD, MID-ATLANTIC REGIONAL SPACEPORT, VA PRIMARY: 12/... More info in image. FAA Details.",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "06268e480d1fe8a5",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVN5ekRYN2xxUW9VQkxnUjdwNEVDeFlKamNKMFB6b19OWk5BektUNUx2YkRkZDBsZEY5TE9BdmhBbnd4bzBHSUJtZTJWMFNrOVBxWVBueUtnN09WMTIzQm9GclJWNFA5eWdDUjIzUlhjbERmUDJreXRCQXdwX2gxTVJUMHdjM0JJTUVIcnFrUGZycjdMeHQ0?oc=5",
-      "title": "Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills - Yahoo Finance",
-      "published_at": "2026-12-12T19:00:08.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVN5ekRYN2xxUW9VQkxnUjdwNEVDeFlKamNKMFB6b19OWk5BektUNUx2YkRkZDBsZEY5TE9BdmhBbnd4bzBHSUJtZTJWMFNrOVBxWVBueUtnN09WMTIzQm9GclJWNFA5eWdDUjIzUlhjbERmUDJreXRCQXdwX2gxTVJUMHdjM0JJTUVIcnFrUGZycjdMeHQ0?oc=5\" target=\"_blank\">Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "19aa4defd9e181bc",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/starport.im/post/3n4ilhkljit2u",
-      "title": "@starport.im on Bluesky",
-      "published_at": "2026-12-12T18:55:43.447Z",
-      "raw_excerpt": "USSF-321 on Falcon 9 Block 5 · SpaceX lifts off from Vandenberg Space Force Base: Sunday, December 13 at 4:11 PM PST (00:11 UTC). Where to watch it, tickets and tours, and an email alert before each launch: starport.im #RocketLaunch #SpaceX",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "7bcb3493767f3ec7",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/artificial-intelligence/openai-water-usage-report",
-      "title": "OpenAI Comes Clean About Its Water Usage",
-      "published_at": "2026-12-12T18:50:00.000Z",
-      "raw_excerpt": "OpenAI has released a new report on its water usage. While it’s not a complete accounting, it’s its most detailed data we’ve seen to date and gives us a clear idea of what’s driving its water consumption. The report goes to great lengths to hammer home that the water bill isn’t as bad as you probably thought, or indeed as it once was, touting its improvements in AI models’ efficiency. For starters: about 30 million median queries uses the same amount of water as a shower, the report said. And a half-liter water bottle is equivalent to 250,000 queries. Not too shabby, right? But immediately there are caveats: that estimate doesn’t include the water used to generate electricity, only the water directly used at a data center. And more interestingly, “median queries” is doing a lot of heavy lifting here, as there’s a clear divide in how different groups of people are using ChatGPT. Your typical customer using the chatbot as a glorified Google search isn’t even using a hundredth of a milliliter per query — 0.002 milliliters, to be precise — but “power users” in the 90th percentile are using 500 times that amount, working out to a whole milliliter of water per query. These might be people using AI for coding, extensive research, and other complex tasks. These power users are skewing the water usage data so heavily that the average query — as opposed to the median — is almost the same as the 90th percentile usage. And when you factor in the water that went into generating the electricity for these intensive queries, it adds another 11 milliliters, or about two teaspoons of water, to the bill. Scale that by the billions of queries, and the situation starts to sound more ominous. The paper doesn’t provide such an estimate for water directly, but it does with electricity, projecting that at a “hypothetical one billion queries, with the same mix as our study, would use less than 3 percent of the electricity that TVs in US homes use on an average day.” But a billion queries doe",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "8d5dac9513eb8401",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/news4sa.bsky.social/post/3n4ikujt25s2a",
-      "title": "@news4sa.bsky.social on Bluesky",
-      "published_at": "2026-12-12T18:45:05.649Z",
-      "raw_excerpt": "Texas parks officials say they’re struggling to protect wildlife and habitat at Boca Chica State Park, right next to Elon Musk’s SpaceX launch site. https://bit.ly/49SGYoB",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "4f062d2ac7177a2d",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAySDFVWW5sOU9PU0s0WFE3MjZpTEdiM0VPRjhTeGdOTTdsSFhFLWZfUUVzMmN6ckV4ZDFBZUJhMmxpbERKZzV1YXB5N293a21rcDZBUjNEa3pVQmV0UHYxSy1remgybjF0eVA4WTdhNE1EMnc2S2Jra2gyQXFmQWM?oc=5",
-      "title": "Former ISRO scientist stresses technology education, social awareness in schools - Telangana Today",
-      "published_at": "2026-12-12T18:33:03.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAySDFVWW5sOU9PU0s0WFE3MjZpTEdiM0VPRjhTeGdOTTdsSFhFLWZfUUVzMmN6ckV4ZDFBZUJhMmxpbERKZzV1YXB5N293a21rcDZBUjNEa3pVQmV0UHYxSy1remgybjF0eVA4WTdhNE1EMnc2S2Jra2gyQXFmQWM?oc=5\" target=\"_blank\">Former ISRO scientist stresses technology education, social awareness in schools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telangana Today</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "d352637772a1d1c3",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZkR1YnFfRHlRSy1lWXRvNURVdlBMclpZNEhESHRVWGQ1aGJGYnJVbGt1VXFEYmhvUDlLOFROdC05WHFxeEFIMlJpMkQzTmFoV3U1LUdqT0p6NTIwa3Y2dWt4ZzQ5N1VBUlJNenZtQlZOaWZueWROckZVT3lhbjloYndlaTZ3aWJqRjUtcXRoZmttbmFoZ2dBSVYxNWVvTVgwMUFYV0lMa0RaT1hpS1lxOVdlX1RZMnJ4aFlYTXB2cEFnRnppYXREQlQ4TE42YU83VW0tS01pT25tWl8yVWNVQU9FR04wcHV6MG5ISy1GN3hTOWc3LVpZaGpGMzB2by1VZjdIblhnYmo3TjQ?oc=5",
-      "title": "SpaceX seeking to quadruple launches as park officials struggle to protect wildlife - KABB",
-      "published_at": "2026-12-12T18:26:12.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZkR1YnFfRHlRSy1lWXRvNURVdlBMclpZNEhESHRVWGQ1aGJGYnJVbGt1VXFEYmhvUDlLOFROdC05WHFxeEFIMlJpMkQzTmFoV3U1LUdqT0p6NTIwa3Y2dWt4ZzQ5N1VBUlJNenZtQlZOaWZueWROckZVT3lhbjloYndlaTZ3aWJqRjUtcXRoZmttbmFoZ2dBSVYxNWVvTVgwMUFYV0lMa0RaT1hpS1lxOVdlX1RZMnJ4aFlYTXB2cEFnRnppYXREQlQ4TE42YU83VW0tS01pT25tWl8yVWNVQU9FR04wcHV6MG5ISy1GN3hTOWc3LVpZaGpGMzB2by1VZjdIblhnYmo3TjQ?oc=5\" target=\"_blank\">SpaceX seeking to quadruple launches as park officials struggle to protect wildlife</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KABB</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "377b7e51c815c04e",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/visitstarbase.bsky.social/post/3n4ij57vgdk2x",
-      "title": "@visitstarbase.bsky.social on Bluesky",
-      "published_at": "2026-12-12T18:14:11.342Z",
-      "raw_excerpt": "Booster 24 is in Florida. The barge You'll Thank Me Later entered Port Canaveral Saturday morning with the first Super Heavy booster to reach the state, engines not installed. Kennedy Space Center is next. SpaceX hasn't announced a launch date.",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "3a9254d65a8ba2de",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLUhBdWVfb051MDlMemZTQl9YV1I4bk5lTEE4bWdVX2hfSFNYcF9MNWFDMjlPSHMxenB6ZlpFVTlTLXYxa01BaWxSN21zYjV0Z2d0dVZRVFgwN29TZVN1WXdENlo4RHBDYXptREg1SG9XbExKWjM5N29ubE5wT3cwM0NfVHQyQXV4RHhNUUNwbXl0RmJBUnFNTVFmXzdORjl2Nm90RzFySEx1RUFjZmt1SG1DR1AtR2VxdFVFUmJUa3duUkk2a2x2dHBfRlRBdw?oc=5",
-      "title": "Video speed 2x of Starship booster arriving at the port. - Florida Today",
-      "published_at": "2026-12-12T18:11:33.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPLUhBdWVfb051MDlMemZTQl9YV1I4bk5lTEE4bWdVX2hfSFNYcF9MNWFDMjlPSHMxenB6ZlpFVTlTLXYxa01BaWxSN21zYjV0Z2d0dVZRVFgwN29TZVN1WXdENlo4RHBDYXptREg1SG9XbExKWjM5N29ubE5wT3cwM0NfVHQyQXV4RHhNUUNwbXl0RmJBUnFNTVFmXzdORjl2Nm90RzFySEx1RUFjZmt1SG1DR1AtR2VxdFVFUmJUa3duUkk2a2x2dHBfRlRBdw?oc=5\" target=\"_blank\">Video speed 2x of Starship booster arriving at the port.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Florida Today</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "e4c3b316931f826c",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/science-energy/crops-failing-climate-crisis-low-yields",
-      "title": "Crops Are Failing as the Climate Crisis Intensifies",
-      "published_at": "2026-12-12T17:52:00.000Z",
-      "raw_excerpt": "Across November, the global average temperature exceed two degrees Celsius above pre-industrial levels for the first time in recorded history, marking a grim milestone for the climate. Just months earlier, Europe recorded its hottest summer on record, with parched rivers revealing Roman ruins that had been submerged for centuries. Those same conditions led crops in the United Kingdom to fail at levels never before seen before, in what may be a dire portent of things to come across the word. According to the Guardian , agricultural failures brought about by severe heat and drought resulted in a devastating drop in crop yields, with total losses equivalent to $415 million across the UK. The newspaper notes that the overall yield of wheat, barley, oat, and oilseed fell by 6.4 percent compared to the ten-year average, a drop of 1.3 to 1.9 million metric tons, depending on the crop. Oat grain fared particularly poorly, with yields dropping to a low of 4.4 metric tons per hectare due to a dry season that began as early as April. “On 400 acres [162 hectares], I made a loss of £28,000 for the privilege of farming for grain coming in,” Cambridgeshire tenant farmer Tim Scott told the Guardian . For farmers like Scott, climate change isn’t an abstract concern, but a serious detriment to crop yields — and by extension, his livelihood. “The worry for all of us is what happens if next summer is like this year and the year after,” he explained. With 2027 slated to be even hotter than this year has been, it seems low yields could become the new normal — conditions which will force industrial agriculture the world over to adapt. “With this harvest officially confirmed as the worst on record, urgent action is needed to future proof our industry,” as chief executive of the Nature Friendly Farming Network Martin Lines told the Guardian . “This must be major wake-up call for politicians and the food industry.” More on climate change: United Nations Concedes That Efforts to Arrest Climat",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "902d769abf464953",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93b0RqQ001QlFkNk40WWVWTTdLdlBFOC1DU2oyWVMzQ21jYjlDNG85VG5hTGdrQndmTHJDSXlWbUJyVG1feFdoMV9jUkZHaFpydDkwNF9FelUzazBwQ1VKUDJSaGtIa1ZpZVhNeXlvZnNsSXlERXl3cg?oc=5",
-      "title": "Free SpaceX Shares for Trump Accounts: Who Actually Qualifies - Kiplinger",
-      "published_at": "2026-12-12T17:46:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE93b0RqQ001QlFkNk40WWVWTTdLdlBFOC1DU2oyWVMzQ21jYjlDNG85VG5hTGdrQndmTHJDSXlWbUJyVG1feFdoMV9jUkZHaFpydDkwNF9FelUzazBwQ1VKUDJSaGtIa1ZpZVhNeXlvZnNsSXlERXl3cg?oc=5\" target=\"_blank\">Free SpaceX Shares for Trump Accounts: Who Actually Qualifies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kiplinger</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
-      "consumed": true
-    },
-    {
-      "id": "6638c65df4dc068f",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhOXBXWjJkLUE4aG9RRjA5OGp2TjB3c3NLMjZRTEsxLWVBaWI1TUpBSXpCTklLMnRxdDlCNWhHVEltS1BKd2xkaFZwSW1NZHZhMnNDZzc0QUVkT0tiMkdnZXBQUlBHZFg5UUFiMkRCRkozVkk3ZW5CQTN6R2NTdzA?oc=5",
-      "title": "SpaceX’s First Florida Starship Booster Arrives - TeslaNorth.com",
-      "published_at": "2026-12-12T17:37:36.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBhOXBXWjJkLUE4aG9RRjA5OGp2TjB3c3NLMjZRTEsxLWVBaWI1TUpBSXpCTklLMnRxdDlCNWhHVEltS1BKd2xkaFZwSW1NZHZhMnNDZzc0QUVkT0tiMkdnZXBQUlBHZFg5UUFiMkRCRkozVkk3ZW5CQTN6R2NTdzA?oc=5\" target=\"_blank\">SpaceX’s First Florida Starship Booster Arrives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TeslaNorth.com</font>",
-      "fetched_at": "2026-12-12T22:45:06.076Z",
       "consumed": true
     }
   ]
