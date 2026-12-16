@@ -3323,4 +3323,42 @@ a newer entry if a lesson changes.
   all five updates were enrichments with no new crossfeed-eligible claim). Signals pass covered 13 of 17
   fetchable channels (dropped the europeanspaceflight.com/spacepolicyonline.com bare-site legs as
   harvester-duplicate domains); discovery pass ran an 8-query matrix covering the full required coverage.
+
+## Narrow re-check, ~2.4h gap, unfiltered full source list (2026-12-16, second)
+
+- 2026-12-16-F: Two genuinely new items were continuations of old items well outside both the 7-day dedup
+  and 30-day reinforcement windows (Boeing's Starliner-1 schedule, last touched Oct. 2; the Callisto
+  demonstrator's slip, last touched Oct. 29): per the literal "known to MCC" rule, drafted both as NEW items
+  rather than updates, cross-linking the earlier story via `secondary_urls`/prose rather than any update
+  mechanism, consistent with the Jio (2026-11-16-A) and Aerospacelab-factory-style precedents. A SpaceX
+  "small fire" at the Starbase Massey's test site (Reuters/Yahoo/wire pickups, extinguished, no injuries,
+  explicitly "unrelated to the vehicle or test") was judged below the inclusion bar entirely and left
+  undrafted: wide pickup alone doesn't clear the bar when the event itself is stated to be inconsequential.
+- 2026-12-16-G: A GeekWire-break story (Blue Origin renaming Blue Ring to Raven) had every mirror trace back
+  to the same two bylines (GeekWire's own Alan Boyle, also cross-posted to his personal cosmiclog.com under
+  his own byline, which does not count as a second source); WESH (a different outlet/byline) and YNUKtv
+  (independently written, no credit to GeekWire) gave the only two citable, independent sources once
+  GeekWire itself 403'd on every direct-fetch attempt. Worth checking a breaking story's syndication map for
+  a shared byline across "different" domains, not just a named credit line, before counting two mirrors as
+  independent.
+- 2026-12-16-H: Confirmed the standing JAXA/CNES story-ownership pattern once more: two further pickups of
+  European Spaceflight's own Callisto-delay scoop (orbital-wire.com, behindtheblack.com) both explicitly
+  credited "European Spaceflight" by name; used Andrew Parsonson's own matching Bluesky post (his own
+  channel, not the europeanspaceflight.com article a second time) to earn the `whitelist`/`observer` floor
+  instead, landing SNR 4 off a `crawl: "found_none"` with no independent pickup existing, the same
+  floor-survives-found_none mechanic as the Greenland/Starlink (2026-11-20-R) and Zvezda (2026-10-26-E)
+  cases.
+- 2026-12-16-I: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 5 new, 0
+  updated, 0 held"), 1542 items up from 1537. Confirmed via a direct `jq` read of all five new items'
+  `snr`/`category`/`impact` fields (CAS Space/Kinetica 1: SNR 4, aggregator base plus mainstream
+  corroboration; iSEE: SNR 4, trade base plus `corroboration_2plus`; Boeing/Starliner-1: SNR 5, first_party
+  ceiling off NASA's own release plus the SpacePolicyOnline whitelist floor; Blue Origin/Raven: SNR 4,
+  mainstream base plus informal corroboration; Callisto: SNR 4, whitelist `observer` floor surviving
+  `found_none`), and a `jq empty` parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates); held (19 entries) and registry-candidates were
+  both unchanged (no held entries; none of the five new items' companies, CAS Space/iSEE/United Launch
+  Alliance/CNES/DLR, had a registry profile, and Boeing/NASA/Blue Origin/JAXA's existing profiles carried no
+  organization-vitals or like-for-like field this schedule/product news touched). Signals pass covered 7 of
+  17 fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage. `bun run
+  build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
