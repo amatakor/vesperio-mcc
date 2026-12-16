@@ -19326,3 +19326,148 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   untouched (no held entries). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
 
+## Narrow re-check, ~6h20m gap, unfiltered full source list (2026-11-15)
+
+- 2026-11-15-A: A 73-candidate queue was almost entirely Starship Flight 15 ship-catch rehash
+  (already published 2026-11-14) and the 100th Electron/iQPS launch (already published 2026-11-14,
+  confirmed by matching the Launch Library mission title "The Mountain God Rises" to the existing
+  item despite the queue calling it "iQPS Launch 10" vs. the item's "10th dedicated Electron mission
+  for iQPS" framing); a Falcon 9 NROL-136 Launch Library entry was still NET Nov. 21, not yet flown.
+  Bluesky's "satellite constellation" search leg surfaced an AFU-commander Rassvet quote that an
+  items.json grep confirmed was already folded into the 2026-11-03 Rassvet-4 item's latest update
+  verbatim. A Yahoo Finance "Simply Wall St." AI-written piece flatly claimed SpaceX had "signaled
+  plans to retire Falcon 9," but a direct fetch found zero named source or SpaceX statement behind
+  it (just unattributed analyst synthesis); left undrafted per the never-state-an-unattributable-claim
+  rule rather than treat an AI-generated finance-site summary as reporting.
+- 2026-11-15-B: All 3 HTML-only sources (Planet Labs Pulse, BlackSky News, EUSPA procurement) and 14
+  of the 17 signals-pass fetchable channels (dropping Marcia Smith's spacepolicyonline.com site leg
+  and Andrew Parsonson's europeanspaceflight.com site leg as duplicates of this run's own harvested
+  feeds of the same two domains, both 304-unmodified, extending 2026-11-14-H) returned nothing newer
+  than the window start; RussianSpaceWeb's own page rendered a "November 24, 2026" dateline on a
+  Progress MS-36 preview despite the site's own "last updated November 13" stamp, a future-dated
+  rendering artifact in the same family as 2026-11-14-B, not evidence of real content from the future.
+- 2026-11-15-C: The 8-query discovery pass (full matrix) surfaced six stories that all traced to
+  items already published in prior sweeps (CesiumAstro Series D, Northwood Series C, Revolv Space
+  Series A, the France/Airbus-Thales IRIS contract, OHB's Sentinel-3 award, China's 29th Guowang
+  batch) plus one genuine new development: Bloomberg's Nov. 12 and Nov. 14 reporting (read via
+  Investing.com's Reuters pickup and a Yahoo Finance republish carrying the original Bloomberg
+  byline, Bloomberg's own domain 403'd on direct fetch both times) that SpaceX-Tesla merger talks
+  have advanced from the Oct. 20 "special committees formed" stage to negotiating price and control,
+  with a deal possibly announced as early as December to coincide with Tesla's Dec. 3 annual meeting.
+  Treated this as an attach-only update to the standing `2026-10-20-spacex-tesla-merger-committees`
+  living-document item (same ongoing merger-talks story, same pattern as the Starlink/Ukraine and
+  Rassvet sagas) rather than a new item, even though the gap since that item's last update is well
+  past 7 days: the dedup rule's day windows are for distinguishing discrete events, not for capping
+  how long a single continuing negotiation can keep accreting updates.
+- 2026-11-15-D: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 1
+  updated, 0 held"), 1252 items unchanged (update-only sweep). Confirmed via a direct `jq` read of
+  the merger-committees item's grown `sources` (11, up from 8) and `updates` (5, up from 4) arrays
+  with `snr`/`impact` correctly unchanged at 4/major (an attach-only patch, no score-moving fields
+  touched), and a `jq empty` parse check on all six touched data files (items, held, state,
+  source_ledger, sources, candidates); registry-candidates was untouched (no crossfeed block on an
+  update). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~9h gap, unfiltered full source list (2026-11-15, second)
+
+- 2026-11-15-E: A near-total-junk ~90-candidate queue (almost entirely Starship Flight 15 ship-catch
+  rehash, already published 2026-11-13/14, plus off-topic CGTN general-China and Futurism filler, zero
+  entries from any direct trade/IR/regulatory feed despite the harvester fetching all of them) confirms
+  2026-11-13-O's pattern once more: even a near-total-junk queue needs full per-candidate triage, but
+  this time it genuinely yielded nothing beyond one signals-pass find.
+- 2026-11-15-F: Re-checked the Star Vision/Oman Lens 20-satellite, $200M+ AI-constellation story flagged
+  in 2026-11-12-T for a dedicated re-check: SCMP still 403's on every direct fetch, but a targeted search
+  established "Oman Lens" is a distinct, pre-existing Omani startup (operates satellite OL-1, launched
+  2024 from China) from "Adasat Oman" (the signer on the already-published Nov. 2 StarVision/Space Silk
+  Road item). That distinction alone doesn't resolve whether the SCMP-reported 20-satellite/$200M+ deal
+  IS the same Nov. 2 Beijing state-visit agreement (same companies, same program name, same scholarship/
+  training numbers) reported from Oman Lens's angle, or a second, separate StarVision deal; left
+  undrafted again rather than risk either double-counting one deal or citing an unfetched SCMP figure
+  through content-mill mirrors. Worth a direct SpaceNews or SCMP fetch, or an Oman-side primary source,
+  before ruling either way.
+- 2026-11-15-G: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 1
+  updated, 0 held"), 1252 items unchanged (update-only sweep). Confirmed via a direct `jq` read of the
+  Cosmos 2612/ICEYE-X36 item's grown `sources` (19, up from 18) and `updates` (11, up from 10) arrays
+  with `snr` correctly unchanged at 4 (already at its non-first-party ceiling, no bump requested), and a
+  `jq empty` parse check on all six touched data files (items, state, source_ledger, sources,
+  candidates); held was untouched (no held entries; the update carried no crossfeed-eligible fact).
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Deep sweep (triggered by two prior zero-new sweeps), ~2h50m gap (2026-11-15, third)
+
+- 2026-11-15-H: A 957-candidate deep-mode queue (dominated by hundreds of Starship Flight 15
+  ship-catch and Vulcan/Amazon Leo return-to-flight rehash) still rewarded full per-candidate
+  triage: an IHI press release (ihi.co.jp, Nov. 12) disclosed a new SAR-satellite demonstration
+  lab in Tokyo and domestic assembly/testing of 2 of 4 ICEYE-procured satellites toward a
+  contract that could grow to 24, while Nikkei separately reported (not confirmed by IHI's own
+  page) a much larger 100-satellite/2030 dual-use ambition; led with IHI's own release and
+  attributed the bigger, unconfirmed figure to Nikkei by name rather than merging the two into
+  one stated fact, the same "first-party doesn't confirm the bigger number" caution as the
+  2026-10-16-M RATLOG case, just inverted (here the SECONDARY source has the bigger number).
+- 2026-11-15-I: Classed IHI's own ihi.co.jp press release `trade` rather than `first_party`,
+  pre-empting the anti-spoof domain check rather than spending a submit-reject cycle on it: IHI
+  has no `src/data/registry` organization entity, so there is no registry-recorded website for
+  the gate to match against, the same no-registry-host workaround as the 2026-10-22-L National
+  Academies case. Worth checking for a registry entity BEFORE attempting `first_party` on any
+  company's own domain, not just after a rejection.
+  Separately, a Payload-exclusive-shaped Canadian lunar-rover redesign story (CSA pivoting from
+  a 4-ton/2034 to a 2-ton/earlier design) had two apparent corroborating hits
+  (newspaceeconomy.ca, econotimes.com) that both explicitly stated "Payload reported" as their
+  own source; correctly treated as non-independent and scored `crawl: "found_none"` (honest SNR
+  2) rather than credited as `corroboration_2plus`, extending the wire-rewrite-collapse logic to
+  a case where the rewrite says so in its own text rather than needing title-similarity
+  detection.
+- 2026-11-15-J: A dozen-plus discovery-pass leads that read as fresh on first WebSearch snippet
+  (Pakistan's first foreign astronaut on Shenzhou-24, a Bridgit Mendler/Northwood profile piece,
+  Isaacman's MAX POWER remarks, a Lynk/Omnispace merger, Amazon's Globalstar acquisition, a
+  Globalstar-Rocket Lab FCC petition, France's IRIS contract, ESA/MaiaSpace's launcher-challenge
+  delay, AST SpaceMobile's Q3 "45 satellites by mid-2027" figure, Anduril's eclipse-tracking
+  demo) all traced via `items.json` id greps to stories already published across the past two
+  weeks; a bare WebSearch snippet reading "new" is not evidence against a prior sweep having
+  already caught it, especially during a Starship-Flight-15-saturated news cycle where
+  secondary/rewrite outlets keep re-dating old facts. The Pakistan/Shenzhou-24 "first foreign
+  astronaut on China's space station" story was left out of scope on a judgment call: a
+  government-to-government diplomatic/training cooperation with no stated commercial contract,
+  procurement, or market-access angle, distinct from the human-spaceflight carve-out's
+  commercial-primes test (Commercial Crew, CLD, Artemis awards) and the geopolitical category's
+  documented-commercial-angle requirement; flag for Florian if China/foreign-astronaut stories
+  like this should instead publish under the general "equal weight to Chinese activity" clause.
+- 2026-11-15-K: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2
+  new, 0 updated, 0 held"), 1254 items up from 1252. Confirmed via a direct `jq` read of both new
+  items' `snr`/`category`/`impact` fields (CSA lunar rover: SNR 2, trade base minus
+  `corroboration_none`, human-spaceflight/notable; IHI/ICEYE: SNR 4, trade base plus
+  `corroboration_2plus`, constellation/notable) and the sweep log's `signals`/`discovery` blocks
+  (15 channels checked, 12 discovery queries, mode "deep"). `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h41m gap, unfiltered full source list (2026-11-15, fourth)
+
+- 2026-11-15-L: ULA's Vulcan suffered the company's first outright launch failure since its 2006
+  founding on its Nov. 15 return-to-flight attempt, destroying all 40 Amazon Leo satellites aboard
+  about 10 minutes into flight (Centaur upper stage anomaly). Treated as an `update` to the
+  standing `2026-10-28-ula-vulcan-return-to-flight-nov13` item (same tracked launch event, now
+  resolved) rather than a new item, patching headline/explainer/impact from `notable` to `seismic`:
+  a flagship national-security launch vehicle's first-ever failure, grounding it again nine months
+  after its last anomaly and destroying a major customer's satellites, clears the same bar as "first
+  flight of a new orbital vehicle" (inverted) rather than a routine launch outcome. Led the patch on
+  Spaceflight Now's own direct-fetched article (trade) with Launch Library's independently-confirmed
+  "Launch Failure" status (aggregator/computed) as corroboration, plus SpacePolicyOnline (whitelist,
+  her own site) and CBS News (mainstream, direct fetch, carried Amazon's own on-record quote: "there
+  is risk with any launch... we believe they'll learn from this mission"); did not attest a
+  `flights_total` registry crossfeed fact since crossfeed blocks apply only to `newItems`, not
+  `updates`, per the draft schema.
+- 2026-11-15-M: Confirms 2026-11-14-H's signals-pass budget-rotation logic a second time: with
+  Marcia Smith's site and Andrew Parsonson's site each duplicating a domain the harvester already
+  fetched this run, dropping those two legs from the 17 fetchable channels left exactly 15 to fetch
+  within budget. Marco Langbroek's bluesky surfaced a Kosmos 2612/ICEYE-X36 maneuver detail that
+  read as fresh but an `items.json` grep of the open incident item's own `updates[]` confirmed it was
+  the identical fact an earlier same-day sweep had already attached; always diff a signals-pass find
+  against the target item's existing `updates[]` text, not just assume a new-sounding post is new.
+- 2026-11-15-N: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 2
+  updated, 0 held"), 1254 items unchanged (update-only sweep). Confirmed via a direct `jq` read of
+  the Vulcan item's patched `headline`/`impact` (seismic, up from notable) and grown `sources` (11,
+  up from 7) and `updates` (3, up from 2) arrays, and the Starlink/Ukraine item's grown `sources` (98,
+  up from 97) and `updates` (45, up from 44) arrays, plus a `jq empty` parse check on all six touched
+  data files (items, held, state, source_ledger, sources, candidates); registry-candidates was
+  untouched (no crossfeed block on either update). `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
+
