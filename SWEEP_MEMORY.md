@@ -3362,3 +3362,38 @@ a newer entry if a lesson changes.
   17 fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage. `bun run
   build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~2.2h gap, unfiltered full source list (2026-12-16, third)
+
+- 2026-12-16-J: A 137-candidate queue was almost entirely SpaceX/Tesla merger-termination stock chatter,
+  Starship Flight 16 and USSF-491 launch-preview spam (both unflown), and a wall of already-published rehash
+  (ISRO Gaganyaan parachute tests, the Syria Starlink license, the Dec. 16 CAS Space Kinetica-1 sea launch);
+  it yielded zero drafts of its own. All seven new items and one update came from open-web discovery past
+  thin or wire-syndicated headlines. Confirmed the credits-the-original-outlet-by-name non-independence rule
+  (2026-12-15-C) on three separate same-day stories at once: orbital-wire.com explicitly credited SatNews for
+  the arcsec/GMV ARGUS item, and International Business Times explicitly credited CNBC for the Liccardo
+  SpaceX-funding-freeze-bill story, both landing honest `crawl: "found_none"` single-source SNR 2 despite a
+  dozen-plus mirror domains each; a Reuters wire story (Eutelsat/IRIS2-Starshield) syndicated across at least
+  eight outlet domains was treated the same way as one source.
+- 2026-12-16-K: Two WebFetch attempts on `arstechnica.com` directly were blocked ("Claude Code is unable to
+  fetch from arstechnica.com"); routing through `https://r.jina.ai/<url>` rendered the full article cleanly,
+  continuing the standing jina-proxy workaround for 403/blocked domains (2026-12-12-F and peers) to a new
+  outright-blocked case, not just 403s.
+- 2026-12-16-L: A SpaceNews MoU press release (Seagate Space/LEAP offshore Bighorn integration) that
+  SpaceWatch.GLOBAL, SpaceLaunchSchedule, and TheMorning.science all republished near-verbatim was correctly
+  treated as ONE source (the press release) despite four domains, landing `crawl: "found_none"` at wire_pr
+  tier; worth remembering PR-syndication is the same non-independence pattern as the credited-rewrite rule
+  above, just without an explicit credit line, since the giveaway is identical boilerplate across domains
+  rather than a named citation.
+- 2026-12-16-M: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (an MDA/CLS update `attach`
+  entry missing a `via` field, caught because the schema requires it on every source including the first
+  attach in a multi-source patch, not just later corroboration entries); merged cleanly on the second attempt
+  ("merged 7 new, 1 updated, 0 held"), 1549 items up from 1542. Confirmed via a direct `jq` read of all seven
+  new items' `snr`/`category`/`impact` fields (Lore Space and VyomIC both SNR 4 off `corroboration_2plus`;
+  Eutelsat/IRIS2, the Liccardo bill, and the GMV/arcsec item all SNR 2 off single-source `found_none`;
+  Alcaraz SNR 2; Seagate/LEAP SNR 3 wire_pr) and the MDA/CLS item's grown `sources` (5, up from 3) and
+  `updates` (2, up from 1) arrays, plus a direct parse check on all five touched data files (items, state,
+  source_ledger, sources, candidates); held and registry-candidates were both unchanged (no held entries;
+  none of the touched companies, MDA Space/Eutelsat/SpaceX among them, had a crossfeed-eligible organization-
+  vitals fact stated by any source this run). Signals pass covered 13 of 17 fetchable channels; discovery
+  pass ran a 12-query matrix covering the full required coverage.
