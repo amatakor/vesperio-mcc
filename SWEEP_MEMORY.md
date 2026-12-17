@@ -93,86 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~6h gap, unfiltered full source list (2026-11-16)
-
-- 2026-11-16-A: A 61-candidate queue was almost entirely Starship Flight 15 ship-catch and Vulcan
-  failure rehash (both already published 2026-11-14/15), SpaceX/Tesla stock-reaction spam, and
-  bot-shaped Bluesky posts with no space content; the only genuine queue find was a Jio Platforms
-  launch-partner-talks story (ISRO, Skyroot Aerospace, and separately SpaceX) for its 1,600-satellite
-  broadband constellation, a concrete development on the standing June 19/July 17 Jio items (evaluation
-  stage, then technical clearance) now five months old, drafted as a new item rather than an update
-  since it was well outside both the 7-day and 30-day-reinforcement windows. The Mint-originated report
-  ("three people familiar with the matter") was treated as ordinary trade/mainstream reporting with
-  anonymous tipsters, not an unattributable rumour: Communications Today's own CT-bylined piece (no
-  Mint credit visible) led as `trade`, with Business Today's explicitly Mint-citing piece as independent
-  `mainstream` corroboration, landing a clean SNR 4.
-- 2026-11-16-B: A Starlust CEO interview (Meridian Space's Massimiliano Ladovaz, on the launch-capacity
-  crunch and a 2029 timeline prediction, with specific BryceTech figures) cleared the commentary bar on
-  substance despite being single-sourced (`crawl: "found_none"` after a genuine search); landed an
-  honest SNR 1 off Starlust's standing `informal` classification. Worth remembering a commentary item's
-  SNR can legitimately land at the floor (1) when the lead is informal and no corroboration exists; the
-  gate accepted it without complaint.
-- 2026-11-16-C: Re-read `scripts/finalize-sweep.ts` directly rather than relying on this file's dedup
-  precedents: the same-event dedup gate is category-agnostic only as a FALLBACK (shared source URL or
-  near-identical headline across categories); an exact-category match is still required for the
-  baseline same-company-plus-category trigger. Both new items' companies (SpaceX, ISRO) shared with
-  several same-window items only by DIFFERENT categories (product, financial, contract, launch vs. this
-  draft's constellation/launch), so no `dedup_distinct` was needed for the Jio item at all, and only two
-  entries (both same-category SpaceX+launch items) were needed for the Meridian commentary item. Worth
-  checking the actual category overlap before assuming a prolific-actor item needs a dozen preemptive
-  `dedup_distinct` entries; the crowded-field precedents in this file were all genuine same-category
-  collisions, not evidence the gate fires on company alone.
-- 2026-11-16-D: Confirmed the signals-pass budget-rotation logic (2026-11-14-H/2026-11-15-B) a third
-  time: Marcia Smith's spacepolicyonline.com and Andrew Parsonson's europeanspaceflight.com were both
-  already in this run's harvester health block (200 and 304-not-modified respectively), so their direct
-  site fetches were dropped from the 17-channel budget, leaving 15 fetched individually; nothing new
-  surfaced beyond a Langbroek Cosmos 2612 maneuver note already folded into the existing item by the
-  prior sweep.
-- 2026-11-16-E: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 0
-  updated, 0 held"), 1256 items up from 1254. Confirmed via a direct `jq` read of both new items'
-  `snr`/`snr_trace`/`category`/`impact`/`kind` fields (Jio: SNR 4, trade base plus `corroboration_2plus`;
-  Meridian: SNR 1, informal base, commentary) and the sweep log's two unrelated persistence-bump
-  `snr_movements` entries (Boost Mobile/EchoStar talks 2→3, STIF valve order 3→4). `bun run build` was
-  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~43m gap, unfiltered full source list (2026-11-16, second)
-
-- 2026-11-16-F: A near-total-rehash 30-candidate queue (Starship Flight 15 ship-catch, the Vulcan
-  failure, the SpaceX/Tesla merger talks, the Starlink/Ukraine saga, and a stale 11-day-old Nov. 5
-  France/Airbus-Thales IRIS contract resurfacing via two new outlets with no new figure) yielded
-  nothing from the queue itself, but Marcia Smith's bluesky (the signals pass, posted minutes before
-  this run's `now`) surfaced a genuinely fresh fact on the open Vulcan item: the FAA is requiring ULA
-  to conduct a mishap investigation and activated two Debris Response Areas after debris fell outside
-  the closed hazard zones. Her post linked a `faa.gov/newsroom/statements/general-statements` URL that
-  403'd on direct fetch (standing .gov block); a WebSearch corroboration crawl found only a
-  self-contradicting synthesis (one line claiming the FAA said it had no jurisdiction since this was a
-  "government mission," which is wrong for a commercial Amazon Leo payload and reads like conflation
-  with an unrelated earlier NSSL mishap-authority question) and no direct mainstream confirmation yet;
-  trusted Marcia Smith's own post over the WebSearch synthesis per the standing never-trust-a-
-  self-contradicting-synthesis-over-a-direct-source rule, folded in via `attach`+`patch` at her
-  standing `whitelist`/`observer` class, no `bump` (item capped at SNR 3 by a standing same-metric
-  dispute that survives rescores).
-- 2026-11-16-G: An 8-query discovery pass (full matrix) surfaced one genuine miss from an earlier
-  sweep: Reflect Orbital's Nov. 10 $73.5 million raise (total funding now over $100M), reported by
-  SpaceNews, the company's own site, and PV Tech, confirmed independently via the company's own X post
-  through the syndication endpoint. Classed the company's own `reflectorbital.com` press release
-  `trade` rather than `first_party` up front (no registry org profile exists for Reflect Orbital, so
-  there is no registry-recorded website for the anti-spoof gate to match against), extending the
-  2026-11-15-I/2026-10-22-L no-registry-host workaround. Drafted dated on the actual Nov. 10 event per
-  the standing predates-window chase-it exception rather than as a stale miss.
-- 2026-11-16-H: `bun scripts/finalize-sweep.ts` rejected the first draft attempt for listing
-  `europeanspaceflight.substack.com/feed` (the channel's `rss` value) in `signalsPass.checked`; the
-  gate matches against the channel's `url` field from `signals-context` (`europeanspaceflight.substack.com`,
-  no `/feed`), not the RSS endpoint actually fetched. Swapping to the bare `url` cleared it on the second
-  attempt ("merged 1 new, 1 updated, 0 held"), 1258 items up from 1257. Confirmed via a direct `jq` read
-  of the new Reflect Orbital item's `snr`/`snr_trace`/`category`/`impact` fields (SNR 4, trade base plus
-  `corroboration_2plus`, financial/notable) and the Vulcan item's grown `sources` (12, up from 11) and
-  `updates` (4, up from 3) arrays with `snr` correctly unchanged at 3 (dispute cap survives rescore), and
-  a direct `jq empty` parse check on all six touched data files (items, held, state, source_ledger,
-  sources, candidates); registry-candidates was untouched (no registry entity for Reflect Orbital, no
-  crossfeed block on the Vulcan update). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
-  procedure update.
-
 ## Narrow re-check, ~8.5h gap, unfiltered full source list (2026-11-17)
 
 - 2026-11-17-A: A 100-candidate queue was almost entirely Starship Flight 15 catch and Vulcan-failure
@@ -3397,3 +3317,66 @@ a newer entry if a lesson changes.
   none of the touched companies, MDA Space/Eutelsat/SpaceX among them, had a crossfeed-eligible organization-
   vitals fact stated by any source this run). Signals pass covered 13 of 17 fetchable channels; discovery
   pass ran a 12-query matrix covering the full required coverage.
+
+## Narrow re-check, ~7h07m gap, unfiltered full source list (2026-12-17)
+
+- 2026-12-17-A: A near-total-junk 98-candidate queue (SpaceX/Broadcom in-house AI chip reporting, dozens of
+  SpaceX stock price-target/analyst pieces for 2027, Four-states-sue-AI-industry litigation, repetitive
+  Bluesky launch-alert bot posts, stale Gaganyaan parachute-test rehash already published 2026-12-15)
+  yielded zero drafts of its own; both Launch Library candidates (Amazon Leo LF-04, Ariane 62/Metop-SG B1)
+  were still "Go for Launch" NET, not flown, confirming the standing 2026-12-14-A published_at-is-not-
+  launch-time caution again. All four genuinely new items came from the NASASpaceflight queue entry chased
+  past its thin excerpt, open-web discovery, and a direct Via Satellite fetch, not the bulk of the queue.
+- 2026-12-17-B: The Google News "Falcon 9 Slowdown Tests Pentagon's Launch Backup Plans" (Aviation Week,
+  via Vivienne Machi's own author-page leg) and a paywalled "public interest groups ask incoming Congress to
+  overturn Starmind" SpaceNews piece (surfaced via Jeff Foust's bluesky, which again resolved to
+  spacenewsinc.bsky.social's repost feed rather than his own posts, continuing the intermittent pattern since
+  2026-12-07-A) both stayed undrafted: the Google News redirect rendered a blank "Google News" shell on
+  WebFetch as usual, Aviation Week itself 404'd on every guessed URL, and the SpaceNews piece's own content
+  was paywalled beyond its opening sentence on direct fetch. A WebSearch synthesis filled in plausible
+  specifics for both (a named "launch acceleration initiative," a Congressional Review Act angle) that I
+  could not confirm against any directly-fetched primary text; left both out per the standing never-draft-
+  from-synthesis-of-an-unfetched-page rule rather than treat the synthesis as citable.
+- 2026-12-17-C: A Motley Fool "Bernstein says SpaceX will generate $792 billion in revenue by 2031" piece,
+  read in isolation, looked like a fresh same-day analyst call, but a WebSearch cross-check found the
+  identical $268 price target and orbital-data-center narrative already circulating across multiple outlets
+  from Dec. 3-4, strongly suggesting Fool's "what a $5,000 investment could be worth" framing recycles an
+  older Bernstein note rather than reporting a new one; left undrafted as a likely stale-content-resurfacing
+  case (extends 2026-12-13-A/2026-12-16-B) rather than publish a commentary item on an unconfirmed date.
+- 2026-12-17-D: `investors.viasat.com` (hosted IR subdomain) matched Viasat's registry-recorded
+  `www.viasat.com` on apex domain `viasat.com` and cleared as `first_party` on the first attempt, the same
+  subdomain-shares-apex pattern as Planet's `investors.planet.com` (2026-12-14-D); by contrast
+  `mda-en.investorroom.com` (a third-party-hosted IR platform, not a subdomain of MDA's own `mda.space`) did
+  NOT pass and was correctly classed `wire_pr`. Worth checking whether an IR press-release host is a true
+  subdomain of the registry apex (passes) versus a generic third-party IR-hosting domain like investorroom.com
+  or prnewswire.com (does not), not just whether the word "investor" appears in the hostname.
+- 2026-12-17-E: Josef Aschbacher's own bluesky post on the ESA IMM26 decision ("A historic day for Europe!
+  Ministers have adopted the Resolution on Boosting European Space Exploration...") earned a `whitelist`/
+  `self` floor, not `observer`: as ESA's Director General posting about ESA's own Council decision, he is
+  the concerned party speaking about itself, the same self-floor logic as the Vast/Max Haot case
+  (2026-11-18-I) extended from a corporate CEO to an institutional agency's director general.
+- 2026-12-17-F: An IMM26-adjacent "ESA members to meet to discuss European space governance" SpaceNews
+  repost (three major European space powers calling for a high-level ESA/European Commission governance
+  meeting) and a Kazakhstan/China KazSat-3R satellite deal that actually closed back on Dec. 8 at the Zhuhai
+  Airshow (found via a rotating non-US discovery query, not the queue) were each judged on their own
+  distinctness from the main IMM26 story and each other; chased KazSat-3R to its Dec. 8 signing date per the
+  standing predates-window exception for notable finds, landing a clean `corroboration_2plus` SNR 4 off two
+  independent Central Asia outlets (Times of Central Asia, Eurasianet) with no shared byline or credit line.
+- 2026-12-17-G: An OSHA $49,650 fine against a SpaceX construction contractor (Delta Fabrication & Machine)
+  over a fatal scaffolding fall at Starbase was left out of scope: it is a workplace-safety citation against
+  a construction subcontractor, not an orbital-safety incident or a fact about SpaceX's own space operations,
+  extending the standing data-center-subject-matter-travels-with-the-exclusion reasoning (2026-11-18-A) to
+  construction-labor citations at a launch site.
+- 2026-12-17-H: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (`crossfeed.facts[].value`
+  on the MDA Space `employees` field was attested as the string "more than 5,600" rather than a number);
+  merged cleanly on the second attempt ("merged 4 new, 1 updated, 0 held"), 1553 items up from 1549.
+  Confirmed via a direct `jq` read of all four new items' `snr`/`category`/`impact` fields (ESA IMM26: SNR 5
+  off the Aschbacher self-floor; MDA/CLS: SNR 4, wire_pr base plus `corroboration_2plus`; Viasat/ELEOSYS: SNR
+  5 first-party ceiling; KazSat-3R: SNR 4, mainstream base plus `corroboration_2plus`) and the Rocket
+  Lab/Iridium item's grown `sources` (14, up from 12) and `updates` (7, up from 6) arrays, the sweep log's one
+  unrelated persistence-bump `snr_movements` entry, the MDA employees fact landing correctly in
+  `registry-candidates.json` as a `null_fill` pending entry, and a `jq empty` parse check on all seven touched
+  data files (items, held, state, source_ledger, sources, candidates, registry-candidates); held (19 entries)
+  was unchanged. Signals pass covered 11 of 17 fetchable channels; discovery pass ran an 8-query matrix
+  covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
