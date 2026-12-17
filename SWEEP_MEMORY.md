@@ -3495,3 +3495,57 @@ a newer entry if a lesson changes.
   schema despite CLAUDE.md's organization-self-population rule naming `parent_org` on deal close). Signals pass
   covered 13 of 17 fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h gap, unfiltered full source list (2026-12-17, fifth)
+
+- 2026-12-17-S: A near-total-junk 79-candidate queue (SpaceX/Tesla stock chatter, dozens of Bluesky launch-alert
+  bot posts for the unflown Dec. 20-21 Kuaizhou 11/Long March 8A/Ariane 62 missions, Futurism/BBC/entertainment
+  filler) yielded two genuinely new items via Via Satellite queue entries read past their thin excerpts (Airbus/
+  OHB's German missile-warning satellite contract; the ArianeGroup/MaiaSpace CEO swap, found via Andrew
+  Parsonson's own signals-pass bluesky post rather than the queue's europeanspaceflight.com entry, which was a
+  harvester duplicate). The Airbus item's headline Via Satellite excerpt gave no dollar figure, but a direct
+  WebSearch for the contract surfaced that Germany's Bundestag approved a 2.7 billion euro SBMD program budget the
+  day before (Dec. 16); worth the general reminder to search past a thin trade-press contract headline for the
+  budget/appropriations vote that usually accompanies a European defense satellite award, since that is where the
+  stated value needed for a `major` impact call often lives.
+- 2026-12-17-T: Confirmed the FCC's Dec. 17 open meeting agenda item from the standing 2026-12-17-Q "scheduled to
+  vote" entry actually adopted (NPRM on satellite reciprocity opened for comment, FCC 26-89) via Via Satellite and
+  Tech Times once the meeting itself happened; folded in as a no-bump attach+patch enrichment on the existing
+  Nov. 24 item rather than a new item, since adopting the NPRM doesn't change any rule yet. The meeting's second,
+  unrelated agenda item (a new Part 102 "light licensing" framework for shared spectrum, including satellite earth
+  stations) was a genuinely separate, citable new item once confirmed via a second direct search
+  ("FCC light licensing framework spectrum sharing satellite"), since the FCC's own agenda bundles unrelated
+  dockets into one open meeting; worth treating each open-meeting agenda item as its own candidate rather than
+  assuming one Via Satellite article covers one event.
+- 2026-12-17-U: The signals pass (15 of 17 fetchable channels; europeanspaceflight.com and spacepolicyonline.com
+  site legs dropped as harvester-duplicate domains, europeanspaceflight.substack.com 403'd) surfaced three finds
+  that traced to copy already captured by the prior same-day sweep before any draft was written: Josef
+  Aschbacher's ESA Warsaw-centre post (already in the 353rd Council budget item), and Jeff Foust's/
+  SpacePolicyOnline's NASA Authorization Act House-passage posts (already folded into the Dec. 8 item's Dec. 17
+  update, including the "Senate could act by unanimous consent" detail). Checking the targeted item's current
+  `explainer`/`updates[]` content before drafting an attach, not just the headline topic match, avoided two
+  redundant patches.
+- 2026-12-17-V: A McKinley Acquisition Corp/Space-Eyes SPAC bridge-financing 8-K read like a fresh space-sector
+  deal from the queue's SEC EDGAR entry, but Space-Eyes turned out to be a ground-based AI counter-drone/
+  geospatial-intelligence systems integrator (radar, RF, EO/IR and satellite inputs fused via its own "CATE"
+  engine), not a space operator or manufacturer; left out of scope on the same product-category-decides-scope
+  judgment as HallTech (2026-11-19-F) and Antares Nuclear (2026-12-16-C), despite the SPAC's own name ("Space-
+  Eyes") and satellite-data usage. A McDowell Jonathan's Space Report issue and an ESA EOGS/ICEYE-Leonardo
+  contract-award release both surfaced in discovery but traced to September-dated original announcements;
+  neither was drafted.
+- 2026-12-17-W: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (one tagline at 157 chars and one
+  ArianeGroup newsroom source misclassified `first_party`, since ArianeGroup's registry-recorded website is
+  `ariane.group`, not `newsroom.arianespace.com`, reclassified to `wire_pr`); three more single-tagline-overlength
+  rejections followed (141, 170, 154 chars, each caught one at a time since the gate reports only the first
+  violation); merged cleanly on the fifth attempt ("merged 4 new, 5 updated, 0 held"), 1566 items up from 1562.
+  Confirmed via a direct `jq` read of all four new items' `snr`/`category`/`impact` fields (FCC light licensing
+  and York Space autonomy both SNR 4 trade-base plus `corroboration_2plus`; Airbus/OHB JEWEL SNR 4,
+  contract/major; ArianeGroup/MaiaSpace SNR 4, launch/notable) and all five updated items' grown `sources`/
+  `updates` arrays (Starmind: 17 sources/10 updates; FCC reciprocity NPRM: 6 sources/1 update; NRECA/BEAD letter:
+  5 sources/2 updates; Starbase Louisiana: 3 sources/1 update; Cerberus/Republic Space: 4 sources/1 update), plus
+  a `jq empty` parse check on all seven touched data files (items, held, state, source_ledger, sources,
+  candidates, registry-candidates); held (19 entries) and registry-candidates (3 entries) were both unchanged (no
+  held entries; none of the four new items' companies, including Airbus Defence and Space and ArianeGroup despite
+  both having registry organization profiles, had a crossfeed-eligible org-vitals fact stated by any source this
+  run). Signals pass covered 15 of 17 fetchable channels; discovery pass ran an 8-query matrix covering the full
+  required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
