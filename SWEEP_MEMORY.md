@@ -3421,3 +3421,38 @@ a newer entry if a lesson changes.
   searches were run, the fetchable leg alone covered the budget. Discovery pass ran a 12-query matrix well
   beyond the required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
   update.
+
+## Narrow re-check, ~8.3h gap, unfiltered full source list (2026-12-17, third)
+
+- 2026-12-17-M: A Spire Global IR year-end "Closes 2026 With Multi-Year Contract Wins" press release read like a fresh
+  roundup but every headline figure in it ($33.2M NOAA radio-occultation task order, the ~$28M TMATE hyperspectral-
+  sounder award, the EUMETSAT >4M-euro renewal) traced exactly to already-published items (Sept 22, Aug 26, Aug 25
+  respectively) once checked against `items.json`; left the whole release undrafted rather than publish a self-
+  congratulatory digest of old facts. Worth the general reminder that a company's own year-end "wins" release is
+  worth a `items.json` figure-by-figure check before drafting, not just a scope/novelty read of the headline.
+- 2026-12-17-N: A Vantor/SATIM Sentry SAR-integration release (vantor.com, first_party) landed 9 days after Vantor's
+  own Dec 8 Space Sentry launch item and a NASA MUSE "instrument assembly complete, spectrograph focused" NASA-blog
+  post (dated, names SpaceX as launch provider) both got different calls on the same underlying question, whether a
+  follow-on/incremental program update is a dateable "event" per CLAUDE.md's science/product scope: the Vantor one
+  (a concrete new capability shipping January 2027) drafted as a new item with `dedup_distinct` against the Dec 8
+  launch; the MUSE one was left undrafted as routine schedule-confirmation/assembly progress, not one of science's
+  named event types (launch, arrival, landing, provider selection, anomaly). A NASA Terra "final image, ends 27
+  years of Earth observation" piece was also left undrafted as a retrospective/evergreen feature with no commercial-
+  operator angle stated in any source, extending the evergreen-explainer exclusion to a legacy government EO
+  satellite's retirement coverage specifically.
+- 2026-12-17-O: Checking `items.json` by company+keyword before drafting caught four duplicates this run (Blue
+  Origin's $10B round, Planet's €450M EU defense deal, Satellogic's NewSat sale, MDA's CLS acquisition, and the
+  EMSA/Airbus/EUSI contract all surfaced fresh-looking in discovery-pass searches but were already published), and
+  a fifth near-miss (a Defense Post "IRIS2 could offer Starshield alternative" piece was the identical Eutelsat-CEO
+  claim already published the day before under a different headline). `bun scripts/finalize-sweep.ts` rejected the
+  first draft attempt (`draft.coverage` entries must be category names, not tags, e.g. "eo" is invalid; and a new
+  SpaceX+launch item needs `dedup_distinct` against every same-company-plus-category item in the trailing 7 days,
+  not just the most recent one: USSF-491 needed entries against both the Dec 13 USSF-321 AND the Dec 11 NROL-53
+  launches); merged cleanly on the second attempt ("merged 5 new, 5 updated, 0 held"), 1559 items up from 1554.
+  Confirmed via a direct `jq` read of all five new items' `snr`/`category`/`impact` fields and all five updated
+  items' grown `sources`/`updates` arrays, plus a `jq empty` parse check on all seven touched data files (items,
+  held, state, source_ledger, sources, candidates, registry-candidates); held (19 entries) and registry-candidates
+  (3 entries) were both unchanged (no held entries; none of the five new items attested a crossfeed fact despite
+  MDA Space, ESA, and Vantor all having registry profiles, since none of the sourced facts matched a crossfeed-
+  eligible field). Signals pass covered 13 of 17 fetchable channels; discovery pass ran an 8-query matrix covering
+  the full required coverage.
