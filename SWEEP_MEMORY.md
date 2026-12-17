@@ -3380,3 +3380,44 @@ a newer entry if a lesson changes.
   was unchanged. Signals pass covered 11 of 17 fetchable channels; discovery pass ran an 8-query matrix
   covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
+
+## Narrow re-check, ~4h23m gap, unfiltered full source list (2026-12-17, second)
+
+- 2026-12-17-I: A ~100-candidate queue (SpaceX/Tesla merger-termination reaction a week-plus late, SpaceX/
+  Broadcom in-house AI chip reporting denied same-day by Musk, Trump-Account share-lockup-waiver chatter, a
+  four-states-sue-AI-industry suit naming SpaceX alongside OpenAI/Anthropic/Google/Meta as a terrestrial-AI
+  legal matter) yielded zero drafts of its own; a Fox Weather "SpaceX to deorbit 1,000 Starlink satellites"
+  piece and an FCC "orbital data centers" National Law Review recap both traced to already-published events
+  (the Dec. 1 ground-contact-rule deorbit, the Nov. 25 Starmind FCC authorization) once fetched directly.
+  Grepping `items.json` by headline keyword before drafting (not by the item's own `date` field, which stays
+  at creation and doesn't move with later `updates[]`) caught a near-miss: a German DLR/BST/Reflex
+  Aerospace inspector-effector-satellite contract read as a fresh signals-pass find via Caleb Henry's bluesky
+  but was already published Dec. 10 under a differently-worded headline.
+- 2026-12-17-J: The sweep's one new item came from a RussianSpaceWeb.com signals-pass fetch surfacing "Crew
+  vehicle prototype lost in drop test" (Russia's Orel/PTK NP capsule, destroyed in a Dec. 7 unpiloted
+  parachute drop test per defence24.com and other outlets): judged OUT of scope and left undrafted, extending
+  the standing China Shenzhou/Tiangong precedent (2026-10-25-H, 2026-11-20-C) to a Russian government-only
+  crew-vehicle program with no stated commercial-contractor angle. The actual new item, ISRO's U R Rao
+  Satellite Centre Nov. 30 EOI to outsource Assembly, Integration and Testing of 30 spacecraft to Indian
+  industry, came from a discovery-pass query and was chased to its real issue date per the predates-window
+  exception; its only directly-fetched source (thepeoplesboard.com) isn't an established trade outlet, so it
+  was classed `informal` rather than `trade`, landing an honest SNR 1 with no modifiers (the `found_none`
+  corroboration penalty did not additionally lower it, since informal's base tier is already the floor).
+- 2026-12-17-K: A genuine, well-sourced update (two official House records: the Republican Cloakroom's own
+  vote sheet and Rep. Jennifer McClellan's `.house.gov` release) confirmed the NASA Authorization Act of 2026
+  (H.R. 7273) passed the House 413-10 on Dec. 16, surfaced via Jeff Foust's bluesky resolving correctly to
+  his own posts this run (not `spacenewsinc.bsky.social`'s repost feed, continuing the intermittent pattern
+  from 2026-12-07-A and peers) and independently confirmed by Marcia Smith's bluesky in real time. Patched
+  onto the standing Dec. 8 committee-deal item as a no-bump `attach`+`patch` enrichment (already at its
+  official_record SNR 5 ceiling) rather than a new item, since it's the same legislative process continuing.
+- 2026-12-17-L: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 1
+  updated, 0 held"), 1554 items up from 1553. Confirmed via a direct `jq` read of the new ISRO item's
+  `snr`/`snr_trace`/`category`/`impact` fields and the NASA Authorization Act item's grown `sources` (6, up
+  from 4) and `updates` (1) arrays, plus a `jq empty` parse check on all six touched data files (items, held,
+  state, source_ledger, sources, candidates); held and registry-candidates were untouched (no held entries;
+  the ISRO item's crossfeed note correctly stated no organization-vitals metric was touched despite ISRO
+  having a registry profile). Signals pass covered 14 of 17 fetchable channels (dropped the two bare-site
+  legs duplicating this run's own harvester feed fetches; `europeanspaceflight.substack.com` 403'd); no X
+  searches were run, the fetchable leg alone covered the budget. Discovery pass ran a 12-query matrix well
+  beyond the required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
