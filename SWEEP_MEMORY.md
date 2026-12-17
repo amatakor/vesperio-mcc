@@ -3456,3 +3456,42 @@ a newer entry if a lesson changes.
   MDA Space, ESA, and Vantor all having registry profiles, since none of the sourced facts matched a crossfeed-
   eligible field). Signals pass covered 13 of 17 fetchable channels; discovery pass ran an 8-query matrix covering
   the full required coverage.
+
+## Narrow re-check, ~3h12m gap, unfiltered full source list (2026-12-17, fourth)
+
+- 2026-12-17-P: An Iridium 8-K (`Item 2.01`/`5.01`, filed same-day under the SEC EDGAR IRDM feed in the candidate
+  queue, excerpt alone gave no financial figures) turned out to be the Rocket Lab/Iridium $8 billion merger's actual
+  closing, not a routine filing: fetching the main 8-K document and its `ex9901` exhibit directly gave the full
+  consummation terms ($27.00 cash + 0.4000 Rocket Lab shares per Iridium share, Nasdaq delisting, Form 15 planned).
+  Folded into the standing June 29 seismic item as an `attach`-only update (already at its SNR 5 ceiling, so no
+  `bump`/`rescore` needed) with a full headline and explainer rewrite from "agrees to acquire" to "completes
+  acquisition", rather than a new item, continuing the pattern of treating an ongoing M&A saga's stages (signing,
+  shareholder vote, financing, FCC approval, closing) as one item's `updates[]`, not separate items. Worth
+  remembering that a bare SEC filing index with generic item-type codes (`2.01`, `5.01`, `3.01`) and no visible
+  dollar figures can still be the day's biggest story; fetch the actual 8-K body and its exhibits, not just the
+  index page, before judging a filing thin.
+- 2026-12-17-Q: The Dec. 17 FCC open meeting (satellite reciprocity NPRM + light licensing R&O, both scheduled
+  10:30am-12:30pm ET) could not be confirmed as adopted from any directly-fetched source during this run: every
+  search result was pre-meeting "scheduled to vote" coverage, and a `docs.fcc.gov` PDF guessed from a search hit
+  turned out to be an unrelated August 2026 NPRM (FCC 26-51, direct-to-device unlicensed spectrum) with a
+  coincidentally similar subject. Left both items undrafted rather than assume the vote passed as scheduled; worth
+  re-checking next sweep once the adopted order/NPRM is actually published. A Starlink "debris-producing satellite
+  anomaly" story from a discovery-pass search also turned out to be dated December 17, **2025** (a year stale) once
+  cross-checked against a second search; always confirm a search hit's year, not just its month/day, before
+  treating it as current.
+- 2026-12-17-R: Two same-company-plus-category dedup collisions required `dedup_distinct` on the first attempt's
+  rejection: Planet/contract against both the Dec. 10 EU defense deal and the Dec. 14 Brazil Federal Police renewal
+  (a new, unrelated U.S. Navy maritime contract), and SpaceX/regulatory against both the Dec. 15 Syria Starlink
+  license and the Dec. 16 House Democrats funding-freeze bill (a new Starbase Louisiana permit-timeline story from
+  Gwynne Shotwell's own Dec. 16 town hall remarks). `bun scripts/finalize-sweep.ts` merged cleanly on the second
+  attempt ("merged 3 new, 3 updated, 0 held"), 1562 items up from 1559. Confirmed via a direct `jq` read of all
+  three new items' `snr`/`impact`/`category` fields (Planet/Navy SNR 5 first-party ceiling; Starbase Louisiana and
+  EU/GOVSATCOM both SNR 4 off `corroboration_2plus`) and the three updated items' grown `sources`/`updates` arrays
+  (Rocket Lab/Iridium: 18 sources, 8 updates; BlackSky Gen-3-6 launch: 1 new source; EU sanctions: 1 new source),
+  plus a `jq empty` parse check on all seven touched data files (items, held, state, source_ledger, sources,
+  candidates, registry-candidates); held (19 entries) and registry-candidates were both unchanged (no held entries;
+  none of the three new items' companies had a crossfeed-eligible organization-vitals metric stated, and the
+  Rocket Lab/Iridium completion update has no crossfeed mechanism available on `updates[]` entries in the current
+  schema despite CLAUDE.md's organization-self-population rule naming `parent_org` on deal close). Signals pass
+  covered 13 of 17 fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
