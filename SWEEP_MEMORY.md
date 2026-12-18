@@ -3465,3 +3465,40 @@ a newer entry if a lesson changes.
   crossfeed-eligible registry fact stated by any source this run). Signals pass covered 12 of 17 fetchable
   channels; discovery pass ran an 8-query matrix covering the full required coverage. `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~8h gap, unfiltered full source list (2026-12-18, fourth)
+
+- 2026-12-18-D: An institutional account's own custom-domain Bluesky handle (ESA Operations,
+  `operations.esa.int`, DNS-verified) still fails `first_party` anti-spoof: the gate checks the URL's
+  actual host (`bsky.app`), not the handle, so a `bsky.app/profile/operations.esa.int/post/...` URL
+  reclassifies to `informal`, the same `x.com`-never-matches-the-registry-domain shape as the Blue
+  Origin case (2026-12-07-G) extended from a corporate X account to an institutional Bluesky one. The
+  whitelisted signals person who reposted/quoted it (Andrew Jones, via his own `andrewjonesspace.
+  bsky.social` post) still earns the `whitelist`/`observer` floor normally (base 1 to 4), landing a
+  clean SNR 4 even though finalize-sweep's title-collapse logic merged both `bsky.app` URLs into one
+  `same_domain` corroboration unit in the sweep log (both sources still recorded in `sources[]`, the
+  collapse only affects the corroboration count, not which sources are kept).
+- 2026-12-18-E: Andrew Jones's bluesky feed (`andrewjonesspace.bsky.social`, a fetchable signals
+  channel) surfaced the sweep's one genuine find via a repost of ESA Operations' own corrective thread,
+  not the harvested queue or discovery pass: BepiColombo's MOSIF sunshield separation, initially
+  reported successful off Dec. 16 telemetry, was corrected Dec. 18 to still be attached. A WebSearch
+  synthesis of the same story produced flatly contradictory one-line summaries across different
+  queries (one claiming the shield "ultimately" separated successfully, another confirming the
+  retraction); only a direct fetch of the actual ESA Operations Bluesky thread (via the public
+  `getAuthorFeed` API, not a search snippet) settled it, extending the standing
+  never-trust-a-synthesis-over-a-direct-fetch caution to a case where the synthesis itself flip-flopped
+  between queries on the same fact.
+- 2026-12-18-F: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the ESA Operations
+  `bsky.app` host-mismatch above) and a second attempt on one tagline at 143 chars; merged cleanly on
+  the third attempt ("merged 3 new, 1 updated, 0 held"), 1571 items up from 1568. Confirmed via a direct
+  `jq` read of all three new items' `snr`/`category`/`impact` fields (BepiColombo: SNR 4 off the
+  whitelist observer floor; ESA/Thales Alenia Gateway module: SNR 4, trade base plus
+  `corroboration_2plus`; China space-security centers: SNR 4, mainstream base plus
+  `corroboration_2plus`) and the MetOp-SG-B1 item's grown `sources` (2, up from 1) and new `updates`
+  entry (a no-bump attach on an Ariane 62 ground-infrastructure scrub, already at its first-party SNR 5
+  ceiling), the sweep log's `corroboration_collapses` entry, and a direct parse check on all five
+  touched data files (items, state, source_ledger, sources, candidates); held was untouched (no held
+  entries; none of the three new items' companies/entities had a like-for-like crossfeed metric this
+  run). Signals pass covered 7 of 17 fetchable channels (dropped the three months-stale bluesky legs
+  plus harvester-duplicate sites); discovery pass ran an 8-query matrix covering the full required
+  coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
