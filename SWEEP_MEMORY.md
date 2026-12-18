@@ -3502,3 +3502,43 @@ a newer entry if a lesson changes.
   run). Signals pass covered 7 of 17 fetchable channels (dropped the three months-stale bluesky legs
   plus harvester-duplicate sites); discovery pass ran an 8-query matrix covering the full required
   coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~3h40m gap, unfiltered full source list (2026-12-18, fifth)
+
+- 2026-12-18-G: Non-US `.gov` official-record hosts without a literal `.gov` TLD fail
+  `isOfficialHost` even for a state government's own release: `weare.sa.gov.au` (South
+  Australia's government news site) was rejected as `official_record` since the anti-spoof
+  check is `host.endsWith(".gov")` plus a fixed allowlist, neither of which covers `.gov.au`
+  (or presumably other `.gov.<cc>` ccTLD governments); reclassifying to `trade` cleared it.
+  Worth remembering for any non-US state/national government domain that isn't already on
+  `FIXED_OFFICIAL_HOSTS`.
+- 2026-12-18-H: A fifth near-total-junk queue (SpaceX/Tesla stock chatter, Musk's share-
+  donation coverage, Starship Flight 16 launch-preview spam, ISRO 2026-recap listicles) still
+  yielded two genuine queue leads chased past thin excerpts: the Office of Space Commerce's
+  first-ever CRADA to ingest LeoLabs' commercial radar data into TraCSS's production system
+  (NOAA CRSRA source), and South Australia's final native-vegetation-regulation approval for
+  Southern Launch's Whalers Way spaceport (found via a bare Google News headline; the
+  government's own `weare.sa.gov.au` release, an ABC-News-credited Kiosknews mirror, Capital
+  Brief, and orbital-wire.com together gave a well-sourced SNR 4). Confirmed the standing
+  stale-content trap a fourth time: a "Starlink debris-producing anomaly" discovery hit is the
+  same year-old Dec. 2025 Starlink-35956 event already discarded three times
+  (2026-12-09-C/2026-12-12-F/2026-12-13-C). A BlackSky Gen-3 first-light press release read
+  like a fresh find but was already folded into the existing Dec. 14 Rocket Lab/BlackSky
+  Gen-3-6 item by an earlier sweep the same day; grepping the item's own `updates[]` caught it
+  before drafting a duplicate attach. China's Space Origin "$14.9M seed" queue headline traced
+  to the same Dec. 1 round already published (`2026-12-01-space-origin-bluestar1-seed-funding`).
+  A Russian Defense Minister Belousov statement vowing to triple Russia's "space cluster" by
+  2030 was left undrafted as a forward-looking goal with no new dateable commercial fact beyond
+  the already-covered Rassvet lag.
+- 2026-12-18-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the
+  `weare.sa.gov.au` official_record host mismatch above); merged cleanly on the second attempt
+  ("merged 2 new, 1 updated, 0 held"), 1573 items up from 1571. Confirmed via a direct `jq` read
+  of both new items' `snr`/`snr_trace`/`category`/`impact` fields (LeoLabs/OSC: SNR 5,
+  official_record ceiling; Southern Launch: SNR 4, trade base plus `corroboration_2plus` from 4
+  sources) and the ESA 353rd Council item's grown `sources` (4, up from 2) and new `updates`
+  entry (EOGS's additional 177 million euros), plus a `jq` parse check on all six touched data
+  files (items, held, state, source_ledger, sources, candidates); held (19 entries) was
+  unchanged (no held entries; neither new item's company, LeoLabs or Southern Launch, had a
+  registry profile with a like-for-like crossfeed metric). Signals pass covered 6 of 17
+  fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
