@@ -19551,3 +19551,117 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   crossfeed block on the Vulcan update). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
 
+## Narrow re-check, ~8.5h gap, unfiltered full source list (2026-11-17)
+
+- 2026-11-17-A: A 100-candidate queue was almost entirely Starship Flight 15 catch and Vulcan-failure
+  stock/political rehash (SpaceX data centers, Tesla-merger chatter, FAA Starbase comment-period
+  updates already folded into the standing EIS item, an xAI/SpaceXAI Mississippi turbine permit ruling
+  that is data-center, not space), but five Via Satellite/SpaceNews/wire-service stories the harvester
+  queued without obvious rehash markers (ICEYE Gen5, Umbra's next 7 launches, LeoLabs/FishEye, Meridian
+  Space's antenna validation, SpaceNukes' Los Alamos facility) plus a TransAstra capture-bag press
+  release from the incidents+regulation feed all turned out to be genuine, un-published same-day news:
+  full per-candidate triage stayed worth it even when the top of the queue reads as 95% rehash.
+- 2026-11-17-B: The Bluesky `bsky.app/profile/<handle>` pages WebFetch renders are an empty JS shell
+  (confirmed across 6+ distinct signals-pass channels this run, not a one-off); the AT Protocol public
+  API endpoint `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=10`
+  returns real post text, timestamps, and (on request) the post's `uri` (`at://did:.../app.bsky.feed.post/<rkey>`)
+  from which the citable `https://bsky.app/profile/<handle>/post/<rkey>` permalink is constructed. Use
+  this API for every signals-pass Bluesky channel instead of fetching the profile page directly; it is
+  how this run surfaced Andrew Jones's (whitelisted, observer-floor) Galactic Energy Huoniao-6 post.
+- 2026-11-17-C: ICEYE's Gen5 SAR satellite announcement (a new product generation with new specs) and
+  the standing `2026-11-12-ihi-domestic-sar-satellite-assembly` item (IHI assembling existing-generation
+  ICEYE-designed satellites toward an older supply contract) share company+category+a sub-7-day gap but
+  are genuinely distinct events; `dedup_distinct` with a one-line reason cleared the gate on the first
+  retry. The `explainer.tagline` 140-char cap bit six of nine drafted items this run (all written to
+  ~150-185 chars before trimming); write taglines tighter the first time, closer to ~120 chars, to avoid
+  the multi-round trim-and-retry cycle.
+- 2026-11-17-D: `bun scripts/finalize-sweep.ts` merged cleanly on the fourth attempt (three prior
+  rejections: one dedup match, five consecutive tagline-length rejections resolved one item at a time
+  since the gate reports only the first violation per run) with "merged 9 new, 0 updated, 0 held", 1267
+  items up from 1258. Confirmed via a direct `jq` read of all nine new items' `snr`/`category`/`impact`
+  fields (ICEYE Gen5: SNR 5 first-party ceiling; Umbra, LeoLabs/FishEye, TransAstra, Galactic Energy: SNR
+  4; Meridian, SpaceNukes, UK MOD Starshield, Ramaphosa/BEE: SNR 2 off a `found_none` corroboration
+  penalty), and a direct `jq empty` parse check on all six touched data files (items, held, state,
+  source_ledger, sources, candidates); held and registry-candidates were untouched (no held entries, no
+  registry entities for any of the nine companies to crossfeed against). `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~11h gap, unfiltered full source list (2026-11-17, second)
+
+- 2026-11-17-E: Thales Alenia Space's own press release for "Space Cargo Unlimited and Thales Alenia
+  Space unveil details of their alliance" (thalesaleniaspace.com, registry-domain-matched first_party)
+  turned out to be dated December 2, 2022, the original contract-signing announcement, with a different
+  timeline (2-3 month missions, late-2025 target) than today's actual Space Tech Expo Bremen unveiling
+  (1,200L/2.5kW/six-month-mission REV1 specs, 2028-2030 target). A first-party page surfaced by searching
+  the exact company+product name can be the WRONG, years-stale document even when its domain passes
+  every anti-spoof check; led with Payload's and Aviation Week's direct, same-day trade coverage instead
+  and left the 2022 release unused. Worth checking a first-party press release's own dateline against the
+  event being drafted, not just its domain, before trusting it as today's source.
+- 2026-11-17-F: NATO's own nato.int article was pre-emptively classed `trade`, not `official_record` or
+  `first_party`, since NATO (like ESA-less institutions UK MOD, France's DGA, and EU bodies in prior
+  entries) has no `src/data/registry` entity for the anti-spoof host check to match against; a second,
+  independently-written trade outlet (defence-industry.eu) gave `corroboration_2plus` cleanly. Worth
+  extending the standing no-registry-host workaround to NATO specifically.
+- 2026-11-17-G: A near-total-junk ~124-candidate queue (SpaceX stock-reaction/13F-filing spam, Starship
+  Flight 15 and Vulcan-failure rehash, dozens of off-topic CGTN/Futurism/Federal-Register entries) still
+  buried a seismic find in a single queue headline: ICEYE's own 2.05 billion euro public tender offer for
+  Avio, found via the queue's lone europeanspaceflight.com entry and independently confirmed by Il Sole 24
+  Ore, Bloomberg (403'd, used only via search snippets), and Rafal Modrzewski's own X post. ICEYE's own
+  `iceye.com` press release (found via a targeted WebSearch, not the queue) gave the full first-party
+  figures and reached the direct-source SNR 5 ceiling despite being an unsolicited, unaccepted bid still
+  needing five countries' regulatory clearance.
+- 2026-11-17-H: Seven further genuinely new, same-day items (REV1, Ramon.Space Series B, Firefly/QASCOM,
+  SEOPS/Stoke Nova, Asynchronics seed, Cosmo Bee/D-Orbit, the $985M NSSL Lane 2 contract mod, and a Delta
+  CEO Bastian Starlink-dismissal commentary piece) all came from direct Payload/SpaceNews/trade queue
+  entries or a Google-News redirect chased to its originating outlet (ClearanceJobs, Defense Daily for the
+  NSSL item; Yahoo Finance/View from the Wing for the Bastian commentary), not the discovery or signals
+  passes. The NSSL item's own ClearanceJobs/Defense Daily leads stated no per-company dollar breakdown and
+  no funds obligated; left that split out entirely rather than infer one from a WebSearch synthesis that
+  cited unconfirmed per-company figures.
+- 2026-11-17-I: The same-company-plus-category dedup heuristic fired five separate ways across this
+  draft's ten items (ICEYE/financial vs. the Nov 11 Greece/HIIF item; Thales Alenia/product vs. the Nov 12
+  OwlO Cloud item; Firefly/contract vs. the Nov 10 Synspective deal; D-Orbit/product vs. the Nov 16
+  SpaceComputer demo; SpaceX/contract vs. the Nov 10 Singulus order; and three separate SpaceX/product
+  collisions on the Bastian commentary alone). Pre-empting all of them from a `jq` scan of the full Nov
+  10-17 window by category, rather than drafting first and reacting to rejections, got a clean first-attempt
+  merge ("merged 10 new, 0 updated, 0 held", 1278 items up from 1268).
+
+## Narrow re-check, ~29min gap, unfiltered full source list (2026-11-17, third)
+
+- 2026-11-17-J: `candidates-context`'s `window_start` can sit well before `sweep-context`'s `lastSweep`
+  (here, two full days earlier) even in `mode: "normal"`; the candidates queue is a global, independently-
+  windowed cursor, not keyed to this run's own gap, so a short-gap sweep can still see a wide queue window.
+  Worked from the queue's own output as instructed regardless of the mismatch.
+- 2026-11-17-K: A 17-candidate queue, 29 minutes after a 10-item merge, was entirely rehash/noise: unflown
+  USSF-317 preview spam (Bluesky FAA bot, Google News, Launch Library), stale Starship-catch rehash, two
+  separate investor-13F-disclosure stock pieces (Tepper's $518M SpaceX bet, Berkshire/Nvidia stake moves,
+  both the standing investor-position-not-a-company-transaction exclusion), and a Musk "SpaceX assumes
+  zero sales to OpenAI" remark (SpaceX's terrestrial AI/compute business, out of scope per the standing
+  2026-11-06-H exclusion). A Havana Times "Cuban police prepare block-by-block Starlink offensive" piece
+  was judged out of scope on a fresh instance of the pattern: it is Cuba's domestic crackdown on citizens'
+  unauthorized Starlink antennas (censorship/contraband enforcement), with explicitly "no official
+  confirmation" of a nationwide operation, not an operator or government statement about commercial
+  service policy; flag for Florian if cross-border Starlink-access-crackdown stories like this should
+  publish anyway under the geopolitical category.
+- 2026-11-17-L: All three mandatory HTML sources (Planet Labs, BlackSky, EUSPA procurement) and 14 of 17
+  fetchable signals channels (dropping Parsonson's site+substack and Marcia Smith's site legs as
+  harvester-duplicate domains, both 304-not-modified) traced entirely to already-published items;
+  confirmed via direct `items.json` greps rather than assumption (Parsonson's ICEYE/Avio bid and Avio/
+  Vega-C Christmas-Day items, Andrew Jones' Galactic Energy Huoniao-6 post, and SpacePolicyOnline's FAA/
+  Vulcan mishap-investigation note were all already in the feed verbatim). A SpacePolicyOnline post merely
+  linking the Senate Appropriations Committee's just-unveiled FY2027 defense bill, with no space-specific
+  figure in the post itself, led to a WebSearch rabbit hole (Golden Dome cut to $9.4B) that never produced
+  a directly-fetched source with a Space Force/NSSL-specific breakdown; left undrafted as a
+  still-unveiled, not-yet-passed appropriations bill with no independently confirmed space line item,
+  not a missed story.
+- 2026-11-17-M: The 8-query discovery pass's lone genuine find (Freezz Italia's ESA IRIS2 Low-LEO VLEO
+  direct-to-device Consolidation Phase contract, via a Google-indexed IRW-Press/ACCESS Newswire release)
+  had a dozen-plus mirrors (German, Spanish, Italian, English) but all traced to the same one wire
+  release; no SpaceNews/Payload/European Spaceflight pickup existed on a dedicated second search, landing
+  an honest `crawl: "found_none"` wire_pr-base SNR 3. The new item's only shared element with two
+  unrelated same-week ESA items (MaiaSpace launcher-challenge delay, Thales Alenia/TeQuantS quantum
+  contract) was company "ESA" + category `contract`; two `dedup_distinct` entries cleared the standing
+  heuristic on the second attempt. `bun scripts/finalize-sweep.ts` merged cleanly on the second attempt
+  ("merged 1 new, 0 updated, 0 held"), 1279 items up from 1278. `bun run build` was not attempted, per
+  the 2026-09-09 CLAUDE.md procedure update.
+
