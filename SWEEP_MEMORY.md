@@ -3542,3 +3542,36 @@ a newer entry if a lesson changes.
   registry profile with a like-for-like crossfeed metric). Signals pass covered 6 of 17
   fetchable channels; discovery pass ran an 8-query matrix covering the full required coverage.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h gap, unfiltered full source list (2026-12-18, sixth)
+
+- 2026-12-18-J: A BIS.gov press-release URL (`bis.gov/press-release/commerce-announces-series-rules-modernize-space-related-export-controls`)
+  returned a completely stale cached page on WebFetch (dated Oct. 17, 2024, a different, earlier rule), while the
+  `r.jina.ai` proxy on the same-topic `state.gov` URL correctly returned today's actual Dec. 18, 2026 release
+  (a new ITAR interim final rule de-controlling satellite separation/docking/SSA/debris-mitigation hardware
+  under the "90-Day ITAR Sprint"); a Wiley.law and a Legal500 "ITAR revisions" alert surfaced by the same search
+  were also stale (Oct. 2024 and Nov. 2026 pieces about different USML categories). Worth the general reminder
+  that a .gov press-release domain can itself serve a stale/wrong cached page on direct WebFetch even when a
+  proxy on the identical URL returns the correct current content; cross-check a fetched government page's own
+  stated date before trusting it, the same discipline already applied to search-engine snippets.
+  A near-total-junk ~83-candidate queue (SpaceX/Tesla-merger stock chatter, unflown Starship Flight 16/Amazon
+  Leo LF-04 launch previews, Trump-Account SpaceX-share coverage, a Terra-satellite "on this day" retrospective)
+  still yielded two queue-sourced items via Via Satellite (Ovzon's largest-ever NATO terminal order, Swissto12's
+  CDR for Astrum Space's NEASTAR-1) and two discovery-pass finds (Galactic Energy's Firebird-6/Huoniao-6 5 km
+  VTVL hop test, chased to china-in-space.com/Global Times/China Times/Prensa Latina once the queue's bare
+  Launch Library "Yaogan 50-05" entry and an unrelated Google redirect both turned out to be a different story;
+  the State Dept ITAR rule above). A same-day Via Satellite "MDA Space Signs Multi-Year Chorus Contract" piece
+  and a Gwara Media "Ukraine Govsatcom" piece both traced to stories an earlier sweep the same day had already
+  published (the Dec. 17 MDA/India Chorus contract, the Dec. 17 EU/Govsatcom-Ukraine item); neither added a new
+  fact so both were left unattached rather than patched for the sake of attaching something.
+- 2026-12-18-K: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new, 0 updated, 0
+  held"), 1577 items up from 1573. Confirmed via a direct `jq` read of all four new items' `snr`/`category`/
+  `impact` fields (State Dept ITAR rule: SNR 5, official_record ceiling, regulatory/major; Galactic Energy,
+  Ovzon, and Swissto12/Astrum all SNR 4 off `corroboration_2plus`) and a `jq empty` parse check on all seven
+  touched data files (items, held, state, source_ledger, sources, candidates, registry-candidates); held (19
+  entries) and registry-candidates were both unchanged (no held entries; Galactic Energy has a registry profile
+  but this item touched no crossfeed-eligible organization-vitals field, and Ovzon/Swissto12/Astrum Space have
+  none). Signals pass covered 11 of 17 fetchable channels (dropped the three months-stale bluesky legs plus
+  europeanspaceflight.com/.substack.com as harvester-duplicate domains); every signals find traced to items
+  already published by this same day's earlier sweeps. Discovery pass ran a 10-query matrix covering the full
+  required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
