@@ -3441,3 +3441,32 @@ a newer entry if a lesson changes.
   new item's crossfeed facts list was empty with a note, since Frequency Electronics has no registry profile
   and the undisclosed-customer contract isn't a like-for-like metric anyway). `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4.3h gap, unfiltered full source list (2026-12-19, second)
+
+- 2026-12-19-E: A 45-candidate queue was almost entirely unflown Starship Flight 16 preview spam (NET Dec.
+  20) and the already-published Amazon Leo LF-04 launch recirculating across a dozen Bluesky/Google News
+  posts; it yielded nothing of its own. Both genuine finds came from the discovery pass past thin headlines:
+  an FCC Further Notice of Proposed Rulemaking (published Federal Register Dec. 10, found via federalregister.gov
+  through the `r.jina.ai` proxy after the bare URL redirected to an unblock page) proposing 1,450 MHz of
+  Ku-/Ka-band plus 138.25 GHz of D-band satellite spectrum, distinct from the already-published Dec. 17
+  'light licensing' order and Nov. 24 reciprocity NPRM; and ESA's Dec. 16 contract with Munich's NeuralAgent
+  to lead CASAS phase one (a Business Wire release, reclassified `wire_pr` since NeuralAgent has no registry
+  profile), independently corroborated by Military Aerospace's own Dec. 11 writeup (itself predating the
+  Business Wire release, still counted as independent since it names its own facts rather than crediting the
+  release).
+- 2026-12-19-F: A Space Epoch "XZH/XZY-H heavy rocket reveal" lead (Russian tech blogs ixbt.com/echo.msk.ru,
+  Dec. 10) could not be safely drafted: a direct-language follow-up search for a Chinese source instead
+  surfaced a different caiwennews.com piece describing Space Epoch's *existing* Ceres-1/Pallas-1 ("谷神星"/
+  "智神星") lineup at the same Zhuhai Airshow, with no confirmation the XZH/XZY-H names in the Russian
+  coverage actually belong to Space Epoch rather than a conflated/mistranslated company. Left entirely
+  undrafted per the standing never-draft-from-synthesis-of-an-unfetched-page rule rather than guess which
+  company the reveal belongs to.
+- 2026-12-19-G: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 1
+  updated, 0 held"), 1582 items up from 1580. Confirmed via a direct `jq` read of both new items' `snr`/
+  `category`/`impact` fields (FCC Spectrum Abundance FNPRM: SNR 5, official_record ceiling off
+  federalregister.gov; ESA/NeuralAgent CASAS: SNR 4, `wire_pr` base plus `corroboration_2plus`) and the
+  Dec. 18 ITAR export-control item's grown `sources` (3, up from 2), plus a `jq empty` parse check on all
+  seven touched data files (items, held, state, source_ledger, sources, candidates, registry-candidates);
+  held (19 entries) was unchanged. Signals pass covered 10 of 17 fetchable channels; discovery pass ran the
+  full 8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
