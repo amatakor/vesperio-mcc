@@ -3470,3 +3470,47 @@ a newer entry if a lesson changes.
   seven touched data files (items, held, state, source_ledger, sources, candidates, registry-candidates);
   held (19 entries) was unchanged. Signals pass covered 10 of 17 fetchable channels; discovery pass ran the
   full 8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4.25h gap, unfiltered full source list (2026-12-19, third)
+
+- 2026-12-19-H: A near-total-junk 47-candidate queue (Starship Flight 16 launch-preview spam across a dozen
+  Bluesky bots and Google News hits, the already-published Amazon Leo LF-04 launch recirculating across
+  WESH/Starlust/The News International, SpaceX stock-forecast/analyst-note chatter) yielded nothing of its
+  own. Two candidates needed a direct fetch to rule out rather than drafted: "Berkshire Hathaway Owns $700
+  Million of SpaceX" (Motley Fool) traced, once fetched via WebSearch-plus-direct-outlet, to a pure
+  look-through calculation off Berkshire's Alphabet stake, not a disclosed Berkshire transaction or a named
+  analyst's call, so it cleared no financial-event or commentary bar and was left out; a "GM carjacking
+  patent" Futurism piece was off-topic entirely (terrestrial automotive, no space nexus) despite surfacing
+  in the same Bluesky-search-sourced batch as genuine SpaceX items.
+- 2026-12-19-I: The signals pass (16 of 17 fetchable channels; europeanspaceflight.com bare site dropped as
+  a harvester RSS duplicate) surfaced five finds that all traced to facts an earlier sweep the same day had
+  already folded in before any draft was written: SaxaVord's 35% UK-government stake (already attached to
+  the Nov. 9 item as of today), ICEYE/Avio's CONSOB suspension (already in the item's Dec. 17 update),
+  the Ariane 62 ground-infra scrub (already an update on the MetOp-SG-B1 item, including the next-attempt
+  date), and ESA's Gateway-module habitation repurposing (already fully stated in the Dec. 17 item's own
+  copy). Checking each candidate's CURRENT content (not just whether an item with a matching headline
+  exists) before drafting an attach, per the standing diff-against-current-copy practice, caught all four
+  without wasting a corroboration crawl. Vivienne Machi's Dec. 18 "USSF Taps SpaceX, ULA" byline resurfaced
+  again and was left undrafted a second time per the 2026-12-19-B precedent from the same day's first sweep.
+- 2026-12-19-J: The sweep's one new item, Starlink's 1 Gbps Aviation Performance Kit for business jets,
+  came from the discovery pass's financial-round query, not the queue: `starlink.com` rendered its usual
+  blank JS shell and `cdn.syndication.twimg.com` 403'd on Musk's own reply post (continuing 2026-12-19-C
+  the same day), so no first-party or whitelist-adjacent source was reachable; led with a directly-fetched
+  Yahoo Finance mainstream piece, corroborated by two more directly-fetched outlets (AVI-GO, a trade
+  aviation-industry site, and Tesla North, an enthusiast blog classed `informal`), landing a clean SNR 4
+  off `corroboration_2plus`. Deliberately left a third candidate corroboration source, basenor.com, out of
+  the scoring sources entirely despite it also carrying consistent, directly-fetched facts: the standing
+  2026-11-27-G precedent flags basenor.com as a low-quality content-farm domain to treat as unreliable by
+  default, and two cleaner independent sources already cleared `corroboration_2plus` without it. Called
+  `impact: "notable"` rather than `major` despite the literal "demonstrated first-of-kind capability offered
+  on commercial terms" shape (1 Gbps doubling the prior 500 Mbps business-jet ceiling, explicit $20,000/
+  $12,500-per-month pricing): no source stated this is the first gigabit-class aviation WiFi industry-wide,
+  only that it doubles Starlink's own prior ceiling, so the lower-tier call applied per the standing
+  when-torn-pick-the-lower-one rule. `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt
+  ("merged 1 new, 0 updated, 0 held"), 1583 items up from 1582. Confirmed via a direct `jq` read of the new
+  item's `snr`/`snr_trace`/`category`/`impact` fields (SNR 4, mainstream base plus `corroboration_2plus`,
+  product/notable) and a `jq empty` parse check on all six touched data files (items, held, state,
+  source_ledger, sources, candidates); held (19 entries) and registry-candidates were both unchanged (no
+  held entries; the new item's crossfeed note correctly stated no registry-tracked metric was touched).
+  Discovery pass ran an 8-query matrix covering the full required coverage. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
