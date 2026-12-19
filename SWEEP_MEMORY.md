@@ -93,172 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~8h gap, unfiltered full source list (2026-11-18)
-
-- 2026-11-18-A: Cameron County commissioners voting 3-2 against a public hearing on SpaceX's tax
-  abatement request for its $24 billion Starbase data center/gas-plant plant was left entirely out of
-  scope, extending the 2026-11-06-H/2026-11-10-A terrestrial-AI/compute-business exclusion from the
-  compute-deal financial stories themselves to a LOCAL TAX dispute whose subject is squarely that same
-  excluded data center (no launch, satellite, or EO/connectivity angle at all); a same-day Politico piece
-  on the data center's Texas air permit was excluded on the identical reasoning. Worth remembering the
-  exclusion travels with the data-center subject matter, not just with "financial event" framing.
-- 2026-11-18-B: A third ESA+`contract` same-company-plus-category dedup collision this week (against the
-  Nov. 12 MaiaSpace launcher-challenge delay, the Nov. 16 Thales Alenia/TeQuantS quantum contract, and
-  the Nov. 17 Freezz Italia IRIS2 item, all three at once) confirms ESA's prolific contract cadence now
-  needs the same pre-emptive multi-entry `dedup_distinct` treatment as SpaceX; a brand-new OHB/ClearSpace-1
-  debris-removal contract needed three entries in one draft to clear on the second attempt.
-- 2026-11-18-C: ULA's CEO is now Mark Peller, not Tory Bruno (who resigned per earlier entries); Aviation
-  Week's Nov. 17 Vivienne Machi byline quoting him on the Vulcan anomaly investigation ("centers around
-  core stage booster... powered by a pair of BE-4 engines") reads as pointing toward the engines, while
-  the same day's Ars Technica piece (citing ULA's own statement) says the early data "may not be due to
-  BE-4 engines" and instead describes low booster performance causing early stage separation; folded both
-  readings into the item's `what_happened`/`why_it_matters` attributed to their outlets rather than picking
-  one, per the standing metric-mismatch-is-annotated-not-punished rule. The item's SNR correctly held at 3
-  (the standing same-metric dispute cap survives the rescore).
-- 2026-11-18-D: Texas's frozen $109M Starlink BEAD award (standing Aug. 12 item) got a genuine escalation
-  via Fortune: Gina Hinojosa, who sued Abbott for his Musk emails and unseated him in the Nov. 3 election
-  to become Texas's first Latina governor, and incoming AG Nathan Johnson have both pledged to investigate
-  the broadband office's shift from calling satellite "non-reliable" to funding Starlink as possible
-  favoritism. Worth watching next sweep for Hinojosa's own campaign-trail "data center freeze" pledge
-  (per the same Fortune piece's sourcing) materializing as an actual state action against the Cameron
-  County-adjacent Terafab/Starbase buildout, which would be a genuinely new, in-scope regulatory fact
-  distinct from the out-of-scope tax-abatement vote itself.
-- 2026-11-18-E: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on the triple ESA+contract
-  dedup collision above; merged cleanly on the second attempt ("merged 5 new, 4 updated, 0 held"), 1284
-  items up from 1279. Confirmed via a direct `jq` read of all five new items' `snr`/`impact`/`category`
-  fields and all four updated items' grown `sources`/`updates` arrays (Vulcan: 15 sources/5 updates, SNR
-  held at 3; Texas BEAD: 2 sources/1 update, SNR 3 to 4; AST SpaceMobile/Firefly: 8 sources/5 updates, SNR
-  held at 5; SpaceX/Apollo financing: 10 sources/7 updates, SNR held at 4), the sweep log's three unrelated
-  persistence-bump `snr_movements` entries, and a `jq empty` parse check on all six touched data files
-  (items, held, state, source_ledger, sources, candidates). `bun run build` was not attempted, per the
-  2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~3h42m gap, unfiltered full source list (2026-11-18, second)
-
-- 2026-11-18-F: `scoring.whitelist: "observer"` on a commentary item needs an actual source entry
-  classed `whitelist` under a verified-active signals.json channel in that item's `scoring.sources`;
-  attesting the floor off a trade outlet's report of a whitelisted analyst's (Tim Farrar) X quote,
-  with no fetchable copy of his own channel confirming it, gets rejected ("the floor is earned by
-  membership, not attested"). Setting `whitelist: null` and letting the plain trade-base-plus-
-  corroboration math run (Light Reading lead, a Stocktwits/Yahoo Finance mirror as the second
-  distinct source) still landed a clean SNR 4; worth remembering the floor requires citing the
-  person's own channel, not just a report of what they said elsewhere, even when they are genuinely
-  signals.json-whitelisted and the quote is corroborated across multiple direct fetches.
-- 2026-11-18-G: A near-total-junk 28-candidate queue (SpaceX/Tesla stock and merger-speculation
-  chatter, Starship-catch and Vulcan-failure rehash already published 2026-11-14/15/18) still
-  yielded one genuine commentary gap via the open-web discovery pass, not the queue: analyst Tim
-  Farrar's X post (quoted identically across three independently-fetched trade outlets) urging Musk
-  to guarantee 50+ Falcon 9 flights/year to third parties after Vulcan's failure. Also confirmed a
-  WebSearch-synthesis fabrication the standing pattern predicts: a search result flatly claimed "the
-  Space Force suspended Vulcan launches for NSSL" following the failure, but a direct CNBC fetch
-  showed the real fact is a pre-existing Pentagon certification hold pending that mission's outcome,
-  not a new suspension triggered by the failure. All three mandatory HTML-only sources (Planet Labs
-  Pulse, BlackSky News, EUSPA procurement) traced to already-published or already-judged-too-thin
-  ground (BlackSky's Nov. 10 MoD contract, the EUSPA Space Traffic Coordination Platform listing
-  flagged thin on 2026-10-24-H).
-- 2026-11-18-H: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on the whitelist-
-  floor misuse above; merged cleanly on the second attempt ("merged 1 new, 3 updated, 0 held"), 1285
-  items up from 1284. Confirmed via a direct `jq` read of the new Farrar item's `snr`/`snr_trace`/
-  `category`/`impact`/`kind` fields and all three updated items' grown `sources`/`updates` arrays
-  (FAA Starbase EIS: 5 sources, 2 updates; Starlink/Ukraine: 99 sources, 46 updates; Starship Flight
-  15: 14 sources, 4 updates). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
-  procedure update.
-
-## Narrow re-check, ~10.5h gap, unfiltered full source list (2026-11-18, third)
-
-- 2026-11-18-I: A signals-pass X search for Vast CEO Max Haot (not on any fetchable channel type,
-  only `x`) surfaced a real, substantive update to the open Nov. 4 Axiom/Vast lawsuit item sitting
-  at a single-sourced SNR 2: Haot's own X post explaining the disputed mission-planning document
-  came from a subcontractor shared with Axiom and that Vast had already corrected and resubmitted
-  it to NASA, plus an on-record denial ("Vast did not take anything from Axiom, and any suggestion
-  otherwise is false."). `x.com` itself now 402s on direct WebFetch (a new failure mode, previously
-  just login-walled); the public syndication endpoint
-  (`cdn.syndication.twimg.com/tweet-result?id=<status_id>&token=a`) still returned the verbatim
-  (truncated) text and was enough to cite. Classing the post `whitelist`/`self` (Max Haot's org
-  "Vast" matches the item's own `companies` array; he is the concerned party speaking about its own
-  conduct) plus a genuine third source (Starlust) moved the item via `rescore` from SNR 2 to 5 in
-  one pass (`corroboration_2plus` +1, `whitelist_floor` self +1, both applied on top of the
-  unchanged mainstream base 3). Worth remembering the self/observer whitelist floor applies to a
-  company's own denial/defense statement just as readily as to a plain factual claim; the SNR
-  scores the attribution, not which side of a dispute turns out to be right.
-- 2026-11-18-J: A near-total-junk 123-candidate queue (SpaceX/Tesla-merger and Anthropic-IPO-vs-
-  SpaceX comparison spam dominating Google News: launch, Starship/Vulcan rehash, a wall of CGTN
-  filler and Federal Register routine notices) still yielded six genuinely new, same-day items once
-  chased past the headline, all via Payload/European Spaceflight/ESA/Xinhua rather than the queue
-  itself: a Dcubed funding round, PLD Space's first commercial Miura 5 launch contract (Mitsubishi
-  Electric), CUBECOM's Netherlands office, Inflection Space Systems' first booked mission, ESA's
-  Sentinel-3C SLSTR first-light images, and a Chinese Academy of Sciences Q/V-band satellite-
-  internet speed-record claim (scored `trade`, "per Xinhua, unverified," per the state-media edge
-  case rule, since the entire story is a performance claim). Two apparent discovery-pass finds
-  (an Isar Aerospace/Maritime Launch Services Nova Scotia spaceport deal, an ESA Sentinel-1 NGT
-  contract to Thales Alenia Space) both turned out to be stale articles from July and June 2026
-  respectively resurfacing in a plain WebSearch with no date filter; always check a search hit's
-  own byline/publish date before treating it as today's news, even when the query specified
-  "November 2026." A Nigeria NASRDA six-satellite, $2 billion sovereign procurement program ("95%
-  complete," IAI/Thales Alenia Space/China Great Wall Industry Corp as expected partners) traced to
-  an Oct. 2 original statement with contracts still unsigned, due at the Nov. 24-27 ASEICC
-  conference in Abuja; left undrafted as a pre-signing "coming soon" restatement, worth checking
-  again after ASEICC for the actual signed contracts.
-- 2026-11-18-K: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 6 new,
-  1 updated, 0 held"), 1291 items up from 1285. Confirmed via a direct `jq` read of all six new
-  items' `snr`/`category`/`impact` fields (Dcubed and PLD Space/Mitsubishi both SNR 4 off
-  `corroboration_2plus`; ESA Sentinel-3C SNR 5 first-party ceiling; CUBECOM, Inflection Space, and
-  the China Q/V-band item all SNR 2 off `corroboration_none`) and the Axiom/Vast item's rescore
-  (SNR 2 to 5, 3 sources, 1 update), plus a `jq empty` parse check on all seven touched data files
-  (items, held, state, source_ledger, sources, candidates, registry-candidates); held was untouched
-  (no held entries; none of the six new items' companies had a registry profile with a like-for-like
-  crossfeed metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
-  update.
-
-## Narrow re-check, ~1h gap, unfiltered full source list (2026-11-18, fourth)
-
-- 2026-11-18-L: ULA's own blog (blog.ulalaunch.com, registry-domain-matched first_party) narrowed
-  the open Vulcan failure's cause from the vaguer "low booster performance" framing already in the
-  item to a specific finding: inadequate fuel supply from the vehicle to the BE-4 engines, not the
-  engines' own performance. Marcia Smith's bluesky independently carried the identical quote minutes
-  later, giving a clean second-source confirmation. The item's `explainer.what_happened` text was
-  still the ORIGINAL Oct. 28/Nov. 15 draft wording, missing both the Nov. 16 FAA mishap-investigation
-  fact and a Nov. 17 Peller/BE-4 quote that a prior sweep had apparently patched onto a stray
-  top-level `what_happened` key instead of nesting it under `explainer` (the site only ever renders
-  `item.explainer.what_happened`, per `src/pages.tsx`, so that Nov. 17 patch never actually displayed).
-  Rewrote `explainer.what_happened` from scratch with the full current narrative (failure, FAA
-  investigation, today's fuel-supply finding) rather than just appending today's delta, to resync the
-  rendered copy; worth checking a long-running saga item's actual `explainer.what_happened` against
-  its own `updates[]` log before assuming prior copy patches landed where the site reads them.
-- 2026-11-18-M: A "New details emerge in SpaceX's $40B debt plan" queue lead traced to a single
-  Bloomberg report (Bloomberg.com itself 403'd) mirrored non-independently by both briefs.co and a
-  Yahoo Finance republish, both explicitly crediting Bloomberg by name; attached only one
-  (briefs.co, "Bloomberg (via Briefs)", mainstream) rather than stacking the second non-independent
-  mirror. Gave the first-tranche-to-market bond terms (5-year Nvidia chip lease with no
-  force-majeure exit, Moody's A3/Kroll A- ratings, Goldman Sachs/Apollo underwriting an Atlas SP
-  SPV) that the existing item's `explainer.what_happened` never had (it was still the Oct. 6
-  "seeking to raise... expected to close in 2027" draft text, stale against the item's own
-  already-updated headline/SNR); rewrote the explainer field in full for the same resync reason as
-  -L above.
-- 2026-11-18-N: A near-total-junk 23-candidate queue (Anthropic-IPO-vs-SpaceX stock comparisons,
-  SpaceX/Tesla merger and Starship-catch rehash, a Musk/Duffy free-Starlink-for-FAA X spat) and
-  three quiet mandatory HTML sources yielded nothing else: the Musk/Duffy spat was left out of
-  scope on a judgment call (Musk's own X claim is unconfirmed by DOT/FAA on the specific offer,
-  no stated terms/scope/date, reads as political blame-exchange rather than a procurement event a
-  director would act on); flag for Florian if this read is too strict. A NASA SkyFall/DRACO "why
-  are the helicopters riding a nuclear rocket" space.com piece was a background explainer/feature,
-  not a dated event, left out per the evergreen-explainer exclusion. An HPQ Silicon battery-pack
-  accessory for Starlink Mini (GlobeNewswire) was judged too thin/tangential (a non-tracked
-  materials company's third-party accessory, "not affiliated with or endorsed by SpaceX") to clear
-  the inclusion bar. An 8-query discovery pass (full matrix) and a 15-of-17-channel signals pass
-  (Marcia Smith's and Andrew Parsonson's own-domain site legs dropped as harvester duplicates, both
-  304/already-covered) surfaced nothing beyond items already published, mostly in this same day's
-  16:16 UTC sweep (Dcubed, PLD Space/Mitsubishi, OHB ClearSpace-1, Thales Alenia/TeQuantS, Freezz
-  Italia/IRIS2). `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new,
-  2 updated, 0 held"), 1291 items unchanged (update-only sweep). Confirmed via a direct `jq` read of
-  both updated items' `snr`/`impact` fields, correctly unchanged (Vulcan: 3/seismic, dispute cap
-  survives; SpaceX financing: 4/major), their grown `sources` (Vulcan 17, up from 15; financing 11,
-  up from 10) and `updates` (Vulcan 6, up from 5; financing 8, up from 7) arrays, and a `jq empty`
-  parse check on all six touched data files (items, held, state, source_ledger, sources,
-  candidates); held and registry-candidates were untouched (no held entries; both touched items
-  were updates, which carry no crossfeed block). `bun run build` was not attempted, per the
-  2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~7h17m gap, unfiltered full source list (2026-11-19)
 
 - 2026-11-19-A: Two discovery-pass leads that read as fresh gaps (a Bloomberg-sourced "NATO turns to
@@ -3575,3 +3409,35 @@ a newer entry if a lesson changes.
   europeanspaceflight.com/.substack.com as harvester-duplicate domains); every signals find traced to items
   already published by this same day's earlier sweeps. Discovery pass ran a 10-query matrix covering the full
   required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~6.5h gap, unfiltered full source list (2026-12-19)
+
+- 2026-12-19-A: A near-total 45-candidate queue (Amazon Leo LF-04 and Starship Flight 16 launch-preview
+  Bluesky bots, stale Gaganyaan "two-stage reefing parachute" recirculation from four separate Indian
+  outlets all restating the already-published Dec. 15 test, a stale ESA/ISRO cooperation-extension Google
+  News hit of the already-published Sept. 10 item, a Liccardo SpaceX-funding-freeze-bill Bluesky repost of
+  the already-published Dec. 16 item) yielded nothing of its own; the sweep's one genuine new item
+  (Frequency Electronics' ~$19M proliferated-satellite award) came from the discovery pass's financial-round
+  query, and both enrichments (NASA Authorization Act Senate passage; SpaceX's own on-record BEAD defense
+  plus FCC Chair Carr's response to 13 Senate Democrats) came from the signals pass.
+- 2026-12-19-B: A Vivienne Machi Aviation Week author-page headline ("USSF Taps SpaceX, ULA To Launch Five
+  New Missions To GEO By 2029") read like a fresh NSSL award but the article itself 404'd on a guessed URL
+  and every WebSearch query kept resolving to the stale Oct. 3, 2025 FY2026 Lane 2 assignment (five missions
+  to SpaceX, two to ULA, $714M/$428M) rather than confirming a distinct Dec. 2026 GEO-specific batch; left
+  undrafted per the standing never-draft-from-synthesis-of-an-unfetched-page rule rather than guess whether
+  it's a new award or the old one restated with a "by 2029" framing.
+- 2026-12-19-C: `cdn.syndication.twimg.com/tweet-result` 403'd on every attempt this run (SpaceX's own BEAD
+  X post, Stoke Space's own SLC-14 wet-dress-rehearsal X post); used a secondary outlet's verbatim quote of
+  the SpaceX post (TradingView) for the BEAD enrichment, and left the Stoke Space Nova integrated Stage 1
+  test (Dec. 15, inert wet dress rehearsal, "nominal results" per the company's own X post text surfaced only
+  in a WebSearch result title) undrafted rather than attach a fact sourced only to a search snippet.
+- 2026-12-19-D: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 2
+  updated, 0 held"), 1578 items up from 1577. Confirmed via a direct `jq` read of the new item's `snr`/
+  `snr_trace`/`category`/`impact` fields (SNR 4, `wire_pr` base, no bump) and both updated items' grown
+  `sources`/`updates` arrays (NASA Authorization Act: 8 sources, 2 updates; NRECA/BEAD letter: 7 sources, 3
+  updates), the sweep log's four unrelated persistence-bump `snr_movements` entries, and a `jq empty` parse
+  check on all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held (19 entries) and registry-candidates were both unchanged (no held entries; the
+  new item's crossfeed facts list was empty with a note, since Frequency Electronics has no registry profile
+  and the undisclosed-customer contract isn't a like-for-like metric anyway). `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
