@@ -3484,3 +3484,47 @@ a newer entry if a lesson changes.
   17 fetchable channels (dropped the three months-stale bluesky legs plus the europeanspaceflight.com bare
   site as a harvester duplicate); discovery pass ran a 13-query matrix well beyond the required coverage.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h gap, unfiltered full source list (2026-12-20, third)
+
+- 2026-12-20-G: A per-channel whitelist-floor check, not just per-person: Jonathan McDowell's signals.json
+  Bluesky channel (`planet4589.bsky.social`) is recorded `status: "exists_activity_unverified"`, not
+  `verified_active`, unlike his X channel and his personal site. `matchWhitelistChannel` in
+  `scripts/finalize-sweep.ts` only credits sources living under a verified-active channel URL, so a
+  genuine McDowell Bluesky post (flagging odd orbit-lowering in an Amazon Leo LE-04 satellite batch, "too
+  early to conclude a problem") had to be classed `informal`, not `whitelist`, landing a bare SNR 1 rather
+  than the observer floor of 4; attaching it as `whitelist` would have been rejected at finalize. Worth
+  checking a specific channel's own status field, not just the person's `whitelist: "yes"` flag, before
+  classing any signals-pass source, especially for people (like McDowell) ingested across multiple channel
+  types with different verification states.
+- 2026-12-20-H: A near-total-junk ~59-candidate queue (entirely unflown Starship Flight 16 launch-preview
+  spam across a dozen Bluesky bots and Google News hits ahead of today's catch attempt, SpaceX/Tesla stock
+  and Trump-Account-share chatter, off-topic Futurism filler, an ISRO 2026-recap listicle) yielded nothing
+  of its own; both of the sweep's new items came from outside the harvested queue entirely. The signals
+  pass's one genuine find (the McDowell Amazon Leo anomaly above) needed the public `getAuthorFeed` API
+  under his real handle, `planet4589.bsky.social`; a bare `planet4589` actor query 400'd, and the bsky.app
+  web page itself renders only the handle with no post content on direct WebFetch (standing pattern). The
+  discovery pass's one genuine find, a Xi'an Jiaotong University study that China's Yaogan-50 02
+  reconnaissance satellite survived an August micrometeoroid/debris strike (75 debris pieces per US Space
+  Force, 62 per the study, satellite kept working), needed three fetch attempts to source cleanly: the SCMP
+  original 403'd directly but rendered fully via the `r.jina.ai` proxy (same standing workaround as the
+  2026-12-18-J State Dept case, now extended from stale-cache pages to outright 403s), and the underlying
+  arXiv preprint (arXiv:2612.16610) was findable by title-search and citable directly as a second, genuinely
+  independent corroboration source distinct from SCMP's several syndicated mirrors (kiosknews.app, ua.news,
+  successstories.news, matrixnews.in all explicitly credited SCMP and were left off the scoring sources as
+  likely title-collapse duplicates rather than padding the source list). A GalaxySpace/ICEYE Benzinga-style
+  funding roundup, a Dec. 7 Blue Origin financing mention, and an ESA/JAXA Dec. 2 cooperation framework all
+  traced to stories already published by earlier sweeps.
+- 2026-12-20-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (`draft.coverage` listed
+  tag-tier strings `"connectivity"`/`"eo"` instead of category names; `coverage` must be drawn from
+  `CATEGORIES`, not `tags`); merged cleanly on the second attempt ("merged 2 new, 0 updated, 0 held"), 1587
+  items up from 1585. Confirmed via a direct `jq` read of both new items' `snr`/`snr_trace`/`category`/
+  `impact` fields (Amazon Leo anomaly: SNR 1, `informal` base, no modifiers, incident/noise; Yaogan-50 02
+  debris: SNR 4, `mainstream` base plus `corroboration_2plus`, incident/notable) and a `jq empty` parse
+  check on all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held (19 entries) and registry-candidates (0 entries) were both unchanged (no held
+  entries; neither new item's companies, Amazon Leo or none for the state-satellite item, had a
+  crossfeed-eligible registry metric stated by any source this run). Signals pass covered 15 of 17
+  fetchable channels; discovery pass ran an 11-query matrix covering the full required coverage plus two
+  topic-specific follow-ups. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
