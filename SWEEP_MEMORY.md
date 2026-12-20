@@ -3446,3 +3446,41 @@ a newer entry if a lesson changes.
   registry-candidates were both unchanged (no held entries; the new item's crossfeed note correctly stated
   no registry-tracked organization-vitals field was touched by a government procurement policy). `bun run
   build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~7.5h gap, unfiltered full source list (2026-12-20, second)
+
+- 2026-12-20-D: A 13-query discovery matrix (full launch/financial/incident/regulatory/non-US coverage)
+  surfaced a genuine gap no prior sweep had drafted: Viasat and Space42 formally incorporated their Equatys
+  direct-to-device venture on Dec. 9 and named Viasat prime contractor on a deal worth up to $2.6 billion for
+  160 satellites plus ground segment, found via a plain "space company funding round December 2026" query, not
+  the harvested queue. The Dec. 14 Rocket Lab item ($591M for the 160 satellite buses) never mentioned this
+  parent contract or its $2.6B figure, and a company-name grep of `items.json` confirmed the Sept. 16 ($1B
+  commitment) and Oct. 28 (Terrestar MoU) Equatys items were the only prior coverage; chased to its actual
+  Dec. 9 date per the predates-window exception, led on Viasat's own press release (first_party, viasat.com
+  matching the registry-recorded domain exactly), corroborated independently by SatNews and Via Satellite.
+  Needed two `dedup_distinct` entries (the Dec. 8 Australia ground-station contract, the Dec. 14 Rocket Lab
+  buses subcontract) for the standing same-company-plus-category-within-7-days heuristic.
+- 2026-12-20-E: Several same-day queue/discovery leads traced to stale or already-published ground, worth
+  noting as a batch: a Druckenmiller/Duquesne "SpaceX stake" CryptoBriefing piece restated a Nov. 16-filed
+  Q3 13F already covered by other outlets back on Nov. 18, the same shape as the Millennium Management/Nvidia
+  13F precedents (2026-11-29-B) but stale enough (over a month, a small $30.5M stake) to leave undrafted
+  rather than chase; a "U-Space raises E24M Series A" lead (sesamers.com, 403'd directly) traced via
+  WebSearch to a Nov. 12 original announcement, over a month stale and not large enough to clear the
+  predates-window bar; and an Axios "Democrats target SpaceX" piece mentioning a SpaceX rebuttal letter
+  "published Friday night" 403'd directly and on two mirrors (crayon.net, beloud.com), neither of which
+  carried the letter's actual text, so it was left unattached per the standing
+  never-draft-from-synthesis-of-an-unfetched-page rule rather than guess at an unverified on-record quote.
+  LOXSAT 1 (Eta Space's NASA-backed cryogenic depot demo on a Rocket Lab Photon) is NET Dec. 21-31 depending
+  on the source; left unpublished as not yet flown, same as the day's unflown Starship Flight 16 and Falcon 9
+  Starlink 15-21 (both still inside their FAA launch windows at sweep time, 12:55 UTC, with the Flight 16
+  window not opening until 20:45 UTC).
+- 2026-12-20-F: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 0
+  updated, 0 held"), 1585 items up from 1584. Confirmed via a direct `jq` read of the new item's `snr`/
+  `snr_trace`/`category`/`impact` fields (SNR 5, first_party ceiling off viasat.com) and a `jq` parse check
+  on all six touched data files (items, held, state, source_ledger, sources, candidates); held (19 entries)
+  and registry-candidates (3 entries) were both unchanged (no held entries; the new item's crossfeed note
+  correctly stated this is a contract/incorporation event, not a funding round, M&A, status change, or
+  headcount/valuation disclosure for Viasat, and Space42 has no registry profile). Signals pass covered 13 of
+  17 fetchable channels (dropped the three months-stale bluesky legs plus the europeanspaceflight.com bare
+  site as a harvester duplicate); discovery pass ran a 13-query matrix well beyond the required coverage.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
