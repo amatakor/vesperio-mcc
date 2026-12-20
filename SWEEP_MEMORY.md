@@ -3528,3 +3528,42 @@ a newer entry if a lesson changes.
   fetchable channels; discovery pass ran an 11-query matrix covering the full required coverage plus two
   topic-specific follow-ups. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
   update.
+
+## Narrow re-check, ~4.5h gap, unfiltered full source list (2026-12-20, fourth)
+
+- 2026-12-20-J: A near-total-junk 62-candidate queue was entirely Starship Flight 16 scrub coverage (SpaceX
+  stood down for a ground-side propellant leak with Monday as the next attempt) across a dozen Bluesky bots
+  and Google News hits, plus SpaceX/Tesla/Trump-Account stock chatter and two off-topic Futurism/BBC
+  entries; it yielded nothing of its own, including two leads that traced to stale resurfacings once
+  checked against `items.json`: a Yahoo "USSF-481 Mission Lifts Off" video actually covers the already-
+  published Oct. 16 launch, and a Google News "ISRO Gaganyaan G1 CMUS" hit is the already-published July 12
+  crew-module-uprighting qualification test, both indexed today with no new fact. An EO2DigitalTwin Google
+  News entry (an EU-funded municipal digital-twin training project's Dec. 10 closing event, Marmara
+  Municipalities Union) was out of scope entirely: no tracked commercial EO operator, an academic/training
+  program rather than a dateable industry event.
+- 2026-12-20-K: All three mandatory HTML sources (Planet Labs, BlackSky, EUSPA procurement) and 16 of 17
+  fetchable signals channels (`europeanspaceflight.com` dropped as a harvester RSS duplicate,
+  `.substack.com` 403'd) traced only to content predating `lastSweep`; Jeff Foust's bluesky surfaced one
+  post inside the window (Robert Steinau's Senate-confirmed NASA IG nomination) but it was left undrafted
+  as a routine personnel confirmation below the inclusion bar, not a commercial-space fact.
+- 2026-12-20-L: Both of the sweep's items came from the discovery pass, not the queue or signals legs: a
+  Gravitics/Axiom Space $270M Axiom Station cargo-deal expansion (axiomspace.com first-party release,
+  independently corroborated by SpaceWatch.GLOBAL's own stated facts rather than a credited rewrite), and
+  Australia's final confirmation it could not fund ESA's EPIC seat or accept either of two Vast Space
+  alternatives for astronaut Katherine Bennell-Pegg. The Bennell-Pegg story is the resolution of the
+  standing Oct. 23 counteroffer item two months later; patched as a living-document `update` with a full
+  headline/explainer rewrite (the same ongoing-saga pattern as Rocket Lab/Iridium's stages) rather than a
+  new item, since it is the same negotiation reaching its outcome, not a new event.
+- 2026-12-20-M: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the new item's tagline at
+  145 chars) and a second attempt (the update's patched tagline at 143 chars), both caught one at a time
+  since the gate reports only the first violation; merged cleanly on the third attempt ("merged 1 new, 1
+  updated, 0 held"), 1588 items up from 1587. Confirmed via a direct `jq` read of the new item's `snr`/
+  `snr_trace`/`category`/`impact` fields (SNR 5, `first_party` ceiling off axiomspace.com, contract/notable)
+  and the Bennell-Pegg item's grown `sources` (4, up from 2) and `updates` (1) arrays, SNR unchanged at its
+  standing `corroboration_2plus` 4, plus a `jq empty` parse check on all seven touched data files (items,
+  held, state, source_ledger, sources, candidates, registry-candidates); held (19 entries) and
+  registry-candidates were both unchanged (no held entries; the new item's crossfeed note correctly stated
+  a cargo-services contract value is not an organization-vitals metric for Axiom Space, and Gravitics has no
+  registry profile). Signals pass covered 16 of 17 fetchable channels; discovery pass ran an 11-query
+  matrix covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
