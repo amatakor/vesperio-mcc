@@ -3421,3 +3421,39 @@ a newer entry if a lesson changes.
   registry metric, each correctly noted rather than left silent). Signals pass covered 7 of 17 fetchable
   channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~10h50m gap, unfiltered full source list (2026-12-21, second)
+
+- 2026-12-21-D: A near-total-junk ~110-candidate queue (Starship Flight 16 scrub coverage across a dozen
+  Bluesky bots and Google News hits, SpaceX/Tesla stock and Trump-Account-share chatter, stale ISRO/PIB
+  "space sovereignty" recirculation) yielded zero drafts of its own; all four new items and two enrichments
+  came from the signals pass or open-web discovery past thin or missing queue headlines, confirming the
+  standing pattern that a junk-heavy queue still rewards checking the reliable legs.
+- 2026-12-21-E: SpacePolicyOnline's bluesky post on GAO denying Rocket Lab's Mars-telecom protest read as a
+  fresh signals-pass find, but a direct read of the standing Sept. 11 item's own copy showed the prior
+  same-day sweep (2026-12-21-A/B/C) had already folded in the identical denial via the upgrade path to the
+  gao.gov docket; left unpatched. Diffing a candidate against the target item's CURRENT content, not just
+  its headline or a Bluesky repost's apparent novelty, caught this before wasting a draft slot.
+- 2026-12-21-F: A Data Center Dynamics piece on Space Command nominee Lt. Gen. David Miller's Senate
+  testimony that the Pentagon, not SpaceX, controls the Starshield/Space Data Network constellation traced
+  to a Dec. 10 confirmation hearing no prior sweep had drafted, even though DefenseScoop, SatNews, and the
+  Washington Examiner all covered it within days. Chased to the actual Dec. 10 hearing date per the
+  standing notable-gap rule rather than dated on today's recirculation.
+- 2026-12-21-G: The AT&T/T-Mobile/Verizon direct-to-device joint venture (formed Oct. 2) named AST
+  SpaceMobile its first strategic satellite partner, a genuinely new vendor-selection event found via the
+  discovery pass's funding-round query, not the queue; needed `dedup_distinct` against both the Oct. 2
+  JV-formation item and the Dec. 14 AST/AT&T voice-handoff item despite the latter sharing a different
+  category.
+- 2026-12-21-H: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new, 2
+  updated, 0 held"), 1596 items up from 1592. Confirmed via a direct `jq` read of all four new items'
+  `snr`/`category`/`impact` fields (ISRO/CMUS: SNR 5 first-party ceiling; AST/carrier-JV and Space
+  Command/Miller: SNR 4 off `corroboration_2plus`; Tamil Nadu Space Tech Fund: SNR 4) and both updated
+  items' grown `sources`/`updates` arrays (ESA IMM26 crew-capsule call: 6 sources/2 updates, SNR unchanged
+  at its first-party self-floor ceiling of 5; NRECA/BEAD letter: 8 sources/4 updates, SNR unchanged at 4),
+  plus a `jq empty` parse check on all seven touched data files (items, held, state, source_ledger,
+  sources, candidates, registry-candidates); held (19 entries) was unchanged (no held entries; none of the
+  four new items' companies had a registry profile with a like-for-like crossfeed metric this run, Agnikul
+  Cosmos's registry profile included, since the Tamil Nadu grant is a shared disbursement, not an
+  individually-stated funding round). Signals pass covered 10 of 17 fetchable channels; discovery pass ran
+  an 8-query matrix covering the full required coverage. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
