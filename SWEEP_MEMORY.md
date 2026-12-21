@@ -93,183 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~7.5h gap, unfiltered full source list (2026-11-20)
-
-- 2026-11-20-A: A near-total-junk 101-candidate queue (Anthropic-IPO-vs-SpaceX comparison spam
-  dominating Google News: launch, SpaceX Texas/Arizona data-center tax-abatement rehash already
-  excluded per 2026-11-18-A, 24 Bluesky bot/joke posts on the scheduled USSF-317 launch) still
-  yielded six genuinely new items, five of them via the 6 Via Satellite queue entries (one of six,
-  a Space Tech Expo panel on European chipset reliance, was left out as thin multi-voice commentary
-  with no dateable action) plus one each from NASASpaceflight and open-web discovery: Google/Blue
-  Origin's Project Suncatcher New Glenn launch deal, a Telesat/Dominion Dynamics Canadian-military
-  LEO-antenna partnership, and a Relativity Terran R second-stage hot-fire milestone.
-- 2026-11-20-B: Two genuine predates-window science gaps were chased per the standing exception
-  (Florian, 2026-07-08): ESA's Hera actually rendezvoused with Didymos-Dimorphos on Nov. 11 (an
-  ESA article teasing a Nov. 25 image-reveal livestream read, on first fetch, like the event was
-  still upcoming; a second, targeted fetch confirmed Hera "has arrived" and a dedicated WebSearch
-  pinned the exact Nov. 11 date via ESA's own "rectangular orbit" article and Sky & Telescope),
-  and JAXA's Hayabusa2 thruster failure/retarget was announced Nov. 17 (no JAXA English press
-  release found; led with Space.com, mainstream, corroborated by phys.org's AFP wire, also
-  mainstream, both capping at base tier 3 per the SNR tier table, not 4, since neither is a
-  corporate wire_pr or aggregator). Both predate `lastSweep` by days, but "arrival" and "major
-  anomaly/failure" are explicitly always-in-scope science event types per CLAUDE.md regardless of
-  how thin the stated commercial angle is; kept `why_it_matters` to facts the sources actually
-  stated rather than inventing a supply-chain read neither source gave.
-- 2026-11-20-C: China's rollout of the Long March 2F/Shenzhou-24 ahead of Tiangong's first
-  international (Pakistani) astronaut was judged OUT of scope despite being a genuine program
-  "first": CLAUDE.md's human-spaceflight scope is explicitly limited to programs "where contracts
-  and outcomes affect commercial providers" (Commercial Crew, CLD, Artemis commercial awards), and
-  Shenzhou/Tiangong has no commercial-contractor angle stated anywhere. Extends the standing
-  China-crewed-program exclusion precedent (2026-10-25-H) from recap/evergreen pieces to a genuine
-  same-day rollout-ahead-of-launch event.
-- 2026-11-20-D: An FT queue lead ("Lenders aim to bar SpaceX from launching $40bn of chips into
-  orbit") could not be verified: ft.com itself is unfetchable, and four other WebSearch-surfaced
-  mirrors/related pieces (Semafor, Yahoo Finance "leasing like a car," two further financing-detail
-  searches) all covered the financing structure but none confirmed the specific "lenders want to
-  bar orbital launch of the collateral" claim. Left the existing SpaceX $40B item unupdated rather
-  than draft the FT headline's specific claim from a WebSearch synthesis alone; worth a retry next
-  sweep for an accessible FT mirror.
-- 2026-11-20-E: Three already-published same-day items (SpaceX rooftop microcell, Redwire/
-  AscendArc, Sophia Space/Kepler) each had a second Via Satellite or TechCrunch article covering
-  the same fact with genuinely new details (Direct-to-Cell V2's stated 40-fold bandwidth figure;
-  AscendArc's KT SAT/Space Leasing International customer list; the exact six-processor Kepler
-  distributed-compute count) not in the original single-sourced drafts; all three patched via
-  `attach`+`bump` (`mainstream_pickup` once, `corroboration_2plus` twice) rather than left alone,
-  confirming a single-sourced same-day item is worth a second look before assuming nothing is left
-  to add.
-- 2026-11-20-F: Confirmed the signals-pass budget-rotation logic once more: of 17 fetchable
-  channels, `spacepolicyonline.com` and `europeanspaceflight.com` (bare sites) were dropped as
-  harvester-duplicate domains (both already in this run's `candidates-context` health block),
-  leaving 15 checked individually; `europeanspaceflight.substack.com` 403'd (logged as a failed
-  attempt, not claimed checked). The AT Protocol `getAuthorFeed` endpoint was used for all 10
-  bluesky channels per the standing `bsky.app` empty-shell workaround; nothing new surfaced beyond
-  already-published facts (Vulcan failure cause, ICEYE/Avio, ClearSpace-1, Hera close-range
-  imagery).
-- 2026-11-20-G: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 6 new,
-  3 updated, 0 held"), 1311 items up from 1305. Confirmed via a direct `jq` read of all six new
-  items' `snr`/`category`/`impact` fields and all three updated items' grown `sources` (2-3) and
-  `updates` (1 each) arrays with the expected SNR bumps (rooftop microcell 2→3, Redwire 3→4, Sophia
-  Space 2→3), plus a `jq empty` parse check on all seven touched data files (items, held, state,
-  source_ledger, sources, candidates, registry-candidates); held was untouched (no held entries;
-  none of the six new items' companies had a registry profile with a like-for-like crossfeed
-  metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~4h gap, unfiltered full source list (2026-11-20, second)
-
-- 2026-11-20-H: JAXA's registry-recorded website is `global.jaxa.jp`, but its own Japanese-language
-  press releases live on `www.jaxa.jp` (the English stub pages under `global.jaxa.jp/press/...` carry
-  only a title, "Japanese Only," with no body text); the anti-spoof gate rejected `www.jaxa.jp` as
-  `first_party` on the exact-hostname mismatch. Reclassified to `trade` rather than resubmit, same
-  playbook as the standing same-company domain-mismatch precedents (Redwire's `ir.rdw.com`, Airbus's
-  `space-solutions.airbus.com`, 2026-11-10-L); still reached SNR 4 on `corroboration_2plus` with Jiji
-  Press independently confirmed (minister's name, a 5-of-7 success-rate stat, MHI's own stated
-  overseas-contract ambition, none of which were in JAXA's own page). Also confirms: a WebSearch
-  synthesis flatly claimed South Korea's Mir rocket flew its first full four-stage orbital test on
-  Nov. 10, but a second, more specific search showed the real flight is still NET Nov. 30; left
-  undrafted, extending the standing WebSearch-fabricates-completed-launches pattern to a vehicle with
-  a thin English-language footprint.
-- 2026-11-20-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on the JAXA
-  `first_party` host mismatch above; merged cleanly on the second attempt ("merged 3 new, 3 updated,
-  0 held"), 1314 items up from 1311. Confirmed via a direct `jq` read of all three new items'
-  `snr`/`category`/`impact` fields and all three updated items' grown `sources`/`updates` arrays
-  (FAA Starbase EIS: 6 sources, 3 updates; SpaceX GPU financing: 13 sources, 9 updates; United
-  Starlink fleet: 3 sources, 1 update), plus a `jq empty` parse check on all six touched data files
-  (items, held, state, source_ledger, sources, candidates); held was untouched (no held entries).
-  Diffed a Musk/Zelensky DealBook Summit quote found via CNBC against the Starlink/Ukraine saga
-  item's own current `explainer.what_happened` text before drafting an update and found it was
-  already fully captured via a different CNBC URL from the same event, extending the standing
-  diff-against-current-copy-not-just-updates-log practice (2026-11-14-M) to avoid a redundant attach.
-  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~10h14m gap, unfiltered full source list (2026-11-20, third)
-
-- 2026-11-20-J: Grepping `items.json` by company before drafting caught a near-miss: the queue's
-  "Japan to Transfer H3 Rocket Launch Operations to Mitsubishi" story (nippon.com, confirmed
-  directly with a verbatim minister quote naming Yoshihiro Seki, plus an independent Korean
-  outlet, JKN, as a second source) turned out to already be published by the immediately prior
-  same-day sweep (`2026-11-20-jaxa-h3-mhi-launch-operations-transfer`); dropped entirely rather
-  than drafted as a duplicate.
-- 2026-11-20-K: Two Chinese-language mainstream outlets (The Paper, TVB News) independently
-  reporting the same CCTV footage of LandSpace's Zhuque-3 Y2 recovered-engine reuse test (9
-  engines, 185-second hot-fire) is the same shape as the standing state-media-pair precedent
-  (2026-10-24-G): `corroboration_2plus` and `crawl: "found_none"` (no non-Chinese-state-adjacent
-  pickup existed despite a dedicated English-language search) netted to the mainstream base of 3,
-  correctly landing SNR 3 rather than 4. Worth treating two CCTV-sourced Chinese portals the same
-  way as two Xinhua pieces for this purpose.
-- 2026-11-20-L: A signals-pass bluesky find (Andrew Parsonson) surfaced a genuinely new, slightly
-  startling item on its own merits: ATMOS Space Cargo and MBDA Deutschland's cooperation agreement
-  to study a "Precision Orbital Deep Strike" capability (a conventional munition parked in orbit
-  and deorbited on command onto a ground target). Judged in scope as a company
-  product/capability-development announcement (ecosystem: manufacturer + defense), not conflict
-  analysis or operational-use attribution, since no conflict or operational use is implicated;
-  flag for Florian if an orbital-weapons-concept story like this should be scoped differently.
-  Aviation Week (trade) and Tech Times, explicitly crediting Defense News as the original source,
-  gave clean `corroboration_2plus` (two genuinely distinct original outlets, not one wire-rewrite).
-- 2026-11-20-M: A WebSearch-sourced "India Today Digital" ISRO Gaganyaan G1 delay-to-February-2027
-  story (unnamed officials, anonymous sourcing) had two mirrors (CSR Journal, NewsBytes) that both
-  explicitly credit India Today Digital as their own source; treated as ONE source per the
-  standing credits-the-original-outlet-by-name non-independence rule, landing an honest SNR 2
-  (`crawl: "found_none"`) rather than `corroboration_2plus` padding from the mirror count.
-- 2026-11-20-N: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new,
-  3 updated, 0 held"), 1318 items up from 1314. Confirmed via a direct `jq` read of all four new
-  items' `snr`/`category`/`impact` fields and all three updated items' grown `sources`/`updates`
-  arrays (FCC Upper C-band: 10 sources, 5 updates, SNR held at 5; Atomic-6: 4 sources, 2 updates,
-  SNR held at 4; Telesat/Dominion: 4 sources, 1 update, SNR held at 4, a copy-only enrichment at
-  the non-first-party ceiling). All three mandatory HTML sources (Planet Labs, BlackSky, EUSPA
-  procurement) and 14 of 17 signals channels traced to already-published ground; 2 dropped as
-  harvester-duplicate domains (spacepolicyonline.com, europeanspaceflight.com bare sites),
-  `europeanspaceflight.substack.com` 403'd. `bun run build` was not attempted, per the 2026-09-09
-  CLAUDE.md procedure update.
-
-## Narrow re-check, ~1h13m gap, unfiltered full source list (2026-11-20, fourth)
-
-- 2026-11-20-O: A thepeninsulaqatar.com mirror of Xinhua's same-day Long March 8A/SatNet Group 30
-  report stated the launch date as "November 21," a full day off every Chinese-language source
-  (Xinhua, The Paper, Sina, 21jingji) and Launch Library's own 11:59 UTC Nov. 20 timestamp; trusted
-  the converging Chinese-language sources and LL2 over the one English mirror's date rather than
-  split the difference, consistent with the standing single-outlet-conflicts-with-everything-else
-  caution.
-- 2026-11-20-P: Vivienne Machi's Aviation Week author page 403'd on the first fetch attempt this run
-  but succeeded on a second, immediately-retried fetch with no change in approach; worth retrying
-  once before logging a 403 as a failed attempt, since the page has flipped between the two outcomes
-  across sweeps with no apparent pattern. Its newest byline ("Demand For Rides Ignites Rocket
-  Developments," Nov. 19, on AST SpaceMobile's Blacklift rocket amid the industry launch-capacity
-  crunch) was a paywalled recap of the already-published Nov. 6 Firefly/AST SpaceMobile Blacklift
-  item with no new fact beyond its own teaser paragraph; left unpatched as too thin to add anything.
-- 2026-11-20-Q: A discovery-pass DIA "Challenges to Security in Space" report finding ("Russia is
-  developing a nuclear space weapon") was judged out of scope on the standing institutional-
-  intelligence-disclosure precedent (DSP retirement, Space RCO jammers, the China DIA spaceplane
-  story): the report names no specific commercial operator, contractor, or transaction, only generic
-  language about satellites "operated by countries and companies around the world." A CoStar
-  Group/Vexcel $730M acquisition read as a strong EO-sector M&A gap on headline alone but Vexcel
-  turned out to be a manned-aircraft aerial-imagery company (UltraCam cameras on airplanes, not
-  satellites); out of scope entirely despite the imagery-industry framing in coverage, same
-  space-derived-but-not-actually-space-hardware judgment as 2026-11-19-F's HallTech thruster-tech
-  exclusion.
-- 2026-11-20-R: Andrew Parsonson's bluesky surfaced the sweep's only genuine signals-pass find: a
-  europeanspaceflight.com piece on Greenland's government admitting (in a Nov. 5 parliamentary
-  response, chased per the predates-window exception) it lacks the resources to meaningfully enforce
-  its Starlink ban against reportedly-sneaking Danish soldiers' personal terminals. Single-sourced to
-  Parsonson's own site with a genuine `crawl: "found_none"` (no other outlet had covered the Nov. 5
-  government response by this run); landed SNR 4 anyway via the `whitelist`/`observer` floor, the
-  same floor-survives-found_none mechanic as the 2026-10-26-E Zvezda case and 2026-10-29-N Amur-SPG
-  case. A Marcos-at-APEC "Philippines in early talks with SpaceX over launch sites" story (Daily
-  Tribune lead, mainstream; The Deep Dive corroboration, informal) needed three `dedup_distinct`
-  entries against unrelated same-window SpaceX+launch items (Starship Flight 15, two launch-capacity
-  commentary pieces) purely on company+category overlap, extending the standing prolific-actor
-  pre-emption pattern to a government/company story rather than a company's own announcement.
-- 2026-11-20-S: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on four
-  same-company-plus-category dedup collisions at once (three on the Philippines item, one on the
-  Greenland item, all against unrelated SpaceX+launch/regulatory items in the window); adding the
-  `dedup_distinct` entries merged cleanly on the second attempt ("merged 3 new, 0 updated, 0 held"),
-  1321 items up from 1318. Confirmed via a direct `jq` read of all three new items' `snr`/`category`/
-  `impact`/`sources` fields (SatNet Group 30: SNR 4, aggregator base plus `corroboration_2plus`;
-  Philippines/SpaceX: SNR 4, mainstream base plus `corroboration_2plus`; Greenland/Starlink: SNR 4,
-  whitelist `observer` floor surviving `found_none`) and a `jq empty` parse check on all six touched
-  data files (items, held, state, source_ledger, sources, candidates); held and registry-candidates
-  were untouched (no held entries; none of the three companies/entities touched a crossfeed-eligible
-  registry field). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~7h gap, unfiltered full source list (2026-11-21)
 
 - 2026-11-21-A: A Via Satellite "SatSure Raises $21M, With Sovereign Fund Investment" piece turned out
@@ -3567,3 +3390,34 @@ a newer entry if a lesson changes.
   registry profile). Signals pass covered 16 of 17 fetchable channels; discovery pass ran an 11-query
   matrix covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09
   CLAUDE.md procedure update.
+
+## Narrow re-check, ~7h gap, unfiltered full source list (2026-12-21)
+
+- 2026-12-21-A: GAO's own decision pages are reachable directly at `https://www.gao.gov/docket/b-<number>.<n>`
+  (gao.gov passes the anti-spoof `official_record` check automatically via the `*.gov` rule) even before the
+  full redacted decision text is public; the docket page alone gives decision date, protester, outcome
+  ("Denied"), and the solicitation number. Found the exact case number only via a whitelisted signals
+  channel's own post (Marcia Smith/SpacePolicyOnline's bluesky linked a truncated `gao.gov/docket/b-424...`
+  URL; the public `getAuthorFeed` API response carries the untruncated link text) rather than any search
+  result, which only ever surfaced secondary write-ups repeating the September filing. Worth checking a
+  whitelisted policy-tracker's own bluesky/site post for the primary docket link before accepting a
+  secondary outlet's paraphrase as the best available source on a GAO protest resolution.
+- 2026-12-21-B: A draft SpacePolicyOnline bluesky post ("Senate Clears NASA Authorization, Now To The
+  President," surfaced fresh via the signals pass) turned out to already be captured verbatim in the
+  standing Dec. 8 NASA Authorization Act item's own `updates[]` (added by an earlier sweep the same day,
+  dated 2026-12-19); reading the item's current `updates[]` log before drafting an attach caught the
+  duplicate before it was added to the draft, the same diff-against-current-copy discipline as
+  2026-12-15-A/2026-12-19-I.
+- 2026-12-21-C: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new, 1
+  updated, 0 held"), 1592 items up from 1588. Confirmed via a direct `jq` read of all four new items'
+  `snr`/`category`/`impact` fields (SKY Perfect JSAT Penguin, Rocket Lab Electron reentry fireballs, SatNet
+  Guowang group 32, LeoLabs two debris events: all SNR 4 off `corroboration_2plus`) and the Rocket Lab/GAO
+  protest item's switched `source_url` (to the gao.gov docket, via the upgrade path; `snr` stayed pinned at
+  4 since `snr_trace.base` stays keyed to the original mainstream lead per the standing 2026-12-05-N/
+  2026-12-07-G upgrade-is-cosmetic precedent) and grown `sources` (6, up from 3) and `updates` (2, up from
+  1) arrays, plus a `jq empty` parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates); held (19 entries) and registry-candidates (3
+  entries) were both unchanged (no held entries; none of the four new items touched a crossfeed-eligible
+  registry metric, each correctly noted rather than left silent). Signals pass covered 7 of 17 fetchable
+  channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
