@@ -3457,3 +3457,36 @@ a newer entry if a lesson changes.
   individually-stated funding round). Signals pass covered 10 of 17 fetchable channels; discovery pass ran
   an 8-query matrix covering the full required coverage. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~47min gap, unfiltered full source list (2026-12-21, third)
+
+- 2026-12-21-I: A near-total-junk 28-candidate queue (Starship Flight 16 launch-preview coverage, a dozen
+  Google News SpaceX/Trump-Account stock-chatter hits, an off-topic Mars-face explainer, a NASA NIAC
+  speculative-tech grant video, a stale Indian Express recap of the already-published Dec. 18 Gaganyaan
+  CMUS test) yielded one genuine find: a Google News "Mexico seeks to make SpaceX pay for rocket debris
+  cleanup in Gulf" (UPI) lead traced to a Dec. 7 document submitted to the FAA by seven Mexican agencies
+  (Navy Secretariat warning of up to 50 debris pieces/year as Starship scales from 25 to 456 annual
+  launches and 912 landings, up to 2,000 hours/year of maritime restrictions), independently corroborated
+  by Infobae (citing Fabrica de Periodismo's reporting on the 16-page filing); folded as a `copy` update
+  onto the standing Dec. 2 Mexico/Profepa protocol item (new facts, same ongoing dispute) rather than a new
+  item, 2 sources up from 2 to 4, SNR unchanged at its capped `corroboration_2plus` 4. A same-day
+  broadbandbreakfast.com "SpaceX Urges Congress to Cancel the BEAD Program" Google News lead and an ISRO
+  "Gaganyaan splashdown systems" lead both turned out to already be folded into standing items by the SAME
+  DAY's two earlier sweeps (16:31 and before) once checked against each item's current `updates[]` and a
+  companion WebSearch for the underlying test date, extending the standing diff-against-current-copy
+  discipline (2026-12-21-B/E) to same-day, not just cross-day, re-checks.
+- 2026-12-21-J: An 8-query discovery matrix (launch/vehicle, funding, incident/regulatory, China/India/
+  Europe, M&A, EO-contract) surfaced zero genuinely new candidates in this narrow window; every hit traced
+  to an item a prior sweep had already published within the last two weeks (Blue Origin's $10B round, MDA/
+  CLS close, MaiaSpace's ESA contract, EMSA/Airbus, Rocket Lab's Iridium close, GuoWang batch 32),
+  confirming that on a sub-hour gap the discovery pass mostly serves as a negative-coverage check rather
+  than a find generator.
+- 2026-12-21-K: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 1
+  updated, 0 held"), 1596 items unchanged in count. Confirmed via a direct `jq` read of the Mexico/debris
+  item's grown `sources` (4, up from 2) and new `updates` entry, SNR unchanged at 4, plus a `jq empty`
+  parse check on all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held (0 entries, confirmed against `state.json`'s own sweep-log `held: 0`) was
+  unchanged. Signals pass covered 14 of 17 fetchable channels (dropped Marcia Smith's and Anatoly Zak's
+  duplicate bluesky legs, and Andrew Parsonson's bare site as a standing harvester duplicate); Andrew
+  Parsonson's bluesky profile 403'd via the public `getAuthorFeed` API on this run, unlike prior sweeps.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
