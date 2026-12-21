@@ -111,31 +111,31 @@
   },
   "flights_total": {
     "value": 14,
-    "source": "https://spaceflightnow.com/2026/10/01/falcon-heavy-to-fly-its-first-mission-for-u-s-spy-satellite-agency/",
-    "as_of": "2026-10-05",
-    "snr": 3,
-    "snr_trace": {
-      "base": {
-        "tier": 3,
-        "source": "https://spaceflightnow.com/2026/10/01/falcon-heavy-to-fly-its-first-mission-for-u-s-spy-satellite-agency/",
-        "reason": "trade press, monotonic counter refresh (SNR_SPEC 6.6): item states the NROL-97 Falcon Heavy 'made its 14th flight Thursday night'; item itself scored snr 4 in items.json (weekly registry maintenance 2026-10-05). Supersedes the stale aggregator-sourced value 12 (as_of 2026-07-05), already flagged stale in the 2026-09-03 note."
-      },
-      "modifiers": [],
-      "final": 3,
-      "scorer_version": 1
-    },
-    "tier": "provisional"
-  },
-  "flights_successful": {
-    "value": 12,
     "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/161/",
-    "as_of": "2026-07-05",
+    "as_of": "2026-12-21",
     "snr": 4,
     "snr_trace": {
       "base": {
         "tier": 4,
         "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/161/",
-        "reason": "established aggregator, single reference (migration backfill 2026-07-06)"
+        "reason": "established aggregator, single reference (weekly registry maintenance 2026-12-21; total_launch_count 14, confirms and upgrades the prior provisional trade-press figure to canonical)"
+      },
+      "modifiers": [],
+      "final": 4,
+      "scorer_version": 1
+    },
+    "tier": "canonical"
+  },
+  "flights_successful": {
+    "value": 14,
+    "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/161/",
+    "as_of": "2026-12-21",
+    "snr": 4,
+    "snr_trace": {
+      "base": {
+        "tier": 4,
+        "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/161/",
+        "reason": "established aggregator, single reference (weekly registry maintenance 2026-12-21; successful_launches now reads 14, resolving the reconciliation flagged 2026-10-05 for the Aug 30/Oct 2 flights' outcomes)"
       },
       "modifiers": [],
       "final": 4,
@@ -144,21 +144,21 @@
     "tier": "canonical"
   },
   "last_flight_date": {
-    "value": "2026-10-01",
-    "source": "https://spaceflightnow.com/2026/10/01/falcon-heavy-to-fly-its-first-mission-for-u-s-spy-satellite-agency/",
-    "as_of": "2026-10-05",
-    "snr": 3,
+    "value": "2026-10-02",
+    "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/?search=Falcon%20Heavy&limit=3&mode=normal",
+    "as_of": "2026-12-21",
+    "snr": 4,
     "snr_trace": {
       "base": {
-        "tier": 3,
-        "source": "https://spaceflightnow.com/2026/10/01/falcon-heavy-to-fly-its-first-mission-for-u-s-spy-satellite-agency/",
-        "reason": "trade press, single reference; NROL-97 (Falcon Heavy's first NRO mission) made its 14th flight, superseding the 2026-08-30 Roman Space Telescope flight as the most recent (weekly registry maintenance 2026-10-05)"
+        "tier": 4,
+        "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/?search=Falcon%20Heavy&limit=3&mode=normal",
+        "reason": "established aggregator, single reference (weekly registry maintenance 2026-12-21); NROL-97 net 2026-10-02T03:54Z, status Launch Successful, most recent Falcon Heavy entry, upgrading the prior provisional trade-press date (2026-10-01, a day off the record's UTC timestamp)"
       },
       "modifiers": [],
-      "final": 3,
+      "final": 4,
       "scorer_version": 1
     },
-    "tier": "provisional"
+    "tier": "canonical"
   },
   "next_flight_date": {
     "value": "2026-11-30",
@@ -211,7 +211,7 @@
     },
     "tier": "canonical"
   },
-  "notes": "Weekly maintenance 2026-09-03: last_flight_date/next_flight_date refreshed (Roman Space Telescope flew 2026-08-30; Griffin Mission One next, NET 2026-11-30 TBD). flights_total/flights_successful (12/12, as_of 2026-07-05) left unchanged: the Aug 30 flight is a real 13th flight not yet reflected, but the Launch Library config endpoint (the field's own source) rate-limited (429) this run before a fresh total could be fetched; not incrementing by arithmetic per house rule against summing/inferring counts. Weekly maintenance 2026-10-05: flights_total bumped 12->14 and last_flight_date to 2026-10-01, landing a crossfeed flag_refresh candidate from Spaceflight Now's NROL-97 report, which states the mission 'made its 14th flight' (monotonic counter refresh, SNR_SPEC 6.6; supersedes the stale 12, which had already missed the Aug 30 Roman flight). flights_successful left at 12 pending Florian's reconciliation: no source fetched this run states the Aug 30 or Oct 1 flights' individual success/failure outcomes, so the successful count is not incremented by inference.",
+  "notes": "Weekly maintenance 2026-09-03: last_flight_date/next_flight_date refreshed (Roman Space Telescope flew 2026-08-30; Griffin Mission One next, NET 2026-11-30 TBD). flights_total/flights_successful (12/12, as_of 2026-07-05) left unchanged: the Aug 30 flight is a real 13th flight not yet reflected, but the Launch Library config endpoint (the field's own source) rate-limited (429) this run before a fresh total could be fetched; not incrementing by arithmetic per house rule against summing/inferring counts. Weekly maintenance 2026-10-05: flights_total bumped 12->14 and last_flight_date to 2026-10-01, landing a crossfeed flag_refresh candidate from Spaceflight Now's NROL-97 report, which states the mission 'made its 14th flight' (monotonic counter refresh, SNR_SPEC 6.6; supersedes the stale 12, which had already missed the Aug 30 Roman flight). flights_successful left at 12 pending Florian's reconciliation: no source fetched this run states the Aug 30 or Oct 1 flights' individual success/failure outcomes, so the successful count is not incremented by inference. Weekly maintenance 2026-12-21: re-fetched the Launch Library launcher config record; it now reads total_launch_count 14 / successful_launches 14, resolving the pending reconciliation outright (both flights_total and flights_successful upgraded to this canonical aggregator source, flights_total unchanged in value, flights_successful 12->14). last_flight_date refreshed to 2026-10-02 (the record's own NROL-97 timestamp) via the previous-launches endpoint, also upgrading from provisional trade-press to canonical. next_flight_date not re-checked: the upcoming-launches endpoint rate-limited (429, retry-after ~52 min) immediately after, so this run stopped further Launch Library calls per the budget rule rather than retry.",
   "payload_gto_kg": {
     "value": 26700,
     "source": "https://ll.thespacedevs.com/2.2.0/config/launcher/?limit=100&mode=detailed&offset=100",
