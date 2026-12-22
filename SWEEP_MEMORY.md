@@ -3328,3 +3328,49 @@ a newer entry if a lesson changes.
   duplicate bluesky legs, and Andrew Parsonson's bare site as a standing harvester duplicate); Andrew
   Parsonson's bluesky profile 403'd via the public `getAuthorFeed` API on this run, unlike prior sweeps.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h gap, unfiltered full source list (2026-12-22)
+
+- 2026-12-22-A: A near-total-junk ~40-candidate queue (Starship Flight 16 booster-catch coverage across a
+  dozen Google News/Bluesky hits, SpaceX/Trump-Account stock-gift chatter, two Go-for-Launch/TBC future
+  scheduling notices for Smart Dragon 3's Geely Constellation Group 07, Dec. 27, and Rocket Lab's BlackSky
+  Gen-3 7, Dec. 26) yielded nothing of its own; the standing Starship Flight 16 item (published by the
+  immediately prior same-day sweep, disputed via a registry crossfeed tie already queued) needed no update,
+  since the scheduled ship-catch attempt (~19:45 UTC Dec. 22) was still ~14 hours out at sweep time.
+  BlackSky's Dec. 17 "first-light within 36 hours" press release, surfaced fresh via the HTML fetch of
+  blacksky.com, turned out to already be fully folded into the Dec. 14 Gen-3 6 launch item's own copy and
+  `updates[]` by an earlier sweep; diffing against the item's current content before drafting an attach
+  caught the duplicate.
+- 2026-12-22-B: A Google News "Kinetica-1/Starlink near-collision" lead (Michael Nicolls quoted on
+  ephemeris-sharing risk, CAS Space's response) read as a fresh incident candidate, but Gizmodo's own
+  article dated the encounter and its report to December 2025, and Wikipedia's Kinetica 1 launch log
+  confirmed the underlying mission (Flight 11, Dec. 10, 2025, Jiuquan) is over a year old; several
+  low-quality blogs (dailygalaxy, gagadget, pottingshed, tallwire) were recirculating it under 2026-dated
+  headlines with no new development. Checking the primary launch-log date before drafting caught a stale
+  resurfacing that would otherwise have published as a false "new" incident.
+- 2026-12-22-C: An 8-query discovery matrix (launch, financial, incident/regulatory, China, India, Europe,
+  EO-contract, plus a Morgan Stanley follow-up) surfaced one genuine gap: Morgan Stanley's Adam Jonas-led
+  team set a $300 SpaceX price target (Overweight) on a 2027 Starship-cadence forecast (launch frequency
+  "more than once every five days" by end-2027), covered by Seeking Alpha and Yahoo Finance around Dec. 21;
+  every other lead (Blue Origin's $10B round, Planet's EU deal, ESA's crew-transport mandate, NeuralAgent
+  CASAS, the FCC reciprocity vote, Airbus/OHB's German missile-warning deal, Satellogic's NewSat sale)
+  traced to stories already published earlier that same day. A parallel BigGo Finance write-up bundled a
+  same-week Morgan Stanley space-sector note (Firefly cut to $26, Rocket Lab trimmed to $103, a
+  sector-wide launch-capacity-crunch figure) under the same headline; since the two notes' analysts and
+  exact dates could not be cleanly disentangled from secondary sources alone, only the figures directly
+  confirmed via Yahoo Finance and Seeking Alpha (both naming Adam Jonas) were used in the item's copy,
+  leaving the Firefly/Rocket Lab figures out rather than risk misattributing them to the wrong analyst/note.
+  ESA's own live-launch page and a Launch Library fetch also confirmed a fourth MetOp-SG-B1 scrub (Dec. 22
+  pushed to Dec. 23, 01:36 CET, high-altitude winds), patched onto the standing Oct. 16 item as a copy
+  update since the same two source URLs were already attached from the prior scrub.
+- 2026-12-22-D: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 1
+  updated, 0 held"), 1602 items up from 1601. Confirmed via a direct `jq` read of the new item's `snr`/
+  `snr_trace`/`category`/`impact`/`kind` fields (SNR 4, mainstream base off Yahoo Finance plus
+  `corroboration_2plus` from Seeking Alpha and BigGo Finance, financial/notable/commentary) and the
+  MetOp-SG-B1 item's `updates` (3, up from 2) with `snr` unchanged at its first-party ceiling of 5, plus a
+  `jq empty` parse check on all seven touched data files (items, held, state, source_ledger, sources,
+  candidates, registry-candidates); held (20 entries) and registry-candidates were both unchanged (no held
+  entries; the commentary item correctly omitted the crossfeed block entirely per the commentary-exemption
+  rule). Signals pass covered 5 of 17 fetchable channels (narrow gap, prior same-day sweep already thin);
+  discovery pass ran the full 8-query matrix. `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
