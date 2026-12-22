@@ -3374,3 +3374,43 @@ a newer entry if a lesson changes.
   rule). Signals pass covered 5 of 17 fetchable channels (narrow gap, prior same-day sweep already thin);
   discovery pass ran the full 8-query matrix. `bun run build` was not attempted, per the 2026-09-09
   CLAUDE.md procedure update.
+
+## Narrow re-check, ~9h12m gap, unfiltered full source list (2026-12-22, second)
+
+- 2026-12-22-E: A near-total-junk ~40-candidate queue (Starship Flight 16 double-catch-attempt
+  coverage across a dozen Bluesky/Google News hits, the Trump-Account SpaceX-share-donation saga
+  recirculating at a new dollar figure, out of scope per the standing personal-philanthropy
+  precedent) still yielded two genuine queue-sourced items read past thin excerpts: NASA's own
+  Dec. 21 blog post on the ISS losing cooling Loop B to a pump fault (surfaced in the queue via
+  NASASpaceflight's independent writeup, confirmed first-party via a direct nasa.gov fetch), and
+  a Payload exclusive on Xona losing its PTS-02 test satellite and retiring Pulsar-0. The signals
+  pass's SpacePolicyOnline bluesky leg independently corroborated the ISS story hours before the
+  queue's NASASpaceflight entry, and Andrew Parsonson's own bluesky (distinct from the
+  europeanspaceflight.com article the queue already carried) gave the UK/IRIS2 item its whitelist
+  observer floor.
+- 2026-12-22-F: Matrix News's rewrite of the Xona/Pulsar-0 story used a differently-worded headline
+  from Payload's own ("Xona loses contact with test satellite..." vs. Payload's "Exclusive: Xona
+  Loses Test Sat..."), which read as possibly independent on the headline alone, but a direct fetch
+  found an explicit "Payload · 54 mins ago" credit line in a "Follow Satellite Navigation" footer
+  plus a payloadspace.com-hosted image URL; correctly scored `crawl: "found_none"` at Payload's lone
+  trade tier. Extends the standing outlet-credits-another-outlet-in-a-footer-not-just-body-text
+  non-independence check (2026-11-03-G, 2026-11-30-I) to a new aggregator domain.
+- 2026-12-22-G: China Daily's own writeup of the Fengyun-3H operational-service announcement shared
+  the CGTN/CMA source facts but used different concrete examples (Sichuan earthquake monitoring,
+  Heilongjiang wildfires) not in the CGTN piece, read as independently reported from the same CMA
+  statement rather than a wire rewrite despite both ultimately citing the same government source;
+  scored `corroboration_2plus` off two distinct mainstream/state-media outlets per the standing
+  state-media-facts-of-record precedent (classed `mainstream`, not `official_record`).
+- 2026-12-22-H: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new,
+  0 updated, 0 held"), 1606 items up from 1602. Confirmed via a direct `jq` read of all four new
+  items' `snr`/`category`/`impact` fields (ISS Loop B: SNR 5, first_party ceiling off nasa.gov,
+  incident/notable; UK/IRIS2: SNR 4, trade base plus the whitelist observer floor surviving
+  `found_none`, regulatory/notable; Xona/Pulsar-0: SNR 2, trade base minus `corroboration_none`,
+  incident/noise; Fengyun-3H: SNR 4, mainstream base plus `corroboration_2plus`, constellation/noise)
+  and a `jq empty` parse check on all seven touched data files (items, held, state, source_ledger,
+  sources, candidates, registry-candidates); held (20 entries) and registry-candidates were both
+  unchanged (no held entries; none of the four new items' companies/entities, NASA, ESA, Xona Space
+  Systems, or the China Meteorological Administration, had a registry profile with a like-for-like
+  crossfeed metric this run). Signals pass covered 10 of 17 fetchable channels; discovery pass ran a
+  7-query matrix covering the full required coverage. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
