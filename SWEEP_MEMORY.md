@@ -3414,3 +3414,36 @@ a newer entry if a lesson changes.
   crossfeed metric this run). Signals pass covered 10 of 17 fetchable channels; discovery pass ran a
   7-query matrix covering the full required coverage. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~2.5h gap, unfiltered full source list (2026-12-22, third)
+
+- 2026-12-22-I: A GazeWire/Briev/Archyde/shattered.io/khanlist cluster of low-tier aggregator sites all
+  claimed the enacted NASA Authorization Act of 2026 dropped a dedicated "Reaffirmation of the Space
+  Launch System" section, but all of them appeared to be paraphrases of a single unfetchable Ars
+  Technica piece (direct WebFetch and the `r.jina.ai` proxy both failed on arstechnica.com). Rather than
+  drafting from that synthesis, directly diffed the actual bill text on congress.gov: the introduced
+  House version (`BILLS-119hr7273ih.htm`) confirmed Sec. 203 was titled "Reaffirmation of the Space
+  Launch System," while the signed enrolled text (`BILLS-119hr7273eh.pdf`, read via the auto-saved
+  local-copy workaround) shows Sec. 203 is now "Rocket propulsion testing" with no SLS-reaffirmation
+  section anywhere in Title II. This is a reusable technique for a claim about what legislative text was
+  added or dropped: when the only coverage is unfetchable or low-tier, compare the actual introduced vs.
+  enrolled bill text directly on congress.gov rather than trusting secondary synthesis, and cite the
+  primary diff (official_record) instead of the inaccessible original report. Folded into the standing
+  Dec. 8 NASA Authorization Act item as a no-bump update (already at its official_record SNR 5 ceiling).
+- 2026-12-22-J: Two genuinely new items both collided with existing same-company-plus-category items in
+  the window despite being obviously distinct on their face: an Airbus Netherlands Sparkwing GEO
+  solar-array milestone for SWISSto12's HummingSat (found via the harvested SpaceNews queue entry)
+  collided with the Dec. 18 SWISSto12/Astrum NEASTAR-1 CDR item on company SWISSto12 + category product;
+  and a NASA plan to centralize Moon Base mission control, from a Dec. 21 JSC fireside chat with Gene
+  Kranz and Administrator Jared Isaacman (found via Jeff Foust's bluesky reaction thread, chased to NASA's
+  own first-party release plus independent Houston Public Media quotes), collided with the Dec. 16
+  Boeing/Starliner-1 Atlas V stacking item on company NASA + category human-spaceflight. Both cleared with
+  `dedup_distinct` on the first rejection. `bun scripts/finalize-sweep.ts` merged cleanly on the second
+  attempt ("merged 2 new, 1 updated, 0 held"), 1608 items up from 1606. Confirmed via a direct `jq`/grep
+  read of both new items' `snr`/`category`/`impact` fields (Sparkwing: SNR 2, trade base minus
+  `corroboration_none` since the only pickup, orbital-wire.com, explicitly credited SpaceNews; NASA Moon
+  Base mission control: SNR 5, first-party ceiling off nasa.gov) and the NASA Authorization Act item's
+  patched `what_happened` and new `updates` entry with `snr` unchanged at 5. Signals pass covered 4 of 17
+  fetchable channels given the narrow ~2.5h gap on this second sweep of the day; discovery pass ran the
+  full 8-query matrix, every hit already published. `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
