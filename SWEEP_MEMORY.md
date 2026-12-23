@@ -3363,3 +3363,51 @@ a newer entry if a lesson changes.
   fetch per channel, since WebFetch never renders bsky.app's JS shell directly); discovery pass ran the
   full 8-query matrix, every hit already published. `bun run build` was not attempted, per the 2026-09-09
   CLAUDE.md procedure update.
+
+## Narrow re-check, ~9h gap, unfiltered full source list (2026-12-23, second)
+
+- 2026-12-23-E: A near-total-junk ~127-candidate queue (Starship Flight 16 double-catch reaction across a
+  dozen Bluesky bots and Google News hits, a dense SpaceX analyst-price-target/Nvidia-chip-deal/Tesla-
+  merger stock-chatter cluster, a stale Pakistani-astronaut-in-China documentary recirculation, supermoon
+  and Tesla-Autopilot-lawsuit filler) yielded nothing of its own; both of this sweep's new China/launch-
+  adjacent finds (SpaceTY's Tianyi daily-monitoring claim, PLD Space's hot-fire/WDR test) came from the
+  queue as direct CGTN/European Spaceflight feed entries but landed as `updates` on standing items, not new
+  ones, once checked against `items.json`.
+- 2026-12-23-F: The discovery pass's funding-round query surfaced a two-week-old gap: Tesla and SpaceX
+  each filed an 8-K on Dec. 7 ending their merger talks ("unable to reach agreement on price and other
+  terms"), a story this site had tracked heavily via bank price-target models (Barclays, RBC, ARK, BofA,
+  Gary Black) but never itself published. Chased per the predates-window exception, dated on the actual
+  Dec. 7 filing date, led on SpaceX's own 8-K. Worth flagging: both companies' 8-Ks live on sec.gov, and
+  the corroboration-collapse code's `same_domain` rule folded them into ONE unit regardless of being two
+  distinct filers' distinct documents (it collapses by registrable domain, not by filer); the item still
+  scored correctly at the official_record ceiling of 5 off the surviving SEC source plus Fox Business
+  corroboration, but a two-8-K SEC story will never get credit for "two SEC sources" under this rule, only
+  one. Also found via the same pass: Dan Ives (now at "Yorkville Ives" in this timeline, not Wedbush)
+  raised his SpaceX target to $250 from $225, citing the Starship double catch and still modeling the
+  now-dead Tesla merger "just not at the price the committees could not agree on" — drafted as commentary
+  distinct from the Dec. 21 Morgan Stanley note already on file.
+- 2026-12-23-G: A signals-pass bluesky repost (ESA Space Transport, surfaced via Jeff Foust's own feed)
+  flagged Ariane 6 VA272's reschedule to January 2027 and SpacePolicyOnline's feed flagged the Artemis III
+  short-stack rollout; both read as fresh finds but were already folded into standing items by an earlier
+  same-day sweep. Checking `items.json` before drafting caught both before they became wasted attach
+  attempts.
+- 2026-12-23-H: Two genuinely new items survived dedup only after `dedup_distinct`: the Tesla/SpaceX
+  merger-talks item collided with the unrelated Nov. 30 SpaceX/Bloom Energy data-center item (same
+  company, same `financial` category, inside 7 days of the Dec. 7 dated item), and the El Salvador
+  Starlink D2D concession collided with THREE standing SpaceX `regulatory` items inside 7 days (Syria's
+  license, the House Dems BEAD bill, the Starbase Louisiana permit timeline) — none related. Pre-empting
+  all three in one `dedup_distinct` list, same as the 2026-12-23-C NASA/human-spaceflight case, saved a
+  round trip.
+- 2026-12-23-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (a `signalsPass.checked`
+  entry used the substack `/feed` RSS URL instead of the exact fetchable-channel URL from
+  `signals-context`, even though the underlying fetch 403'd) and a second attempt (the Tesla/SpaceX merger
+  item's dedup collision above); merged cleanly on the third attempt ("merged 4 new, 2 updated, 0 held"),
+  1613 items up from 1609. Confirmed via a direct `jq` read of all four new items' `snr`/`category`/
+  `impact` fields (merger-talks-end: SNR 5 official_record ceiling; El Salvador D2D and LOXSAT 1 and Dan
+  Ives commentary: all SNR 4 off `corroboration_2plus`) and both updated items' grown `sources`/`updates`
+  arrays with `snr` unchanged, plus a `jq empty` parse check on all seven touched data files; held (20
+  entries) was unchanged, and the registry-candidates queue picked up two `flag_refresh` proposals for
+  Electron's `flights_total`/`flights_successful` (103/99) off the LOXSAT launch. Signals pass covered 7
+  of 17 fetchable channels; discovery pass ran a 8-query matrix covering the full required coverage plus
+  two financial follow-ups chasing the merger-talks lead. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
