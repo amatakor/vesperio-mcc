@@ -3430,3 +3430,40 @@ a newer entry if a lesson changes.
   touched a registry-eligible field, both correctly noted rather than left silent). Signals pass covered 12
   of 17 fetchable channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted,
   per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h52m gap, unfiltered full source list (2026-12-24, fourth)
+
+- 2026-12-24-P: A near-total-junk ~70-candidate queue (SpaceX/Tesla-merger stock chatter, Trump-Account
+  philanthropy recirculation out of scope per the standing personal-philanthropy precedent, a dozen
+  already-published Starship Flight 16 and Starlink/Ukraine mirrors) yielded one genuine queue-sourced item
+  (a Long March 2C Yaogan 51-01/02/03 launch) and one signals-pass find: Andrew Jones's own bluesky surfaced
+  CMSA's Dec. 24 announcement of China's full 2027 mission manifest (first Mengzhou and Lanyue uncrewed test
+  flights), which the queue never carried at all. CMSA has no registry organization profile, extending the
+  standing no-registry-entity-means-no-first_party pattern (Ford, NVIDIA, York Space) to a Chinese government
+  agency: led on FlightGlobal (independent trade reporting, no Xinhua/CCTV credit line) rather than the
+  Chinese-language wire copies, which all explicitly credited CCTV News and would not have counted as
+  independent corroboration.
+- 2026-12-24-Q: BehindTheBlack's own launch tally directly stated China's Dec. 24 Yaogan-51 launch was its
+  91st successful orbital launch of 2026, breaking its 2025 record of 90; worth remembering a space-industry
+  tracker's own stated tally (not a search-engine synthesis) satisfies the copied-not-paraphrased rule for a
+  record figure even when the originating state-media report (Xinhua) doesn't itself state the record.
+- 2026-12-24-R: A musknewsdesk.bsky.social bot posted (Dec. 24, 21:57-58 UTC) that "SpaceX postponed
+  Starship's 16th test flight after a significant leak," more than 48 hours after Flight 16's own booster
+  catch (Dec. 21) and full double-catch rescore (Dec. 23) had already published; treated as stale bot
+  content recycling a pre-flight scrub attempt rather than a new development, since it directly contradicts
+  the standing item's own confirmed outcome. A PhoneArena "Starlink 100x data density" piece citing a V2
+  satellite spec traced to a March 2026 Starlink Mobile announcement, the same stale-resurfacing shape as
+  2026-11-24-N/2026-11-27-E, just via a direct search rather than a search-engine synthesis this time.
+- 2026-12-24-S: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 1
+  updated, 0 held"), 1623 items up from 1621. Confirmed via a direct `jq` read of both new items' `snr`/
+  `snr_trace`/`category`/`impact` fields (Yaogan 51-01/02/03: SNR 4, mainstream base off Xinhua plus
+  `corroboration_2plus`, the chinanews.com.cn mirror correctly wire-rewrite-collapsed against Xinhua at
+  finalize despite being a different domain; CMSA 2027 manifest: SNR 4, trade base off FlightGlobal plus
+  `corroboration_2plus`) and the ISS Loop B item's grown `sources` (8, up from 6) and `updates` (3, up from
+  2) arrays with `snr` unchanged at its first-party ceiling of 5, plus a `jq` parse check on items, held,
+  state, source_ledger, sources, and candidates. Held (20 entries) and registry-candidates were both
+  unchanged (no held entries; neither new item's crossfeed facts list touched a registry-eligible field for
+  CASC or CMSA, both correctly noted). Signals pass covered 7 of 17 fetchable channels (skipped the three
+  chronically stale bluesky accounts, the europeanspaceflight substack/site harvester duplicates, and three
+  unfetched channels given the narrow gap); discovery pass ran a 12-query matrix. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
