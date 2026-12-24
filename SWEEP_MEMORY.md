@@ -3345,3 +3345,48 @@ a newer entry if a lesson changes.
   stated a chip-purchase report is not a funding/M&A/status/headcount fact for SpaceX's org profile).
   Signals pass covered 8 of 17 fetchable channels; discovery pass ran a 13-query matrix well beyond the
   required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~9h gap, unfiltered full source list (2026-12-24, second)
+
+- 2026-12-24-H: An ~91-candidate queue was almost entirely SpaceX's own Starlink-Ukraine throttling
+  admission recirculating across a dozen Google News mirrors (CNBC, Fortune, Aviation Week, Engadget,
+  France 24, AeroTime, The Next Web, Barron's, TheStreet) plus Starship Flight 16 double-catch reaction
+  bots; every mirror checked restated facts the standing Dec. 23 item already carried (the 80 mph cap,
+  SpaceX's admission, Blumenthal's inquiry, Sienik's rebuttal), so none needed even a no-bump attach.
+  Three genuine finds came from the signals pass and open-web discovery instead: a State Department FMS
+  clearance for a $12 billion Saudi Arabia missile-warning/satcom system (state.gov itself passes the
+  `official_record` anti-spoof check automatically as a `*.gov` domain, confirming the 2026-12-21-A
+  pattern generalizes beyond gao.gov); a BofA analyst note on launch-capacity pricing power, sourced via
+  a TradingView mirror that literally embeds the Seeking Alpha article ID in its URL (`tradingview.com/
+  news/seekingalpha:<id>`, treat as the same source, not independent) plus a KuCoin "news flash" mirror
+  crediting a different wire (Zhitong Finance, not Seeking Alpha) for genuine `corroboration_2plus`; and
+  a Dec. 15 ISRO-KASA Joint Working Group first meeting on lunar/navigation cooperation, found via India
+  Strategic and Indian Masterminds, chased past the window on the predates-window convention.
+- 2026-12-24-I: Two single-mirror checks caught non-independent corroboration before it was drafted: an
+  oninvest.com BofA rewrite explicitly said "according to Seeking Alpha," unlike the KuCoin mirror; and a
+  Longbridge/state.gov pair both 403'd directly but opened cleanly via the `r.jina.ai/<url>` proxy,
+  confirming the proxy workaround still generalizes to `state.gov` press pages, not just Federal
+  Register/congress.gov documents as in prior entries.
+- 2026-12-24-J: Andrew Parsonson's own bluesky (not his europeanspaceflight.com site, already covered by
+  the harvester queue) carried French Space Minister Philippe Baptiste's on-record surprise at
+  MaiaSpace's CEO swap, a genuine ministerial-reaction follow-up to the Dec. 17 item; folded in as a
+  no-bump copy update (already at European Spaceflight's trade ceiling of 4). Separately, the State
+  Department's own Dec. 21 ITAR fact sheet, re-read for a different fact than the original draft used,
+  showed the same rule also creates dedicated paragraphs for loitering munitions and hypersonic glide
+  vehicles, tightening weapons-system language even as it loosens civil satellite controls; worth
+  re-reading a first-party fact sheet already on file for facts the first draft didn't extract, not just
+  treating it as fully mined after the initial pass.
+- 2026-12-24-K: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 2
+  updated, 0 held"), 1619 items up from 1616. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact`/`kind` fields (Saudi Arabia FMS: SNR 5 official_record ceiling,
+  procurement/notable; BofA commentary: SNR 4 trade base plus `corroboration_2plus`, financial/notable;
+  ISRO-KASA: SNR 4 trade base plus `corroboration_2plus`, partnership/notable) and both updated items'
+  patched `explainer` fields with `snr` unchanged at each item's ceiling (MaiaSpace: 4; ITAR: 5), plus a
+  `jq empty` parse check on all five touched data files (items, state, source_ledger, sources,
+  candidates); held (0 entries) and registry-candidates were both unchanged (no held entries; all three
+  new items' crossfeed facts lists were empty with notes, since none stated a country/founded/focus/
+  status/website/funding/headcount fact for a registry-profiled organization). Signals pass covered 12 of
+  17 fetchable channels, continuing to skip the three chronically stale bluesky accounts (chenryspace,
+  tmfassociates, sciguyspace, now stale for 8+ consecutive sweeps) and the europeanspaceflight.com/
+  substack legs as harvester duplicates; discovery pass ran the full 8-query matrix. `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
