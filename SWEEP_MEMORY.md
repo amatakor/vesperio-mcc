@@ -3390,3 +3390,43 @@ a newer entry if a lesson changes.
   tmfassociates, sciguyspace, now stale for 8+ consecutive sweeps) and the europeanspaceflight.com/
   substack legs as harvester duplicates; discovery pass ran the full 8-query matrix. `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~2h39m gap, unfiltered full source list (2026-12-24, third)
+
+- 2026-12-24-L: An ~91-candidate queue (Starship Flight 16 double-catch reaction, SpaceX/Tesla stock
+  chatter, a dozen mirrors of SpaceX's own Starlink/Ukraine drone-warfare admission already fully captured
+  by the standing Dec. 23 item) yielded nothing of its own; both new items came from the reliable legs
+  instead. Vivienne Machi's Dec. 24 Aviation Week piece, "Space Force, Industry See Upswing For Orbital
+  Maneuvering In 2027," is a year-ahead trend roundup (the only readable text, via the `r.jina.ai` proxy,
+  was its lede comparing 2023 vs. current Senate testimony); left undrafted per the standing
+  never-draft-from-synthesis-of-an-unfetched-page rule rather than draft from a WebSearch-synthesized list
+  of programs (Firefly/DIU Elytra, Astroscale Provisioner/Tetra-5, a GEO satcom RFQ) the article itself was
+  never actually read stating.
+- 2026-12-24-M: A Google News "FTAI Aviation Stock Jumps 5% as Jefferies Spots SpaceX in a Texas Permit"
+  lead traced to a genuine, if explicitly circumstantial, Jefferies analyst note (Sheila Kahyaoglu): a Nov.
+  9 Texas air-permit application filed by an LLC described as SpaceX-linked lists 50 FTAI Aviation Mod-1
+  turbines (1.2 GW of a 3.5 GW project), which Jefferies ties to FTAI's own $1.465B July master supply deal
+  with J&F Power Systems. SpaceX is named in neither the permit nor either company's own disclosures, so
+  this drafted as commentary (the attribution is "Jefferies says," not a confirmed fact) rather than an
+  event, following the analyst-research-note precedent; needed `dedup_distinct` against all four existing
+  SpaceX-financial items in the trailing week (Morgan Stanley, Dan Ives, the Nvidia chip report, BofA) on
+  the gate's first rejection, none actually related.
+- 2026-12-24-N: A discovery-pass Europe query surfaced ESA's own Dec. 17 contract with Thales Alenia Space
+  to run the first study phase of HERAS, a proposed highly-elliptical-orbit satellite system for secure
+  Arctic/polar communications; chased past the window on the predates-window exception since a five-month
+  ESA study-contract award is a genuine, if modest, new program. `resilience.esa.int` (a subdomain of the
+  registry-recorded `esa.int`) passed the `first_party` anti-spoof check cleanly. Needed `dedup_distinct`
+  against the same-day Dec. 17 ESA/Thales Alenia Space Gateway-refuelling-module item (different contract
+  entirely) and the Dec. 10 ESA/MaiaSpace Launcher Challenge item (same actor ESA, same `procurement`
+  category, unrelated program) on the gate's first rejection.
+- 2026-12-24-O: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the five dedup collisions
+  above, across both new items); merged cleanly on the second attempt ("merged 2 new, 0 updated, 0 held"),
+  1621 items up from 1619. Confirmed via a direct `jq` read of both new items' `snr`/`snr_trace`/`category`/
+  `impact`/`kind` fields (HERAS: SNR 5, `first_party` ceiling off resilience.esa.int, procurement/notable;
+  Jefferies/FTAI: SNR 4, mainstream base plus `corroboration_2plus` off three distinct outlets,
+  financial/notable/commentary) and a `jq empty` parse check on all seven touched data files (items, held,
+  state, source_ledger, sources, candidates, registry-candidates); held (20 entries) and registry-
+  candidates (3 entries) were both unchanged (no held entries; neither new item's crossfeed facts list
+  touched a registry-eligible field, both correctly noted rather than left silent). Signals pass covered 12
+  of 17 fetchable channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
