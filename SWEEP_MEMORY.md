@@ -93,122 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~6.5h gap, unfiltered full source list (2026-11-23)
-
-- 2026-11-23-A: Two different banks' SpaceX price targets landed on the identical $210 figure five
-  months apart (UBS, July 7, 2026; Jefferies, Nov. 22, 2026, initiating fresh coverage); the
-  matching number alone is not proof of a stale resurfacing, but it is worth double-checking the
-  byline date on any "new" analyst note whose price target matches a figure already seen, since a
-  coincidence like this is exactly the shape a stale-recirculation trap takes. Confirmed Jefferies
-  was the genuinely new Nov. 22 initiation by checking both notes' own publish dates directly.
-- 2026-11-23-B: AskTraders.com and TheFly (via TipRanks) both carried byte-identical analyst-note
-  phrasing ("exceptional" engineering, "durable high growth," "exponential growth," the $8.4
-  trillion AI figure) for the same Jefferies initiation, alongside several more mirrors (panews.io,
-  phemex.com, chaincatcher.com) with the same wording; treated as one wire source
-  (`crawl: "found_none"`, honest SNR 2) rather than padding `corroboration_2plus` from the mirror
-  count, extending the standing many-mirrors-of-one-wire-is-not-corroboration rule to sell-side
-  research-note pickups specifically. Neither AskTraders.com nor TheFly/TipRanks had prior
-  classification precedent in this file; treated both as `trade` (same tier as Benzinga/TheStreet).
-- 2026-11-23-C: A ColombiaOne.com queue hit (Colombia's MinTIC filing formal charges against
-  Starlink and three mobile carriers over prison signal-blocking failures at four facilities) and
-  an independently-fetched Colombian business outlet (Asuntos Legales, different language framing
-  of the same facts, `trade`) gave clean `corroboration_2plus` off a `mainstream` lead for a
-  genuinely new Latin American regulatory action; no prior item covered Starlink-in-Colombia
-  prison-signal enforcement specifically, so no dedup collision beyond the standing
-  same-company-plus-category heuristic (three unrelated SpaceX+regulatory items in the window,
-  cleared with `dedup_distinct`).
-- 2026-11-23-D: A whitelisted signal's bluesky feed (here, Andrew Jones, via a repost rather than
-  his own reporting) surfaced the sweep's only genuine signals-pass find: ESA's own "ESA Operations"
-  account confirming the Nov. 21 BepiColombo Mercury orbit-insertion thruster burn ran shorter than
-  planned due to a software issue. Space.com's own article (already the item's attached lead) had
-  already been updated in place with the same quote, so no new source URL was attached, just a
-  copy-only `updates[].patch` resync, the same shape as the standing 2026-11-08-I/2026-11-18-L
-  pattern of re-checking an already-cited page's current content before assuming nothing changed.
-- 2026-11-23-E: A Houston Chronicle follow-up (Molly Wilhelm) on the open Starship Flight 15
-  Tamaulipas debris item was paywalled directly (402 on its own `tollbit.chron.com` redirect target)
-  but a Yahoo republish explicitly crediting "Houston Chronicle" by byline worked cleanly; it also
-  corrected a WebSearch synthesis that had misattributed a Conibio Global conservation-group quote
-  ("the evidence is in Mexico... must be treated with the seriousness it deserves") to an unnamed
-  Mexican government official, confirming the standing never-trust-a-synthesis-for-attribution
-  pattern extends to quote sourcing, not just figures and dates.
-- 2026-11-23-F: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new,
-  2 updated, 0 held"), 1339 items up from 1337. Confirmed via a direct `jq` read of both new items'
-  `snr`/`snr_trace`/`category`/`impact`/`kind` fields (Colombia/MinTIC: SNR 4, mainstream base plus
-  `corroboration_2plus`; Jefferies: SNR 2, trade base minus `corroboration_none`) and both updated
-  items' grown `sources`/`updates` arrays (BepiColombo: 2 sources unchanged, 1 update; Tamaulipas
-  debris: 5 sources up from 4, 2 updates up from 1), the sweep log's one unrelated persistence-bump
-  `snr_movement` (Marble Imaging 2 to 3), and a `jq empty` parse check on all six touched data files
-  (items, state, held, source_ledger, sources, candidates). `bun run build` was not attempted, per
-  the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~5h13m gap, unfiltered full source list (2026-11-23, second)
-
-- 2026-11-23-G: Google News RSS redirect URLs again failed to resolve via WebFetch this entire run
-  (bare "Google News" header, no content, on 5 separate attempts), extending the standing
-  2026-10-25-A/E/2026-11-22-J outage pattern across a fourth day; WebSearch-plus-direct-outlet-URL
-  remained the only working path for every Google News-sourced queue lead.
-- 2026-11-23-H: A SatNews piece ("Scientists and Regulators Weigh 150x Emission Claims...") on
-  SpaceX's pending FCC million-satellite data-center filing had no byline, no named study, and no
-  link to its source, failing the attribution bar outright; a dedicated WebSearch traced the actual
-  claim to a named UCL preprint (Eloise Marais and Connor Barker, awaiting peer review in the ACS
-  journal *Earth and Space Chemistry*), which essopenarchive.org itself 403'd on direct fetch.
-  Scientific American (Nov. 18, byline Jacklin Kwan, a direct Marais quote) and Futurism (Nov. 22,
-  independently written, a different Marais quote) both fetched cleanly and gave clean
-  `corroboration_2plus` at the mainstream base tier; led with the earlier, more-detailed outlet
-  rather than the thin trade piece that actually surfaced in the queue. Worth remembering that when
-  an academic preprint is the real newsy fact, lead with whichever mainstream outlet's own reporting
-  you can directly fetch, not the (likely 403'd) preprint host or a thin, unbylined trade rewrite.
-- 2026-11-23-I: A Bluesky "satellite constellation" search hit claiming Poland's Creotech got a
-  fresh "€59M" sovereign-constellation funding round traced, on a dedicated search, to the CAMILA
-  program's original April 2025 ESA contract (later extended to ~€59M total, still within 2026);
-  left undrafted as a stale resurfacing rather than republished off the bot repost's framing.
-- 2026-11-23-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on six
-  same-company-plus-category dedup collisions at once (four on the UCL/SpaceX emissions item, two
-  on the Citi price-target item, all against unrelated SpaceX regulatory/financial items in the
-  window); adding the `dedup_distinct` entries merged cleanly on the second attempt ("merged 4 new,
-  0 updated, 0 held"), 1343 items up from 1339. Confirmed via a direct `jq` read of all four new
-  items' `snr`/`category`/`impact`/`kind` fields (BTC/Botswana: SNR 4, trade base plus
-  `corroboration_2plus`; UCL emissions study: SNR 4, mainstream base plus `corroboration_2plus`;
-  AssamSAT: SNR 4, mainstream base plus `corroboration_2plus`; Citi price target: SNR 2, trade base
-  minus `corroboration_none`) and a `jq empty` parse check on all seven touched data files (items,
-  state, held, source_ledger, sources, candidates, registry-candidates); held and
-  registry-candidates were untouched (no held entries; none of the four new items' companies/
-  entities had a registry profile with a like-for-like crossfeed metric). `bun run build` was not
-  attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~6h gap, unfiltered full source list (2026-11-23, third)
-
-- 2026-11-23-K: A Payload "Industry Shares Plan for Moon Base Power Tower" piece read like a fresh
-  gap on first glance but turned out to be a deeper feature on the already-published Nov. 10
-  Redwire $40M NASA Moon Base contract (same figure, same program), naming the broader architecture
-  (miniCAST) and two uncredited-elsewhere partners (Blue Origin's Honeybee Robotics for storage,
-  Yank Technologies for wireless power transfer); folded in as a no-bump `attach`+`patch` rather
-  than drafted as a new item. Worth checking a company's most recent registry items by name before
-  treating a differently-titled feature as a new program.
-- 2026-11-23-L: A CGTN "UK joins 10 other nations in NATO STARLIFT" piece read as fresh news but the
-  existing Nov. 17 STARLIFT item already named the UK as one of the ten founding Allies in its own
-  `what_happened` text; left entirely unpatched as a stale-framing resurfacing, not a UK-specific
-  development. Also left out: Nara Space's and ISRO's CARTOSAT-2F "satellite exceeds design life"
-  design-life-milestone recaps (routine operational status, no commercial action, same shape as the
-  standing evergreen-milestone exclusion), an ISpA conference recap restating already-known
-  Jio/OneWeb/Starlink India spectrum status with no new dateable action, and an Iran intelligence-
-  ministry weapons-seizure release whose only Starlink angle was one terminal among hundreds of
-  firearms seized from alleged separatists (no commercial-operations angle, unverified claims about
-  unnamed detainees).
-- 2026-11-23-M: `bun scripts/finalize-sweep.ts` rejected the first two draft attempts on two
-  different updated items' taglines exceeding 140 chars (one at a time, since the gate reports only
-  the first violation); merged cleanly on the third attempt ("merged 2 new, 3 updated, 0 held"),
-  1345 items up from 1343. Confirmed via a direct `jq` read of both new items' `snr`/`category`/
-  `impact` fields (Eutelsat/Space Force: SNR 4, trade base plus `corroboration_2plus`; Verde
-  Technologies/ISS: SNR 2, trade base minus `corroboration_none` off a single-sourced Payload
-  exclusive) and all three updated items' grown `sources`/`updates` arrays (Redwire Moon Base: 3
-  sources, 1 update, SNR unchanged at 4; Poland Starlink sabotage saga: 16 sources, 6 updates, SNR
-  unchanged at 4; Quantum Space SPAC: 5 sources, 2 updates, SNR unchanged at its official_record
-  ceiling of 5), and a `jq empty` parse check on all six touched data files (items, held, state,
-  source_ledger, sources, candidates); held and registry-candidates were untouched (no held
-  entries; neither new item's company had a registry profile with a like-for-like crossfeed
-  metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~11.7h gap, unfiltered full source list (2026-11-24)
 
 - 2026-11-24-N: A 196-candidate queue almost entirely Tesla-SpaceX-merger stock-reaction spam and a
@@ -3411,3 +3295,53 @@ a newer entry if a lesson changes.
   of 17 fetchable channels; discovery pass ran a 8-query matrix covering the full required coverage plus
   two financial follow-ups chasing the merger-talks lead. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5.5h gap, unfiltered full source list (2026-12-24)
+
+- 2026-12-24-A: Three separate Google-News leads that looked like fresh finds all turned out to be
+  stale resurfacings of stories this site already published verbatim: (1) "Gaganyaan Mission: Rs 6,709
+  Crore Spent, ISRO Targets 2028" (News18) and an orbital-wire.com rewrite citing Mathrubhumi both just
+  repeat Jitendra Singh's Dec. 23 Lok Sabha reply that a same-day earlier sweep had already folded into
+  the standing 2026-11-20 G1-delay item's copy; (2) PEER's "Groups Call on FCC to Reconsider Approval for
+  SpaceX to Launch One Million Data Centers" is the same July 8, 2026 Earthjustice/PEER/DarkSky/Environment
+  America PEIS petition already published as `2026-07-08-earthjustice-fcc-orbital-data-center-peis`,
+  recirculating under a new headline; (3) a Bluesky post citing a "LeoLabs briefing" on Resurs-P3/
+  Cosmos-2562 maneuvers was reposting 2023-era LeoLabs/SpaceNews reporting with no 2026 development.
+  Checking each one's actual dated content (Lok Sabha reply date, PEER petition date, the underlying
+  LeoLabs tweet date) before drafting caught all three before they became duplicate or anachronistic items.
+- 2026-12-24-B: A Rajya Sabha Standing Committee recommendation that ISRO build a round-the-clock
+  farm-fire-monitoring satellite was left out as a non-binding policy suggestion, not a procurement
+  decision or program milestone; no satellite has been ordered or committed to.
+- 2026-12-24-C: A Motley Fool contributor's (Daniel Sparks, named author, byline confirmed) back-of-
+  envelope SpaceX per-share valuation off the Starship double-catch savings was left out as the kind of
+  individual-contributor stock-speculation piece prior sweeps have flagged as clickbait rather than
+  commentary-worthy, distinct from an institutional analyst's published price target (Dan Ives, Morgan
+  Stanley) which this site does treat as commentary.
+- 2026-12-24-D: A "Bank of America resets SpaceX stock forecast" TheStreet headline (URL slug said
+  "lowers", conflicting with the "resets" headline) 403'd directly and via the r.jina.ai proxy; the only
+  verifiable BofA figure findable elsewhere was a stale Oct. 22 $235->$275 note already superseded by
+  later targets. Left unpublished per the never-draft-from-synthesis-of-an-unfetched-page rule rather
+  than guess which direction "resets" meant.
+- 2026-12-24-E: The SpaceX/Nvidia "$250 billion of 2027 chips" NYT report (itself paywalled and
+  unfetchable) was sourced via two independent syndications that both named and quoted the NYT report
+  directly (Forbes via Yahoo Finance, Seeking Alpha), rather than treating either as first-party for
+  SpaceX or Nvidia; scored mainstream base tier 3, `corroboration_2plus` to 4. Collided on first finalize
+  attempt with two unrelated analyst-price-target items (Morgan Stanley, Dan Ives) on shared
+  company+category+window; `dedup_distinct` cleared it since a reported commercial purchase plan and a
+  stock price opinion are different underlying events even when both are about SpaceX's valuation story.
+- 2026-12-24-F: A signals-pass substack URL must be the bare fetchable-channel URL from `signals-context`
+  (`https://europeanspaceflight.substack.com`), not the `/feed` RSS variant, even when the underlying
+  fetch is identical; reconfirms 2026-12-23-I's finding on a different channel.
+- 2026-12-24-G: `bun scripts/finalize-sweep.ts` rejected the first attempt (the substack `/feed` URL
+  above) and the second (the Nvidia item's two dedup collisions); merged cleanly on the third attempt
+  ("merged 1 new, 2 updated, 0 held"), 1616 items up from 1615. Confirmed via a direct `jq` read of the
+  new item's `snr`/`category`/`impact` fields (SpaceX/Nvidia: SNR 4, mainstream base plus
+  `corroboration_2plus`, financial/major) and both updated items' grown `sources`/`updates` arrays with
+  `snr` unchanged at each item's first-party ceiling of 5 (Starlink/Ukraine: Ukraine's on-record pushback
+  via RFE/RL plus Sen. Blumenthal's Senate inquiry via CleanTechnica; ISS Loop B: Spaceflight Now's root
+  cause and EVA-complexity detail), plus a `jq empty` parse check on all seven touched data files (items,
+  held, state, source_ledger, sources, candidates, registry-candidates); held (0 entries) and
+  registry-candidates were both unchanged (no held entries; the Nvidia item's crossfeed note correctly
+  stated a chip-purchase report is not a funding/M&A/status/headcount fact for SpaceX's org profile).
+  Signals pass covered 8 of 17 fetchable channels; discovery pass ran a 13-query matrix well beyond the
+  required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
