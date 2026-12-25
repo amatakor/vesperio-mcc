@@ -3521,3 +3521,32 @@ a newer entry if a lesson changes.
   of 17 fetchable channels given the ~2h47m narrow gap (rotating past the three chronically-stale bluesky
   accounts); discovery pass ran the full 8-query required matrix. `bun run build` was not attempted, per
   the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~6h gap, unfiltered full source list (2026-12-25, fourth)
+
+- 2026-12-25-K: Two separate discovery-pass leads looked like genuine finds but were both confirmed
+  year-stale on direct fetch, worth logging alongside the 2026-12-25-I cluster: a "LandSpace IPO
+  application accepted" summary (newspaceeconomy.ca) traced to the Shanghai exchange's actual acceptance
+  date of Dec. 31, **2025**, confirmed via chinabizinsider.com's own byline/publication-date fetch; and a
+  "SpaceX lost contact with a Starlink satellite (35956), likely exploded" story (Techmeme/finance.biggo.com)
+  traced to a finance.biggo.com page whose own stated publication date was **2025-12-22**, a full year
+  before this sweep, despite reading as fresh in both the search snippet and a Techmeme aggregation. Always
+  check an aggregator/analysis page's own stated publish date, not just whether the described event sounds
+  current, before chasing a predates-window exception.
+  Both the SBU item and the patent item needed one `dedup_distinct` each on the first attempt's dry run
+  (same company SpaceX, same category, inside 7 days, against the Dec. 23 Starlink/Ukraine speed-cap item
+  and the Dec. 19 Starlink Aviation Performance Kit item respectively); pre-empting both in the draft
+  avoided a round trip.
+- 2026-12-25-L: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 1
+  updated, 0 held"), 1628 items up from 1626. Confirmed via a direct `jq` read of both new items' `snr`/
+  `category`/`impact` fields (SBU/Starlink-terminal-FSB: SNR 4, mainstream base plus `corroboration_2plus`,
+  geopolitical/noise; SpaceX backhaul patent: SNR 4, `aggregator` base off Google Patents' USPTO mirror,
+  product/noise) and the State Dept ITAR item's grown `sources` (6, up from 5) and `updates` (2, up from 1)
+  arrays with `snr` unchanged at its official_record ceiling of 5, plus a `jq empty` parse check on all
+  seven touched data files (items, held, state, source_ledger, sources, candidates, registry-candidates);
+  held (0 entries) and registry-candidates were both unchanged (no held entries; neither new item's
+  crossfeed facts list touched a registry-eligible field for SpaceX's org profile, both correctly noted
+  rather than left silent). Signals pass covered 13 of 17 fetchable channels, continuing to skip the three
+  chronically-stale bluesky accounts and the europeanspaceflight.com/substack duplicate; discovery pass ran
+  a 10-query matrix covering the full required coverage. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
