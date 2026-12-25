@@ -93,53 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~11.7h gap, unfiltered full source list (2026-11-24)
-
-- 2026-11-24-N: A 196-candidate queue almost entirely Tesla-SpaceX-merger stock-reaction spam and a
-  massive Pakistani-astronaut/Shenzhou-24 cluster (left out of scope throughout, same no-commercial-
-  prime-named precedent as 2026-10-25-H/2026-11-20-C) still yielded six genuinely new items via direct
-  IR/trade queue entries rather than Google News: Northrop's sixth Falcon 9 booking for Cygnus (Antares
-  330 still undated), a White House Artemis funding-anomalies request, BlackSky's EpochGeo acquisition,
-  ISRO's L&T-HAL industry-built-PSLV milestone, a routine Ariane 6/Amazon Leo batch, and Myriota's
-  Series C first close. A WebSearch synthesis for "NASA Artemis $2 billion boost" surfaced an Axios URL
-  that, fetched via the `r.jina.ai` proxy, turned out to be a verbatim 2019 Trump-administration Artemis
-  funding request (same $1.6B-shaped ask, Bridenstine "down payment" quote) rather than today's story;
-  caught only by checking the fetched content's own dateline against the headline's claimed year, and
-  worth flagging as a new flavor of the stale-resurfacing trap: a search engine can index an old article
-  under a URL/headline that reads as current. The live $2B figure was confirmed instead via Politico/
-  piqmarkets.com/qncnews.com (all dated Nov. 23) and the earlier-fetched Ars Technica piece.
-- 2026-11-24-O: A real figure quoted in a WebSearch result ("Rs 860 crore" for the L&T-HAL PSLV
-  contract) did not appear in either directly-fetched article (Tribune, India Strategic) about today's
-  ISRO-chief statement; left the figure out of the drafted copy entirely rather than trust the search
-  synthesis, consistent with the standing never-state-a-fact-from-an-unfetched-source rule extended to
-  numbers a search engine attaches to an otherwise-correct, dated story.
-- 2026-11-24-P: `arianespace.com`/`newsroom.arianespace.com` fails the `first_party` anti-spoof check:
-  the registry's `arianegroup.json` organization entity records `website` as `ariane.group`, a distinct
-  legal entity from Arianespace itself; reclassified Arianespace's own launch-success release to `trade`
-  rather than resubmit, same shape as the standing same-company-domain-mismatch precedents (Redwire,
-  Airbus, JAXA). Also: Amazon's Leo constellation has no `amazon-leo` registry slug; the entity is still
-  filed under the legacy `kuiper` slug/name in `src/data/registry/constellations/kuiper.json` (a
-  registry-maintenance item for Florian, not something a sweep can fix) — crossfeed facts on an Amazon
-  Leo item must target `entity_slug: "kuiper"`.
-- 2026-11-24-Q: Six same-week procurement/contract dedup collisions needed pre-emptive `dedup_distinct`
-  entries this run (Northrop/Cygnus vs. the NSSL Lane 2 contract mod sharing company+category; the White
-  House Artemis request vs. five unrelated NASA/SpaceX-adjacent procurement items from the trailing
-  week), confirming the standing prolific-category pre-emption practice extends to "procurement" as a
-  category, not just a single prolific company, once several government funding/contract stories land
-  in the same window.
-- 2026-11-24-R: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (six dedup collisions
-  above, plus the Arianespace first_party misclassification); merged cleanly on the second attempt after
-  fixing an invalid `entity_slug` on the Amazon Leo crossfeed fact on a third attempt ("merged 6 new, 5
-  updated, 0 held"), 1357 items up from 1351. Confirmed via a direct `jq` read of all six new items'
-  `snr`/`category`/`impact` fields and all five updated items' grown `sources`/`updates` arrays
-  (Tesla-SpaceX merger committees: 14 sources, 7 updates; Planet European defense deal: 3 sources, 1
-  update; Simera Sense/Spacemanic: 2 sources, 1 update; SpaceX BEAD: 3 sources, 1 update; Zvezda PrK: 2
-  sources, 1 update), the new `registry-candidates.json` `annotate_mismatch` entry for `kuiper.
-  sats_launched_total` (Arianespace's own cumulative count is narrower than the registry field), and a
-  `jq empty` parse check on all six touched data files (items, state, source_ledger, sources, candidates,
-  registry-candidates); held was untouched (no held entries). `bun run build` was not attempted, per the
-  2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~9h17m gap, unfiltered full source list (2026-11-25)
 
 - 2026-11-25-A: A near-total-junk queue (SpaceX/Tesla-merger stock chatter, dozens of Shenzhou-24/
@@ -3467,3 +3420,45 @@ a newer entry if a lesson changes.
   chronically stale bluesky accounts, the europeanspaceflight substack/site harvester duplicates, and three
   unfetched channels given the narrow gap); discovery pass ran a 12-query matrix. `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~6h gap, unfiltered full source list (2026-12-25)
+
+- 2026-12-25-A: A near-total-junk ~34-candidate queue (a dozen off-topic/joke/ad Bluesky "spacex launch"
+  search hits, Musk/Trump-Account philanthropy recirculation out of scope per the standing
+  personal-philanthropy precedent, a stale NASASpaceflight writeup of the already-published Dec. 17 Moon
+  Base architecture release, a routine Starlink 15-21 scrub) yielded zero new items; all four genuine finds
+  were enrichments to standing items, surfaced via a Google News lead (Musk/Panetta), open-web search off a
+  thin bluesky excerpt (the KVOA data-center-appeal lead, which traced to two distinct stories: a terrestrial
+  Cochise County, AZ land-use appeal against a SpaceX-linked "Colossus 3 Data Center," left out of scope as a
+  non-space zoning matter, and a genuine FCC reconsideration petition against the Nov. 25 Starmind grant), a
+  realteslanorth.bsky.social lead chased to its primary FAA-planning-document fact, and the signals pass's
+  jfoust/spacepolicyonline bluesky legs.
+- 2026-12-25-B: A SpaceX data center story thread needed disambiguating by its actual subject before
+  drafting: KVOA's "SpaceX data center approval faces appeal from environmental groups" headline reads as
+  the orbital Starmind fight, but the article itself is about a terrestrial 1,300-acre AI data center
+  (Cochise County, AZ, Special Use Authorization SU26-22, Tombstone Resources LLC and SpaceX) with no
+  satellite or launch nexus; left undrafted as a routine zoning appeal outside CLAUDE.md scope, distinct from
+  the separate, genuine DarkSky/Environment America/PEER Dec. 23 petition for FCC reconsideration of the
+  Starmind grant itself (Earthjustice's own filing PDF rendered as binary via WebFetch with no local
+  pdftoppm available to re-read it, same shape as the standing PDF-local-copy workaround but this time a dead
+  end; sourced instead to a successfully-fetched finance.biggo.com writeup plus a WebSearch synthesis of
+  Earthjustice's and PEER's own press-release titles for the filer/date facts).
+- 2026-12-25-C: Two bsky.app profile pages (`josefaschbacher.esa.int`, `marcolangbroek.bsky.social`,
+  `jfoust.bsky.social`, `anatolyzak.bsky.social`, `andrewjonesspace.bsky.social`,
+  `andrewparsonson.bsky.social`) all rendered blank JS shells on direct WebFetch as usual; the
+  `public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=N` endpoint worked cleanly for
+  all six. A follow-up fetch of the same endpoint with a tight `limit` can also be asked directly for a
+  specific post's raw `uri`/`cid` fields, letting the standard `at://did:.../app.bsky.feed.post/<rkey>` to
+  `https://bsky.app/profile/<handle>/post/<rkey>` mapping construct a real, fetchable permalink for an attach
+  entry when only the aggregate feed (not a numbered post list) is returned by a summarizing fetch.
+- 2026-12-25-D: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 4
+  updated, 0 held"), 1623 items unchanged in count. Confirmed via a direct `jq` read of all four updated
+  items' unchanged `snr` (Starlink/Ukraine: 5, first-party ceiling; Starmind: 4, indirect-sourcing ceiling;
+  Starship/Florida: 4; ISS Loop B: 5, first-party ceiling) and grown `sources`/`updates` arrays, plus the
+  sweep log's six unrelated persistence-bump `snr_movements` entries and a `jq empty` parse check on all
+  seven touched data files (items, state, held, source_ledger, sources, candidates, registry-candidates);
+  held (0 entries) and registry-candidates were both unchanged (no new items, so no crossfeed attestations
+  were required). Signals pass covered 11 of 17 fetchable channels (skipped the three chronically-stale
+  bluesky accounts and the europeanspaceflight.com/substack harvester duplicates); discovery pass ran an
+  11-query matrix covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
