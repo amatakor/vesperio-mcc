@@ -3462,3 +3462,36 @@ a newer entry if a lesson changes.
   bluesky accounts and the europeanspaceflight.com/substack harvester duplicates); discovery pass ran an
   11-query matrix covering the full required coverage. `bun run build` was not attempted, per the 2026-09-09
   CLAUDE.md procedure update.
+
+## Narrow re-check, ~9h gap, unfiltered full source list (2026-12-25, second)
+
+- 2026-12-25-E: Three "fresh-looking" Google News/discovery leads were confirmed stale recirculation on direct
+  fetch, worth logging as a batch: the Rocket Lab "$3.57B order book" stock-blog pieces (shattered.io, 24/7
+  Wall St.) just recycle the Nov. 9 Q3-earnings backlog figure already in the standing item's own headline;
+  Russia's "Rassvet to finish by 2028" Defence Blog piece traces to a techradar.com article dated July 16,
+  2026 (confirmed via direct fetch of its own byline), the exact same 156/2026-292/2027-318/2028 background
+  figure set recirculating five months later under a current Google News date; ESA's "Moving space debris out
+  of the way with OMLET" page is its own Feb. 2026 ESA TV item, not a Dec. 2026 development. A fourth,
+  "NASA invites ISRO to join its Moon Base programme" (DD News), traced on a direct WebSearch to an August
+  2026 announcement. Worth the general reminder that a Google-News-fresh date on even an aggregator-free,
+  single-outlet result is not proof of age; check the actual article's own byline/dateline before drafting,
+  especially for stock-blog "opportunity" pieces and institutional press pages that get periodically
+  re-indexed.
+- 2026-12-25-F: A CAST "Dongfanghong satellite supermarket upgrades to 2.0" Xinhua story (Zhuhai Airshow,
+  Dec. 10, first rocket-purchase-intention listed alongside satellite components) was a genuine 15-day-stale
+  gap no prior sweep had drafted, found via a plain "China commercial space launch contract" discovery query;
+  chased per the predates-window exception and dated on the actual Dec. 10 unveiling. People's Daily Online's
+  and a second Xinhua mirror's text was identical to the original (one wire dispatch); China Daily HK's own
+  piece, differently worded, gave the genuine second corroboration leg.
+- 2026-12-25-G: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 1
+  updated, 0 held"), 1626 items up from 1623. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact` fields (ANA/Starlink: SNR 4, trade base plus informal corroboration,
+  partnership/notable; Hanwha/Jeju: SNR 4, trade base plus `corroboration_2plus`, financial/major; CAST
+  satellite supermarket: SNR 4, mainstream base plus `corroboration_2plus`, product/notable) and the Morgan
+  Stanley SpaceX item's grown `sources` (4, up from 3) and `updates` (1) arrays with `snr` unchanged at its
+  non-first-party ceiling of 4, plus a `jq empty` parse check on all six touched data files (items, state,
+  source_ledger, sources, candidates, held; registry-candidates and held both unchanged, no held entries, no
+  crossfeed facts attested on any of the three new items since none of their companies, SpaceX/Viasat/Hanwha
+  Systems/CASC, had a stated org-vitals fact touched). Signals pass covered 12 of 17 fetchable channels, no
+  X-handle searches run (fetchable legs plus an 11-query discovery matrix covered the window). `bun run
+  build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
