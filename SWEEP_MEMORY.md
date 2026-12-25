@@ -3495,3 +3495,29 @@ a newer entry if a lesson changes.
   Systems/CASC, had a stated org-vitals fact touched). Signals pass covered 12 of 17 fetchable channels, no
   X-handle searches run (fetchable legs plus an 11-query discovery matrix covered the window). `bun run
   build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~2h47m gap, unfiltered full source list (2026-12-25, third)
+
+- 2026-12-25-H: A Christmas Day near-total-junk ~22-candidate queue (SpaceX/Trump-Account stock-pledge
+  chatter, Space.com holiday filler, stale GSLV-F18/NVS-03 and Russia/Rassvet-by-2028 re-indexing) and an
+  8-query discovery matrix both yielded nothing: every genuine-looking lead (Blue Origin's $10B round, the
+  FCC light-licensing order, Planet's EUR450M European defense contract, ESA's EUR260M crew resolution,
+  CAS Space's Dec. 1 sea launch) was already published. A KBR/USGS $350M Earth-observation contract traced
+  to a Jan. 5, 2026 announcement re-indexed under a current date; worth flagging alongside the standing
+  stale-resurfacing precedents.
+- 2026-12-25-I: A cluster of low-tier content-farm sites (pottingshed.org, paleon.org, ts2.tech,
+  tallwire.com, greatlakesdaily.com, seaandjob.com, theridgewoodblog.net, none seen in this file before)
+  recirculated a "Starlink debris anomaly" and a "Kinetica-1/Starlink near-miss" under current-sounding
+  headlines and framing; both events actually occurred in December **2025**, a full year stale, confirmed
+  by checking the underlying dates in each search result (the Register's own piece was dated 2025-12-23).
+  Worth the general reminder that a wave of same-week pickups from previously-unseen low-quality blogs is
+  itself a signal to check the underlying date before treating a story as fresh, extending the
+  2026-11-27-E/2026-11-27-G stale-synthesis pattern to an entire cluster of copycat sites rather than one
+  article or one unfetched source.
+- 2026-12-25-J: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 0
+  updated, 0 held"), 1626 items unchanged. Confirmed via `jq empty` parse checks on all four touched data
+  files (candidates, source_ledger, sources, state); items, held and registry-candidates were all
+  untouched (no new or updated items, so no crossfeed attestations were required). Signals pass covered 6
+  of 17 fetchable channels given the ~2h47m narrow gap (rotating past the three chronically-stale bluesky
+  accounts); discovery pass ran the full 8-query required matrix. `bun run build` was not attempted, per
+  the 2026-09-09 CLAUDE.md procedure update.
