@@ -3529,3 +3529,30 @@ a newer entry if a lesson changes.
   Roscosmos, had a crossfeed-eligible org-vitals fact stated by any source this run). Signals pass covered
   11 of 17 fetchable channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted,
   per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~3h gap, unfiltered full source list (2026-12-26, third)
+
+- 2026-12-26-H: RussianSpaceWeb's own site (a signals-pass fetchable leg, not the bluesky search leg)
+  surfaced a genuine predates-window gap no prior sweep had caught: Roscosmos's next-generation PTK
+  (Orel) crew capsule prototype was destroyed Dec. 7 in its first integrated helicopter drop test at
+  Vostochny when the parachute failed to deploy, per Anatoly Zak's independent reporting (corroborated by
+  Defence24 and by ixbt.com's account of Roscosmos's own carefully-non-committal release). Drafted it, then
+  pulled it before finalize: PTK/Orel is a purely sovereign Roscosmos program with no named commercial-prime
+  contractor and no stated contract or market-access outcome, failing CLAUDE.md's human-spaceflight scope
+  test ("active programs only, where contracts and outcomes affect commercial providers"), the same bar that
+  put the Chinese Shenzhou-23 endurance record out of scope earlier the same day (2026-12-26-A). Worth the
+  general reminder that a vehicle-development *failure* reads as more substantive than a personnel record
+  but isn't automatically in scope on that basis alone; the commercial-angle test applies regardless of how
+  newsworthy the underlying event looks. Flagging for Florian alongside 2026-12-26-A in case sovereign
+  crewed-vehicle test failures (distinct from routine personnel milestones) should be read differently.
+- 2026-12-26-I: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 0
+  updated, 0 held"), 1631 items unchanged. Confirmed via a direct `jq` read of the sweep log's `signals`/
+  `discovery` blocks and a `jq empty` parse check on all six touched data files (items, held, state,
+  source_ledger, sources, candidates); items, held, and registry-candidates were all otherwise untouched (no
+  new or updated items, so no crossfeed attestations were required). Signals pass covered 10 of 17 fetchable
+  channels (skipped the three chronically-stale bluesky accounts, the europeanspaceflight.com/substack
+  duplicates, and Jonathan McDowell's JSR page given the narrow ~3h gap); discovery pass ran the full
+  8-query matrix, every hit either already published or confirmed stale on direct fetch (Spire Global's
+  $33.2M NOAA task order was a Sept. 22, 2026 release whose Dec. 1 period-of-performance start date made it
+  read as fresh; GalaxySpace's $2.17B Series C closed in February 2026). `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
