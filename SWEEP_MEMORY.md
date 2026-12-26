@@ -3556,3 +3556,48 @@ a newer entry if a lesson changes.
   $33.2M NOAA task order was a Sept. 22, 2026 release whose Dec. 1 period-of-performance start date made it
   read as fresh; GalaxySpace's $2.17B Series C closed in February 2026). `bun run build` was not attempted,
   per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h gap, unfiltered full source list (2026-12-26, fourth)
+
+- 2026-12-26-J: A near-total-junk ~32-candidate queue (Starship Flight 16 double-catch celebration reposts,
+  repeated Starlink 15-21 launch-time-update bots at Vandenberg, two Launch Library entries both confirmed
+  NET days out via a direct fetch of their own URLs, SpaceX stock-chatter/analyst clickbait) yielded nothing
+  of its own. The discovery pass's financial query surfaced a genuine ~4-week-stale gap: EYCORE, a Warsaw SAR-
+  radar-payload maker never before profiled on the site, closed an oversubscribed 75 million zloty ($18.3M)
+  round on Nov. 30; SmallSatNews led (trade), Poland Insight gave genuinely independent corroboration (named
+  different investors, no credit line to SmallSatNews), while orbital-wire.com's own writeup explicitly
+  credited "satnews.com" and was left out of scoring sources as a non-independent rewrite. A separate
+  discovery hit, "France awards $1.7 billion contract for next-generation spy satellites" (SpaceNews, Breaking
+  Defense, MSN), read as fresh but is just a USD-converted restatement of the already-published Nov. 5
+  EUR1.5B France/Airbus-Thales IRIS item; confirmed via a direct grep of `items.json` before drafting.
+- 2026-12-26-K: A WebSearch synthesis fabricated a multi-part debris/collision narrative under the query
+  "satellite debris incident regulatory December 2026": a "Chinese CZ-4B rocket body exploded Dec. 12,
+  forcing a $12M ISS emergency maneuver" and a "OneWeb debris/Amazon Kuiper collision Dec. 28 triggering
+  first-ever cascade-liability clauses" claim, the second citing a date two days AFTER the sweep itself
+  (today is Dec. 26), an internal-consistency tell that the whole paragraph was invented rather than
+  summarized from any real source; no fetchable page backed either claim on a follow-up check. Worth the
+  general reminder that a search synthesis citing a future date for an already-happened event is a reliable
+  sign the passage is fabricated outright, not just stale or conflated.
+- 2026-12-26-L: SpacePolicyOnline's bluesky (the only fetchable channel with posts inside this narrow ~5h
+  window) surfaced the Presidential Commission on the U.S. Space Academy submitting its report to the White
+  House; a direct fetch of NASA Watch's own writeup confirmed no commercial company, contractor, or industry
+  partner is named anywhere in the release, so it was left out of scope on the same no-stated-commercial-
+  angle test as Lori Glaze's retirement (2026-12-06-B) and the National Academies workforce report, despite
+  being a dateable federal-education-program milestone.
+- 2026-12-26-M: Black Spade Acquisition III's own SEC 8-K (found via a `dedup_distinct`-free discovery check,
+  not the queue) showed shareholders approved the Astrum Space SPAC merger Dec. 18 with 96.9% of represented
+  votes, but redemptions pulled $163.07 million of the original $172.5 million trust, leaving only about
+  $15.48 million for the combined company; folded into the standing Aug. 27 item as a no-bump attach+patch
+  (official_record source, but the item's base tier stays pinned to the original trade lead since this is a
+  plain attach, not an upgrade) rather than a new item, since it's the same SPAC deal reaching its next stage.
+- 2026-12-26-N: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 1 updated,
+  0 held"), 1632 items up from 1631. Confirmed via a direct `jq` read of the new EYCORE item's `snr`/
+  `snr_trace`/`category`/`impact` fields (SNR 4: trade base 3 plus `corroboration_2plus`) and the Astrum
+  Space item's grown `sources` (3, up from 2) and `updates` (1) arrays with `snr` unchanged at 4, plus a `jq
+  empty` parse check on all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held (20 entries) and registry-candidates were both unchanged (no held entries;
+  EYCORE has no registry profile, correctly noted rather than left silent). Signals pass covered 11 of 17
+  fetchable channels; discovery pass ran a 10-query matrix covering the full required coverage plus two
+  free-slot rotations (Japan, FCC spectrum), both of which traced to a no-commercial-angle sovereign program
+  and already-published items respectively. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
