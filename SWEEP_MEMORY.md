@@ -3501,3 +3501,31 @@ a newer entry if a lesson changes.
   channels; discovery pass ran a 10-query matrix covering the full required coverage. `bun run build` was not
   attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~8.4h gap, unfiltered full source list (2026-12-26, second)
+
+- 2026-12-26-E: A classified Russian Soyuz-2.1b/Plesetsk launch (Defence Ministry boilerplate only, via
+  Interfax) got a clean whitelist `observer` floor from Anatoly Zak's own bluesky post ("likely the 7th
+  EKS-type early warning satellite"), posted independently of the MOD text rather than reposting it;
+  his payload-identification floored the item at SNR 4 without needing RIA Novosti's near-identical MOD
+  dispatch as a second source (which would likely have wire-collapsed against Interfax anyway). Worth
+  the general pattern: for a bare Russian/Chinese MOD "satellite launched, purpose undisclosed" dispatch,
+  check RussianSpaceWeb's bluesky for Zak's own payload read before reaching for a second state-media
+  mirror that will probably collapse as one source.
+- 2026-12-26-F: China News Service (chinanews.com.cn) and a Jiemian 快讯 explicitly crediting CCTV News
+  both carried the identical headline for a Yaogan-56 04-09 launch; finalize correctly wire-collapsed them
+  into one corroboration unit (the `title` field match worked as intended), landing SNR 3 (mainstream base,
+  no lift) rather than 4. A reminder that attesting the verbatim headline on both scoring sources lets the
+  gate catch a same-dispatch collapse the agent would otherwise have scored as two independent sources.
+- 2026-12-26-G: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 3
+  updated, 0 held"), 1631 items up from 1628. Confirmed via a direct `jq` read of all three new items' `snr`/
+  `category`/`impact` fields (Yaogan-56 04-09: SNR 3, mainstream base, wire-collapsed corroboration;
+  EtherealX/Skyroot Tirupati facilities: SNR 4, mainstream base plus `corroboration_2plus`; Roscosmos/EKS:
+  SNR 4, whitelist observer floor) and all three updated items' grown `sources`/`updates` arrays (ISS Loop B:
+  5 updates; Starlink/Ukraine: 3 updates; Rassvet/EU sanctions: 2 updates), plus a `jq empty` parse check on
+  all seven touched data files (items, state, held, source_ledger, sources, candidates,
+  registry-candidates); held (0 entries) and registry-candidates (3 entries) were both unchanged (no held
+  entries; none of the three new items' companies, CASC, EtherealX Exploration Guild, Skyroot Aerospace, or
+  Roscosmos, had a crossfeed-eligible org-vitals fact stated by any source this run). Signals pass covered
+  11 of 17 fetchable channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted,
+  per the 2026-09-09 CLAUDE.md procedure update.
