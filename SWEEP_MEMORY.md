@@ -93,90 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~9h17m gap, unfiltered full source list (2026-11-25)
-
-- 2026-11-25-A: A near-total-junk queue (SpaceX/Tesla-merger stock chatter, dozens of Shenzhou-24/
-  Pakistan-astronaut syndicated wire pickups across small-town US papers via a single AP-style feed,
-  off-topic BBC/Futurism/Space.com filler) still yielded four genuinely new items, three found entirely
-  outside the queue: a discovery-pass M&A search surfaced Cerberus Capital Management's acquisition of
-  Airbus U.S. Space & Defense's satellite manufacturing business (Via Satellite lead, FlightGlobal
-  corroboration, both `trade`); Ars Technica's own reporting (unfetchable directly, but readable via the
-  `r.jina.ai/<url>` proxy) that Amazon is moving a Falcon 9 mission from 2027 to December 2026 after
-  ULA's Vulcan failure, with every other outlet found on a corroboration search explicitly crediting Ars
-  Technica as its source rather than reporting it independently (`crawl: "found_none"` despite real
-  topical pickup); Palmer Luckey's Nov. 18 DealBook Summit commentary on why Musk "shouldn't have to
-  sacrifice the existence of the entire Starlink network" for Ukraine, found via a queue headline chased
-  past its Yahoo Finance republish; and Northwood Space's own PR Newswire release on completing a
-  full-duplex GEO phased-array link under an existing Space Force prototype contract, found only via
-  Vivienne Machi's mandatory Aviation Week author-page leg, not the queue.
-- 2026-11-25-B: The standing same-company-plus-category dedup heuristic fired on BOTH new `launch`-
-  category and `geopolitical`-category items against items the drafting pass's own `items.json` greps
-  (by company name) hadn't surfaced: the Amazon/Falcon 9 item collided with Tim Farrar's Nov. 18
-  Falcon-9-access commentary and the Philippines/SpaceX launch-site-talks item (both company SpaceX +
-  category launch); the Palmer Luckey commentary collided with the UK MOD Starshield-resilience item and
-  the Ramaphosa/Musk South Africa BEE item (both company SpaceX + category geopolitical), neither of
-  which shares any topic with Luckey's DealBook remarks. Worth the reminder that a `jq`/grep sweep by
-  company name alone, run before drafting, will still miss same-category collisions that don't share any
-  obvious keyword with the new item; checking the gate's own rejection message and adding all flagged
-  `dedup_distinct` entries in one pass cleared both on the second attempt.
-- 2026-11-25-C: `finalize-sweep.ts` also rejected a headline containing the word "milestone" ("Northwood
-  Space completes GEO link milestone...") as hype under the exclamation-mark-adjacent hype-word gate;
-  renaming to name the actual action ("closes full-duplex GEO link") cleared it immediately. Worth
-  screening headline drafts for "milestone," not just obvious hype verbs, before submitting.
-- 2026-11-25-D: Shell redirection to write intermediate files (`> /tmp/foo.json`, `> ./scratch.json`) is
-  blocked in this sandbox even inside the repo's own working directory; large tool outputs must be read
-  back via the harness's own saved-output file path (shown in the truncation notice) with the Read tool's
-  `offset`/`limit`, not re-captured by shell redirection. Plan for this when triaging a large
-  `candidates-context` queue.
-- 2026-11-25-E: `bun scripts/finalize-sweep.ts` rejected the first attempt (four missing `dedup_distinct`
-  entries above) and the second attempt (the "milestone" headline hype word); merged cleanly on the third
-  attempt ("merged 4 new, 2 updated, 0 held"), 1361 items up from 1357. Confirmed via a direct grep read
-  of all four new items' `snr`/`category`/`impact` fields and both updated items' patched headline/copy,
-  plus the sweep log's three unrelated persistence-bump `snr_movements` entries and `signals`/`discovery`
-  blocks (12-channel signals pass, 4 X handles, 8-query discovery matrix). `bun run build` was not
-  attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~12h gap, unfiltered full source list (2026-11-25, second)
-
-- 2026-11-25-F: A near-total-junk ~110-candidate queue (SpaceX/Tesla-merger stock chatter, dozens of
-  Shenzhou-24/Pakistan-astronaut syndicated pickups across small-town US papers via a single AP-style feed)
-  still surfaced a major first via the Google News launch feed itself: the FCC's same-day grant of SpaceX's
-  "Starmind" authorization for up to 1 million orbital data-center satellites, the first US authorization
-  for a space-based data-center constellation, widely covered within the hour (Reuters, CNBC, Light
-  Reading, Seeking Alpha). Treated as a new item rather than an update to the existing Starmind filing/
-  emissions-study items since this is the actual grant, not a filing or a third-party study of a pending
-  one; needed `dedup_distinct` against five unrelated same-company-plus-category SpaceX+regulatory items
-  in the window (Greenland Starlink enforcement, the UCL emissions study, the Vermilion Parish CUP, the
-  BEAD no-cost deal, and Colombia/MinTIC), the last one found only from the gate's own rejection message.
-  The FCC's own order (`docs.fcc.gov/public/attachments/DA-26-113A1.docx`) rendered as corrupted binary via
-  WebFetch even after Reading the auto-saved local copy (a `.docx`, not a `.pdf`; the standing PDF-local-
-  copy workaround does not generalize to Word documents), so the item led on Light Reading (trade) rather
-  than an official_record source.
-- 2026-11-25-G: Aerospacelab's own Nov. 24 inauguration of its 20,000-square-metre Charleroi satellite
-  factory (Iris2's largest single production line, tied to the Sept. 10 €2.4B contract already published)
-  surfaced via a Bluesky "satellite constellation" search hit, not the queue; Euronews and Kyiv Post carried
-  the identical CEO Benoit Deper quote verbatim, reading as the same AFP wire text, but neither explicitly
-  credited AFP and both fetched as distinct domains, so both were submitted per the standing
-  don't-under-submit practice and left for the gate's title-collapse detection to adjudicate rather than
-  pre-judging it a wire rewrite.
-- 2026-11-25-H: Two existing items needed refinement, not new cards: SpaceX's BEAD no-cost deal (2026-11-23)
-  had only a vague "~$700M"/"~$636M" range on record; Teslarati and SDxCentral (both fetched directly)
-  gave the deal's finalized exact figure ($738M, ~476,000 locations) and new oversight terms (financial
-  audits and procurement reporting dropped, performance-only oversight retained), landing a genuine
-  `corroboration_2plus` bump (SNR 2 to 3). Louisiana's Nov. 23 pause of SpaceX's Vermilion Parish coastal
-  permit review (a wildlife-habitat proximity concern, 30-day response window) patched the existing CUP
-  item as a copy-only update, WDSU being the only outlet of several same-headline local-TV pickups
-  (klfy.com, myarklamiss.com) that didn't 403 on direct fetch.
-- 2026-11-25-I: `bun scripts/finalize-sweep.ts` rejected the first attempt (the Colombia/MinTIC dedup
-  collision above, surfaced only in the gate's rejection message despite a pre-draft grep for SpaceX+
-  regulatory items in the window); merged cleanly on the second attempt ("merged 2 new, 2 updated, 0
-  held"), 1363 items up from 1361. Confirmed via a direct grep read of both new items' `snr`/`category`/
-  `impact` fields (FCC Starmind grant: SNR 4, trade base plus `corroboration_2plus`; Aerospacelab factory:
-  SNR 4, mainstream base plus `corroboration_2plus`) and both updated items' grown `sources` arrays (BEAD:
-  5 sources, SNR 2 to 3; Vermilion Parish CUP: 2 sources, SNR unchanged at 2), plus the sweep log's
-  `snr_movements` entry and `signals`/`discovery` blocks (13-channel signals pass, 2 X handles, 8-query
-  discovery matrix). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~8.5h gap, unfiltered full source list (2026-11-26)
 
 - 2026-11-26-A: `signalsPass.checked` must list the exact `bsky.app/profile/<handle>` URLs from
@@ -3549,4 +3465,39 @@ a newer entry if a lesson changes.
   rather than left silent). Signals pass covered 13 of 17 fetchable channels, continuing to skip the three
   chronically-stale bluesky accounts and the europeanspaceflight.com/substack duplicate; discovery pass ran
   a 10-query matrix covering the full required coverage. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~6h gap, unfiltered full source list (2026-12-26)
+
+- 2026-12-26-A: Zhu Yangzhu's 216-day Chinese crewed-endurance record (Shenzhou-23, surpassing the prior
+  210-day mark) was judged out of scope on the same personnel/duration-record test as Lori Glaze's
+  retirement (2026-12-06-B) and the Pakistani-astronaut precedent (2026-12-12): a government crewed-program
+  milestone with no stated commercial-prime contract or market-access angle. Flag for Florian if Chinese
+  crewed-endurance records specifically should read differently from the Western routine-personnel
+  exclusions they're being matched against.
+- 2026-12-26-B: A genuinely empty queue-plus-signals-plus-discovery sweep, worth logging as a clean
+  reference case: the 32-candidate harvested queue was entirely launch-schedule bots, Flight 16 double-catch
+  recirculation, and two ISRO "PM Modi congratulates" Google News entries that traced to already-published
+  Sept. 4 (GSLV-F17/EOS-05) and Oct. 30 (GSLV-F18/NVS-03) launches; 10 of 17 signals channels and 3 X-handle
+  searches surfaced only facts earlier same-day sweeps had already folded in (Starlink/Ukraine speed caps,
+  ISS Loop B EVA reschedule, MetOp-SG-B1's fourth delay, MaiaSpace's CEO-swap reaction, PLD Space testing);
+  and a 10-query discovery matrix covering the full required coverage found every apparently-fresh hit
+  (MaiaSpace's Launcher Challenge signing, France/Airbus-Thales's IRIS contract, Airbus/OHB's German
+  missile-warning deal, the FCC's light-licensing and spectrum-abundance items, JAXA's SDA satellite date,
+  BepiColombo's Mio separation) already published, several of them weeks stale despite reading as
+  today's-date hits (the France IRIS contract search result read as December but the underlying SpaceNews
+  piece was dated Nov. 11; the NASA CSDA "eight new companies" X post was from June 18).
+- 2026-12-26-C: The "SpaceX loses contact with Starlink satellite 35956" story (debris, rapid altitude drop,
+  tumbling) recurred in a discovery-pass hit reading as fresh; already flagged year-stale (actual date
+  2025-12-22) by 2026-12-25-K two sweeps earlier. Worth a standing note: this specific satellite-number story
+  keeps resurfacing under current-sounding search snippets and should be treated as permanently stale absent
+  a new, differently-numbered satellite or a differently-dated direct-fetched source.
+- 2026-12-26-D: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 0
+  updated, 0 held"), 1628 items unchanged. Confirmed via a direct `jq` read of the sweep log's two unrelated
+  persistence-bump `snr_movements` entries (British Airways/Starlink, Ethiopia ET-RSS2, both 2 to 3) and a
+  `jq empty` parse check on all seven touched data files (items, held, state, source_ledger, sources,
+  candidates, registry-candidates); items, held, and registry-candidates were all otherwise untouched (no
+  new or updated items, so no crossfeed attestations were required). Signals pass covered 10 of 17 fetchable
+  channels; discovery pass ran a 10-query matrix covering the full required coverage. `bun run build` was not
+  attempted, per the
   2026-09-09 CLAUDE.md procedure update.
