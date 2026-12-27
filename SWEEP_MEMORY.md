@@ -3590,3 +3590,36 @@ a newer entry if a lesson changes.
   and the deal states no funding/M&A/status/headcount fact for SpaceX's). Signals pass covered 11 of 17 fetchable
   channels; discovery pass ran a 10-query matrix covering the full required coverage. `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~3h gap, unfiltered full source list (2026-12-27, third)
+
+- 2026-12-27-J: A Business Insider interview on Meridian Space's CEO was only readable via Khanlist, an
+  aggregator mirror that explicitly credits Business Insider by name with a link; classed the source
+  "Business Insider (via Khanlist)" at `mainstream` tier rather than `informal`, extending the Benzinga/
+  Longbridge republication-attribution pattern (2026-11-28-I) to a new mirror/outlet pair. Meridian Space's
+  own Nov. 17 GlobeNewswire release (readable only via the `r.jina.ai` proxy, direct fetch 403'd) gave
+  genuine, independent corroboration of the company's October test-satellite launch and CEO identity,
+  landing a clean `corroboration_2plus` despite the item never clearing a true second INDEPENDENT report of
+  the CEO's actual quotes.
+- 2026-12-27-K: The same Dec. 21 Johnson Space Center fireside chat that produced the standing NASA
+  Moon-Base mission-control item also contained a distinct, separately newsworthy Isaacman quote (Space
+  Force will need to protect Moon Base astronauts) that only surfaced via a different secondary outlet
+  (Stars and Stripes) covering the same event, not via re-reading NASA's own already-cited release;
+  folded in as a no-bump attach+patch. Extends the standing re-read-an-already-attached-document-for-a-
+  missed-paragraph practice (2026-12-24-J, 2026-12-27-E) to a case where the missed fact lives in a
+  different outlet's coverage of the same primary event, not in the cited document itself: worth checking
+  other contemporaneous coverage of an already-published event's own source venue/date, not just the cited
+  URL, for a second quote the first draft didn't extract.
+- 2026-12-27-L: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (one tagline at 141
+  chars); merged cleanly on the second attempt ("merged 3 new, 2 updated, 0 held"), 1638 items up from
+  1635. Confirmed via a direct `jq` read of all three new items' `snr`/`category`/`impact`/`kind` fields
+  (Rocket Lab Electron 105th mission: SNR 4, `wire_pr` base plus aggregator corroboration, launch/notable;
+  Chanos commentary and Meridian Space commentary: both SNR 4 off `corroboration_2plus`) and both updated
+  items' grown `sources`/`updates` arrays (Geespace: 5 sources, 1 update, impact noise to notable; NASA
+  Moon Base mission control: 3 sources, 1 update, SNR unchanged at its first-party ceiling of 5), the two
+  Electron `flag_refresh` crossfeed proposals (`flights_total` 105, `flights_successful` 101) landing in
+  `registry-candidates.json`, and a `jq empty` parse check on all six touched data files (items, state,
+  source_ledger, sources, candidates, registry-candidates); held (20 entries, unchanged) had no new
+  entries. Signals pass covered 11 of 17 fetchable channels; discovery pass ran a 12-query matrix covering
+  the full required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
