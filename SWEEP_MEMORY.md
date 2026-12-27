@@ -93,106 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~8.5h gap, unfiltered full source list (2026-11-26)
-
-- 2026-11-26-A: `signalsPass.checked` must list the exact `bsky.app/profile/<handle>` URLs from
-  `signals-context`'s `fetchable` array, not the `public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed`
-  API endpoint actually used to fetch them; the first draft attempt was rejected ten times over (one per
-  bluesky channel) for listing the API URLs instead. The standing practice of hitting the AT Protocol
-  endpoint to get real content (the bare profile page is a JS shell) is still correct and still required;
-  just report it back to the gate under the bsky.app profile URL it corresponds to.
-- 2026-11-26-B: A `Rocket Lab posts record $268 million Q3 revenue, $515 million in new Neutron orders`
-  item was almost drafted as new before a grep of recent same-company items caught that this exact Nov. 9
-  SEC 8-K/earnings release was already published same-week as
-  `2026-11-09-rocket-lab-q3-2026-neutron-backlog` (SNR 5, 3 sources, all the same figures). Worth the
-  reminder that a discovery-pass WebSearch surfacing a company's own earnings release can look like a gap
-  when the original sweep already caught it off the SEC filing directly; grep `items.json` by company
-  name across the trailing 2-3 weeks before drafting any financial/earnings item, not just the headline
-  terms from the search.
-- 2026-11-26-C: SpaceX's own announcement (not Musk's personal pledge) that it will donate one Class A
-  share to every active Trump Account, with Musk personally matching the gift, was judged out of scope
-  under the same personal-philanthropy-is-not-a-corporate-event precedent as Musk's October pledge
-  (2026-11-22-K) and Shotwell's July gift: it is a philanthropic gesture tied to a federal savings program,
-  not a disclosed financial transaction (funding round, M&A, 8-K figure, bankruptcy) that changes the
-  company's capital structure or market position. The corporate (not purely personal) framing this time is
-  a genuine distinction from the prior precedent; flagging for Florian in case the corporate-donation angle
-  should be treated differently from a founder's personal gift.
-- 2026-11-26-D: A SemiAnalysis-attributed "SpaceX cuts Blackwell GPU spot prices" claim, repeated across a
-  dozen crypto/financial-news mirrors (KuCoin, CryptoBriefing, Futunn, Longbridge, AGI Hunt, ExplainX,
-  HuggingNews), traced back to an unlinked, never-directly-fetched SemiAnalysis report with no SpaceX or
-  Anthropic confirmation; left entirely undrafted per the standing never-draft-from-synthesis-of-an-
-  unfetched-page rule, extending it to a secondhand industry-analyst claim rather than a news article.
-  A Spain-based EOS-X Space funding round (€110M/$120M, Nov. 6) traced to a stratospheric-balloon tourism
-  company, not an orbital one; left out of scope on the standing suborbital/non-orbital-tourism exclusion
-  regardless of the funding angle.
-- 2026-11-26-E: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the bsky.app URL format
-  above, ten violations at once); merged cleanly on the second attempt ("merged 3 new, 2 updated, 0
-  held"), 1366 items up from 1363. Confirmed via a direct `jq` read of all three new items' `snr`/
-  `category`/`impact` fields (EnduroSat/Blue Origin: SNR 4, trade base plus `corroboration_2plus`;
-  MaiaSpace: SNR 2, trade base minus `corroboration_none`, a same-domain mirror having explicitly credited
-  European Spaceflight so not counted as independent; GalaxEye/Bellatrix: SNR 4, mainstream base plus
-  `corroboration_2plus`) and both updated items' grown `sources`/`updates` arrays (Hera: 4 sources, 1
-  update, SNR unchanged at its first-party ceiling of 5; Starlink/Ukraine saga: 107 sources, 51 updates,
-  SNR unchanged at its indirect-sourcing ceiling of 4), the sweep log's four unrelated persistence-bump
-  `snr_movements` entries, and a `jq empty` parse check on all four touched data files (items, state,
-  held, source_ledger); held and registry-candidates were untouched (no held entries; none of the three
-  new items' companies had a registry profile with a like-for-like crossfeed metric). `bun run build` was
-  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~3h gap, unfiltered full source list (2026-11-26, second)
-
-- 2026-11-26-F: A near-total-junk 71-candidate queue (SpaceX/Trump-Accounts stock-giveaway pledge mirrors,
-  extending the standing personal-philanthropy-is-not-a-corporate-event precedent from 2026-11-22-K/
-  2026-11-26-C, plus a Pakistani-astronaut/Shenzhou-24 cluster, out of scope per the standing
-  no-commercial-prime-named precedent) and a clean 8-query discovery matrix plus 14/17 fetchable signals
-  channels yielded exactly one genuine development, found via Jeff Foust's bluesky repost: on-record
-  scientific pushback (astrophysicist Adam Becker and the American Astronomical Society via an AP/KSAT
-  piece, Monash University's Michael Brown via his university's own Medianet expert-comment release) against
-  the Nov. 25 FCC Starmind authorization, folded in as an `attach`+`patch` enrichment with no `bump` (the
-  item was already at its indirect-sourcing ceiling of 4; a 4th and 5th source added zero delta, confirming
-  the ceiling holds regardless of corroboration count once reached). A Cosmoserve "raises $6 million" Business
-  Today piece read as fresh but Inc42's own earlier report dated the actual seed round to Nov. 5, three weeks
-  stale; a classified USSF-380 Falcon 9 launch was still "Go for Launch" for Nov. 29 per Launch Library,
-  i.e. not yet flown, so left undrafted rather than published as a scheduling note. A WSJ "Amazon's rival to
-  Starlink is struggling" feature was left undrafted as a synthesis of already-published facts (the Vulcan
-  failure, an Arianespace satellite-batch delay) rather than drafted as a new item with its own fact.
-- 2026-11-26-G: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 1
-  updated, 0 held"), 1366 items unchanged (update-only sweep). Confirmed via a direct `jq` read of the
-  updated item's grown `sources` (5, up from 3) and `updates` arrays and unchanged `snr`/`snr_trace` (still 4,
-  only the pre-existing `corroboration_2plus` modifier logged, the two new attaches producing zero-delta
-  pushes as expected at the ceiling), the sweep log's `signals`/`discovery` blocks, and a `jq empty` parse
-  check on all six touched data files (items, held, state, source_ledger, sources, candidates); held and
-  registry-candidates were untouched (no held entries; the update carried no crossfeed-eligible fact). `bun
-  run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
-## Narrow re-check, ~11h52m gap, unfiltered full source list (2026-11-26, third)
-
-- 2026-11-26-H: A Telecompaper/aggregator-sourced "German armed forces plan satellite constellation" lead
-  (Satcom BW 4) carried wildly inconsistent satellite counts (100/200/600) and budget figures (€8-10B/€15B/
-  €35B) across secondary write-ups, because several conflated two distinct programs (SATCOMBw Stage 4
-  secure comms vs. the separate SPOCK 2 reconnaissance constellation) and one cited a stale January 2026
-  estimate from before Rheinmetall-OHB and Airbus merged into one consortium. Handelsblatt.com itself
-  (German business daily, paywalled on other articles in the past) fetched cleanly for the specific,
-  dated Nov. 24 piece and gave one internally consistent figure set (600 satellites, €15B incl. VAT/10-yr
-  ops, three unnamed insiders, signature "within weeks," Bundestag Q1 2027, first launch NET 2030); worth
-  going straight to the primary outlet's own most-recent, dated article rather than trusting aggregator
-  summaries when a program's reported numbers disagree across sources.
-- 2026-11-26-I: ITU's own press release (itu.int) fetched cleanly for a same-day PP-26 (Plenipotentiary
-  Conference, Doha, Nov. 9-27) resolution, the first ITU PP-26 resolution dedicated to lunar spectrum;
-  worth checking itu.int directly for other PP-26 outcomes before this year's conference closes Nov. 27.
-- 2026-11-26-J: Bluesky stale-cache (2026-11-22-C/F) recurred for three different accounts this run
-  (chenryspace, tmfassociates, sciguyspace all served months-old feeds) while the other seven bluesky
-  fetches were current; confirms the stale-cache risk is per-fetch, not a fixed account list, and every
-  bluesky result still needs its own newest-post-date sanity check against `lastSweep`.
-- 2026-11-26-K: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 1
-  updated, 0 held"), 1369 items up from 1366. Confirmed via a direct grep read of all three new items'
-  `snr`/`category`/`impact` fields (Rheinmetall/OHB/Airbus Bundeswehr: SNR 2, mainstream base minus
-  `corroboration_none`; Thales Alenia SPV: SNR 2, trade base minus `corroboration_none`; ITU lunar
-  spectrum: SNR 5, official_record ceiling) and the updated Tamaulipas debris item's grown
-  `secondary_urls` (8, up from 5) with SNR correctly unchanged at 4 (no bump requested, Sheinbaum's
-  airspace-talks request folded in as a copy-only enrichment). `bun run build` was not attempted, per the
-  2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~8h20m gap, unfiltered full source list (2026-11-27)
 
 - 2026-11-27-A: A ~95-candidate queue was almost entirely two sagas: the FCC's Nov. 25 Starmind grant
@@ -3601,3 +3501,45 @@ a newer entry if a lesson changes.
   free-slot rotations (Japan, FCC spectrum), both of which traced to a no-commercial-angle sovereign program
   and already-published items respectively. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
+
+## Narrow re-check, ~6h41m gap, unfiltered full source list (2026-12-27)
+
+- 2026-12-27-A: A near-total-junk ~25-candidate queue (Trump Account SpaceX-share-donation chatter, a wall
+  of Starlink 15-21/Smart Dragon 3 launch-alert Bluesky bots, Starship Flight 16 celebration reposts) still
+  yielded two genuine flown launches: a routine Starlink batch from Vandenberg (led on Spaceflight Now's own
+  direct-fetched live-coverage page rather than the thinner BASENOR/Bluesky queue entries) and Geespace's
+  Geely-07 constellation batch on a sea-based Smart Dragon 3, the first time this site has covered Geely's
+  own satellite IoT program despite the Launch Library mission title implying six prior "Group" launches.
+  Both needed `dedup_distinct` against the standing Dec. 19 Amazon Leo LF-04 and Dec. 21 Starship Flight 16
+  items purely on shared company SpaceX + category `launch` within 7 days; the Starlink item alone, not
+  Geespace's unrelated company, tripped the heuristic.
+- 2026-12-27-B: Two independent WebSearch syntheses fabricated or misattributed facts that a direct fetch
+  then disproved, worth logging as a pair: a "the 12 spacecraft complete the first part of Geely's
+  constellation" framing (plus a fabricated "240 satellites total, 75 in orbit" figure attributed to
+  newspaceeconomy.ca) appeared in search summaries but was absent from both the directly-fetched Global
+  Times article and the newspaceeconomy.ca page itself; left both claims out of the item entirely. Separately,
+  a Moneycontrol "Razor Crest MK1 ... 150-acre facility" lead that read as a fresh Dec. 27 story traced via
+  several outlets (thedeeptech.in, Deccan Chronicle, Plutus IAS) to the same Dec. 25 CM-inauguration event
+  already published as `2026-12-25-etherealx-skyroot-tirupati-facilities`; the specific engine-spec figures
+  (Pegasus 80 kN, Stallion 1.2 MN) traced further back to a thedeeptech.in piece independently dated Oct. 28,
+  2026, two months stale and from a different (likely earlier, informal) facility reveal, not this week's
+  reporting. Left unattached rather than graft Oct.-dated specs onto the Dec. 25 story.
+- 2026-12-27-C: Confirmed PIB's "Strengthening India's Space Sovereignty" backgrounder (first flagged stale
+  2026-12-08-J, originally posted 14 Aug 2026) is a permanently-recurring Google News resurfacing, the same
+  shape as the Starlink satellite-35956 case (2026-12-26-C): it reappeared again today under a fresh-looking
+  Dec. 27 timestamp with identical content. Treat any future hit on this exact PIB headline as stale on
+  sight without a fresh fetch.
+- 2026-12-27-D: The signals pass's SpacePolicyOnline bluesky leg surfaced NASA's "go" confirmation for the
+  next ISS Loop B spacewalk hours before any queue entry carried it; folded into the standing Dec. 21 item as
+  a no-bump `copy`+attach update. `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the two
+  SpaceX+launch dedup collisions above); merged cleanly on the second attempt ("merged 2 new, 2 updated, 0
+  held"), 1634 items up from 1632. Confirmed via a direct `jq` read of both new items' `snr`/`snr_trace`/
+  `category`/`impact` fields (Starlink 15-21: SNR 4, trade base off Spaceflight Now plus `corroboration_2plus`
+  from 3 distinct sources; Geespace/Smart Dragon 3: SNR 4, mainstream base off Xinhua plus
+  `corroboration_2plus`) and both updated items' grown `sources`/`updates` arrays (Avio/IRIDE: 3 sources, 3
+  updates; ISS Loop B: 13 sources, 6 updates), plus a `jq empty` parse check on all seven touched data files
+  (items, held, state, source_ledger, sources, candidates, registry-candidates); held (20 entries) and
+  registry-candidates (3 entries) were both unchanged (no held entries; neither new item's company, SpaceX or
+  Geespace, had a registry profile with a like-for-like crossfeed metric this run). Signals pass covered 10
+  of 17 fetchable channels; discovery pass ran the full 8-query matrix, every other hit already published.
+  `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
