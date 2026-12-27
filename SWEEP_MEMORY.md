@@ -3543,3 +3543,50 @@ a newer entry if a lesson changes.
   Geespace, had a registry profile with a like-for-like crossfeed metric this run). Signals pass covered 10
   of 17 fetchable channels; discovery pass ran the full 8-query matrix, every other hit already published.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~8.5h gap, unfiltered full source list (2026-12-27, second)
+
+- 2026-12-27-E: An X-handle search for Sandra Erwin surfaced a genuine gap the harvested queue never carried: a Dec.
+  24 SpaceNews piece on SpaceX's own briefing document (already the standing Dec. 23 Ukraine speed-cap item's lead
+  source) stating it has "worked beyond the pace initially dictated by the DOW" to accelerate Space Data Network
+  satellite launches "to an unprecedented rate, indeed at a record pace even for SpaceX," displacing some of
+  SpaceX's own commercial Starlink launches. Re-read the already-attached first-party PDF (fetched via the
+  auto-saved local-copy Read-tool workaround, same as the congress.gov/state.gov PDF precedents) for the exact
+  paragraph rather than treating the item as fully mined after its initial draft, continuing the 2026-12-24-J
+  pattern; folded in as a no-bump copy-only update needing no new source attach since the fact was already in the
+  item's own lead document.
+- 2026-12-27-F: A SoftBank/SpaceX Starlink Mobile V2 Japan contract (signed Dec. 24, surfaced via a WebSearch
+  rather than the harvested queue or any fetchable signals channel) chased cleanly past the 3-day predates-window
+  gap: SoftBank's own press release (softbank.jp) cannot classify `first_party` since SoftBank has no registry
+  organization profile, the same no-registry-entity pattern as Ford/NVIDIA/York/CMSA; led instead on Impress's
+  k-tai.watch (an established Japanese telecom trade outlet) as `trade`, with SoftBank's own page attached
+  `informal` and a Yahoo Finance piece attached `mainstream` for genuine `corroboration_2plus`, mirroring the
+  Sept. 15 KDDI Starlink Mobile V2 item's exact scoring shape (SNR 4, trade base 3 plus corroboration). A
+  companion NTT Docomo V2 deal turned up in the same search but traced to an Aug. 17 Telecompaper piece, over
+  four months stale and not itself major/seismic enough to warrant a predates-window chase; left undrafted.
+- 2026-12-27-G: Andrew Parsonson's bluesky repost of his own "ArianeGroup Expands Toulouse Facility" piece (Dec.
+  22 publish date) read as a fresh capacity-expansion story (ammonium perchlorate production up 60%, 5,000 to
+  8,000 tonnes/year, for Ariane 6/Vega C cadence growth) but traced, via a French-language search, to an April 9,
+  2026 Toulouse building-permit authorization already reported in full by MediaCités in June 2026; European
+  Spaceflight's Dec. 22 English write-up was the first English-language coverage, not a new development. Left
+  undrafted as stale recirculation despite being genuinely new to this site's own coverage, since the underlying
+  event itself is 8+ months old and already public. Worth the general reminder that "first English coverage of an
+  old story" is not the same test as "new information" when the original-language reporting already fully covered
+  the facts months earlier.
+- 2026-12-27-H: A same-day Rocket Lab Electron/BlackSky Gen-3 7 launch (liftoff 13:56 UTC) was still in Launch
+  Library's "in flight" status with no deployment confirmation from any source by sweep time; left undrafted
+  rather than publish an unconfirmed outcome, to be picked up (with its actual success/failure facts) by a later
+  sweep once resolved.
+- 2026-12-27-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (`draft.coverage` used tags,
+  "connectivity"/the update's "geopolitical" needed to be the categories not tags; fixed to `["contract",
+  "geopolitical"]`); merged cleanly on the second attempt ("merged 1 new, 1 updated, 0 held"), 1635 items up from
+  1634. Confirmed via a direct `jq` read of the new SoftBank item's `snr`/`snr_trace`/`category`/`impact` fields
+  (SNR 4, trade base 3 off k-tai.watch plus `corroboration_2plus` from 3 distinct sources, contract/notable) and
+  the Ukraine speed-cap item's unchanged `snr` (5, first-party ceiling) with `updates` grown to 4 (up from 3) and
+  `sources` unchanged at 8 (no new URL attached, since the new fact came from the already-cited lead document),
+  plus a `jq empty` parse check on all seven touched data files (items, held, state, source_ledger, sources,
+  candidates, registry-candidates); held (20 entries) and registry-candidates (3 entries) were both unchanged (no
+  held entries; the new item's crossfeed facts list was empty with a note, since SoftBank has no registry profile
+  and the deal states no funding/M&A/status/headcount fact for SpaceX's). Signals pass covered 11 of 17 fetchable
+  channels; discovery pass ran a 10-query matrix covering the full required coverage. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
