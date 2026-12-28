@@ -3582,3 +3582,55 @@ a newer entry if a lesson changes.
   Marcia Smith's and Andrew Parsonson's duplicate bluesky legs since their site/substack legs were already
   fetched); discovery pass ran the full 8-query matrix. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Deep sweep (harvester-escalated, 7-day window), ~11.75h gap (2026-12-28, fifth)
+
+- 2026-12-28-F: `candidates-context` escalated to `mode: "deep"` on its own (prior sweeps had not been
+  all-zero-add, so the 7-day window plus full signals/discovery requirements kicked in regardless); a
+  ~726-candidate queue was almost entirely the same already-published sagas (SpaceX/Trump-account stock
+  gifts, the Ukraine Starlink-throttling dispute, Starship Flight 16 double-catch recirculation, ISS Loop B
+  spacewalk saga, a wall of Federal Register fisheries/airworthiness notices unrelated to space) with
+  `previously_presented` re-surfacing most of it. Reading candidate titles in bulk first (grep for `"title"`
+  across the raw context dump) before touching any individual URL was far faster than opening entries one
+  at a time, and let one pass separate the ~15 genuinely dateable/unknown stories from the junk.
+- 2026-12-28-G: Checking all 17 deep-mode-mandatory signals channels directly (the public bsky
+  `getAuthorFeed` XRPC endpoint for the 10 bluesky legs, plain WebFetch for the 4 standalone sites) paid off
+  twice in one pass: European Spaceflight's and ESA's own bluesky accounts confirmed the day's Vega C/IRIDE
+  launch hours before any queue entry carried it cleanly, and SpaceNews' bluesky surfaced a Mitsubishi
+  Electric/Starlab investment the harvested queue never carried at all. Most of the other 15 channels (Josef
+  Aschbacher, Marco Langbroek, Caleb Henry, Tim Farrar, Eric Berger, Jonathan McDowell, Anthony Colangelo,
+  Vivienne Machi) returned only stale or off-topic posts (holiday banter, months-old reposts), confirming
+  the full-coverage requirement is cheap insurance, not wasted effort, even when most legs come back empty.
+- 2026-12-28-H: Two companies with no registry profile on either side of a deal (Mitsubishi Electric
+  investing in Starlab Space, neither of which has a profile; Starlab's JV partner Voyager Technologies does
+  but wasn't the actual counterparty) meant neither party's own domain could classify `first_party`, the same
+  no-registry-entity pattern as Ford/SoftBank/NVIDIA. Both sides' own pages (`mitsubishielectric.com`,
+  `starlab-space.com`) landed `informal`; the one lift available was that Mitsubishi Electric's release was
+  ALSO distributed over Business Wire (found via a Yahoo Finance mirror crediting Business Wire explicitly),
+  giving a `wire_pr` tier-4 lead with the company's own matching-titled page correctly collapsing against it
+  at finalize, while Starlab's differently-titled page and an independently-bylined Pulse2 write-up stayed as
+  genuine distinct corroboration. The same shape applied to a same-run Redwire item (ir.rdw.com, Redwire's own
+  domain, doesn't match its registered `redwirespace.com` and scores `informal`; a StockTitan mirror crediting
+  Business Wire was the `wire_pr` upgrade).
+- 2026-12-28-I: A delayed item tracked purely as a schedule-slip story (`2026-11-14-avio-vega-c-iride-
+  christmas-delay`, impact `noise`, three prior `attach`-only updates chasing the NET date) finally flew this
+  run; the actual launch carried a genuine capability milestone (IRIDE's first SAR satellites, a new bus
+  platform's debut) that a direct ESA confirmation plus two further European Spaceflight/NASASpaceflight
+  write-ups supported. Patched it via `rescore` (not a plain `attach`+`bump`) to both upgrade the lead to
+  ESA's own page and raise `impact` from `noise` to `notable` in the same update, since a plain bump can't
+  change the lead or the impact tier. Worth the reminder that a "delay" item is provisional by nature and
+  should be re-examined for a full rescore once the delayed event actually happens, not just bumped.
+- 2026-12-28-J: `bun scripts/finalize-sweep.ts` rejected the first three draft attempts, all on the same
+  140-char tagline cap (two different taglines on two different items each ran 1-14 chars over); trimming
+  both merged cleanly on the fourth attempt ("merged 2 new, 1 updated, 0 held"), 1640 items up from 1638.
+  Confirmed via a direct read of both new items' `snr`/`snr_trace`/`category`/`impact` fields (both SNR 4,
+  `wire_pr` base, no further lift since the wire-rewrite collapse absorbed each item's one same-domain
+  confirming page) and the IRIDE item's `snr_trace.history` (3 to 5, first-party ceiling, reason text equal
+  to the update's `note`), plus the sweep log's `corroboration_collapses` (two `wire_rewrite` collapses, one
+  `same_domain` collapse on the IRIDE item's two European Spaceflight articles) and `snr_movements` entries.
+  Held (unchanged) and registry-candidates (unchanged) were both untouched: all crossfeed blocks were empty
+  with notes since none of Redwire, D-Orbit, Mitsubishi Electric, or Starlab Space had a stated funding/M&A/
+  status/headcount/HQ fact this run. Signals pass covered all 17 fetchable channels (deep-mode requirement,
+  no rotation skip); discovery pass ran a 10-query matrix covering the full required coverage. `check-feed.ts`
+  and `bun run build` were not attempted (outside this run's mandated script list; the scheduled workflow's
+  own post-agent step owns the build per the 2026-09-09 CLAUDE.md procedure update).
