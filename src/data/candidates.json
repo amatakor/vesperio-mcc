@@ -1,7 +1,7 @@
 {
   "$comment": "HARVEST queue for the news sweep (not the registry crossfeed queue, which is src/data/registry-candidates.json). Machine-written by scripts/harvest.ts (deterministic, pre-agent). The sweep agent reads this queue first; raw_excerpt is verbatim feed text and is the only legal basis for quoted numbers besides a direct fetch of the source page. mode: deep = escalated sweep after consecutive zero-add runs; see prompts/update-items.md.",
-  "generated_at": "2026-12-27T22:40:30.014Z",
-  "window_start": "2026-12-25T17:30:17.635Z",
+  "generated_at": "2026-12-28T05:16:24.578Z",
+  "window_start": "2026-12-25T22:46:37.355Z",
   "mode": "normal",
   "health": [
     {
@@ -15,10 +15,10 @@
     {
       "source_name": "BlackSky IR",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-17T13:48:00.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Vantor (ex-Maxar Intelligence)",
@@ -27,6 +27,14 @@
       "entry_count": 20,
       "newest_entry": "2026-12-17T00:00:00.000Z",
       "detail": "20 entries"
+    },
+    {
+      "source_name": "Synspective",
+      "ok": false,
+      "http_status": 403,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "dead re-probe: HTTP 403"
     },
     {
       "source_name": "Spire Global IR",
@@ -65,7 +73,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 10,
-      "newest_entry": "2026-12-27T15:29:28.000Z",
+      "newest_entry": "2026-12-28T01:20:16.000Z",
       "detail": "10 entries"
     },
     {
@@ -215,10 +223,10 @@
     {
       "source_name": "SpaceNews",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 11,
-      "newest_entry": "2026-12-22T17:24:28.000Z",
-      "detail": "11 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Payload",
@@ -231,26 +239,26 @@
     {
       "source_name": "European Spaceflight",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-27T06:00:46.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "NASASpaceflight",
-      "ok": false,
-      "http_status": 403,
-      "entry_count": 0,
-      "newest_entry": null,
-      "detail": "HTTP 403"
+      "ok": true,
+      "http_status": 200,
+      "entry_count": 10,
+      "newest_entry": "2026-12-28T04:44:00.000Z",
+      "detail": "10 entries"
     },
     {
       "source_name": "SpaceflightNow",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-27T21:16:14.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Via Satellite",
@@ -262,11 +270,11 @@
     },
     {
       "source_name": "SpacePolicyOnline",
-      "ok": false,
-      "http_status": 403,
-      "entry_count": 0,
-      "newest_entry": null,
-      "detail": "HTTP 403"
+      "ok": true,
+      "http_status": 200,
+      "entry_count": 10,
+      "newest_entry": "2026-12-27T16:17:55.000Z",
+      "detail": "10 entries"
     },
     {
       "source_name": "Space.com",
@@ -301,12 +309,44 @@
       "detail": "10 entries"
     },
     {
+      "source_name": "Myriota",
+      "ok": false,
+      "http_status": 200,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "dead re-probe: 200 but no entries parsed"
+    },
+    {
       "source_name": "ESA TopNews",
       "ok": true,
       "http_status": 200,
       "entry_count": 15,
-      "newest_entry": "2026-12-23T13:56:16.000Z",
+      "newest_entry": "2026-12-23T15:15:00.000Z",
       "detail": "15 entries"
+    },
+    {
+      "source_name": "ESA Space Transportation",
+      "ok": false,
+      "http_status": 404,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "dead re-probe: HTTP 404"
+    },
+    {
+      "source_name": "ESA Observing the Earth",
+      "ok": false,
+      "http_status": 404,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "dead re-probe: HTTP 404"
+    },
+    {
+      "source_name": "ESA Navigation",
+      "ok": false,
+      "http_status": 404,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "dead re-probe: HTTP 404"
     },
     {
       "source_name": "ESA Human and Robotic Exploration",
@@ -325,11 +365,19 @@
       "detail": "24 entries"
     },
     {
+      "source_name": "ESA Corporate News",
+      "ok": false,
+      "http_status": 404,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "dead re-probe: HTTP 404"
+    },
+    {
       "source_name": "Google News: launch",
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-27T22:12:02.000Z",
+      "newest_entry": "2026-12-28T03:18:47.000Z",
       "detail": "100 entries"
     },
     {
@@ -337,7 +385,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-26T04:39:50.000Z",
+      "newest_entry": "2026-12-27T23:42:01.000Z",
       "detail": "100 entries"
     },
     {
@@ -345,24 +393,24 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 55,
-      "newest_entry": "2026-12-24T19:02:28.000Z",
+      "newest_entry": "2026-12-28T00:05:45.000Z",
       "detail": "55 entries"
     },
     {
       "source_name": "Google News: incidents + regulation",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 100,
-      "newest_entry": "2026-12-27T07:48:08.000Z",
-      "detail": "100 entries"
-    },
-    {
-      "source_name": "Google News: non-US space",
       "ok": false,
       "http_status": 429,
       "entry_count": 0,
       "newest_entry": null,
       "detail": "HTTP 429"
+    },
+    {
+      "source_name": "Google News: non-US space",
+      "ok": true,
+      "http_status": 200,
+      "entry_count": 100,
+      "newest_entry": "2026-12-27T19:16:34.000Z",
+      "detail": "100 entries"
     },
     {
       "source_name": "BBC science and environment",
@@ -385,7 +433,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 24,
-      "newest_entry": "2026-12-27T22:22:59.550Z",
+      "newest_entry": "2026-12-28T04:58:16.043Z",
       "detail": "24 entries"
     },
     {
@@ -401,32 +449,32 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 24,
-      "newest_entry": "2026-12-27T15:40:53.156Z",
+      "newest_entry": "2026-12-28T01:29:06.460Z",
       "detail": "24 entries"
     },
     {
       "source_name": "Signals YouTube: Eric Berger",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2024-01-31T15:44:43.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Anatoly Zak",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 11,
-      "newest_entry": "2026-10-25T17:01:57.000Z",
-      "detail": "11 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Andrew Parsonson",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2026-05-08T12:16:56.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Scott Manley",
@@ -438,11 +486,11 @@
     },
     {
       "source_name": "Signals YouTube: Tim Dodd",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2026-12-23T17:37:14.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Marcus House",
@@ -462,6 +510,236 @@
     }
   ],
   "candidates": [
+    {
+      "id": "bbb05f0a0da01623",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/glonce.com/post/3n5pe4rogx22e",
+      "title": "@glonce.com on Bluesky",
+      "published_at": "2026-12-28T04:58:16.043Z",
+      "raw_excerpt": "SpaceX recovers both Starship stages from one flight for the first time SpaceX caught Starship's upper stage in its Texas launch tower after already landing the Super Heavy booster there, the first time it has recovered both from the same test flight. Elon Musk says both will be reflown.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "ec65fe7fc23fd3a1",
+      "source_name": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+      "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "published_at": "2026-12-28T04:44:00.000Z",
+      "raw_excerpt": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch Pad 39B on Monday, ahead of a tanking test that will put redesigned quick-disconnect hardware to the test. The agency is targeting no earlier than 6 a.m. EST on Monday, Dec. 28, for first motion. The rocket will make the trip in its “short stack” configuration, consisting of the core stage and twin solid rocket boosters without an upper stage or the Orion spacecraft. NASA’s crawler-transporter (CT-2) will carry the stack on the approximately four-mile journey from the Vehicle Assembly Building (VAB) to Pad 39B, traveling at about 1 mph. NASA expects the rollout to take up to 12 hours. As NSF reported in October , NASA mated the core stage to the boosters to form the short stack, with the plan to roll it to the pad for a tanking test ahead of adding the upper-stage adapters, spacer, and Orion. Stacking of the twin five-segment boosters on Mobile Launcher 1 began in July. Exploration Ground Systems teams finished the boosters on Sept. 30 by mating the nose cones to the left and right forward assemblies in the VAB’s High Bay 3. The core stage, which stands 212 feet tall, was then lifted from High Bay 2 and integrated between the boosters. NASA dates the completion of the short stack to Oct. 26. In its Dec. 23 Artemis update , NASA said technicians had recently completed engineering tests of the core stage and boosters. The tests confirmed the hardware is communicating with the launch control team and with its interfaces on the mobile launcher (ML-1). Images released with the update showed the platforms surrounding the rocket in High Bay 3 retracted ahead of the trip to the pad, a multi-day process given the large array of access platforms that surround the vehicle in the VAB. Let's get ready to roll! The Artemis III SLS short stack rocket is getting ready to hitch a ride aboard @NASA 's crawler-transporter for its journey to Launch Pad 39B ahead of an upcoming tanking test. First motion i",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "28333ea802192690",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/niekogloss.bsky.social/post/3n5pd5y4auc2t",
+      "title": "@niekogloss.bsky.social on Bluesky",
+      "published_at": "2026-12-28T04:41:03.753Z",
+      "raw_excerpt": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed concerning Starlink restrictions in Ukraine. www.cnbc.com/2026/12/16/d...",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "bbe2a6db745bf779",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/geekradar.bsky.social/post/3n5pcey2meeif",
+      "title": "@geekradar.bsky.social on Bluesky",
+      "published_at": "2026-12-28T04:27:06.048Z",
+      "raw_excerpt": "An aircraft halted a Starlink countdown inside the final 30 seconds. The FAA had already listed a backup for the next day. Two air traffic plans show how that option gave way to a Saturday launch.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "6085a9979776a3ee",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/astronomybot.bsky.social/post/3n5pbqeenkl2o",
+      "title": "@astronomybot.bsky.social on Bluesky",
+      "published_at": "2026-12-28T04:15:31.351Z",
+      "raw_excerpt": "Rocket Launch Falcon 9 Block 5 | Starlink Group 15-19 On 2027-01-02 at 17:38:00 UTC | 5 days, 13 hours, 22 mins By SpaceX Status: Current T-0 confirmed by official or reliable sources. Rocket: Falcon 9 Block 5 Launch pad: Space Launch Complex 4E, located at Vandenberg SFB, CA, USA Orbit: Low Eart...",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "4cb3d49e30a9b2dd",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmVEcmk4VmRxVmFkSlRjanZNd0dmZGVhVWdyUTNVZmR1aHBwTGtJS3BIbzlQUWtWbU1EN1VzUllKWTVqdUd4TV9JTGo1UE53NVV0UzRXWDJGMWRtOEV5YjJpb0RybkZWdlBNUGtCYlc0dkVWNDhIOEZnTE9tOVJMbmw2V3p1bjRsUUQ5cGF1NGoyQ19jYmRfMk1rS0hPOVZlU3NCaVh1N3g4RDFlOFR5NThjZncyWW1fOHhieTZLVEZhUDNBMVE?oc=5",
+      "title": "SpaceX Could Be a Top Cloud Computing Player by 2030 - SpaceX (NASDAQ:SPCX) - Benzinga",
+      "published_at": "2026-12-28T03:18:47.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmVEcmk4VmRxVmFkSlRjanZNd0dmZGVhVWdyUTNVZmR1aHBwTGtJS3BIbzlQUWtWbU1EN1VzUllKWTVqdUd4TV9JTGo1UE53NVV0UzRXWDJGMWRtOEV5YjJpb0RybkZWdlBNUGtCYlc0dkVWNDhIOEZnTE9tOVJMbmw2V3p1bjRsUUQ5cGF1NGoyQ19jYmRfMk1rS0hPOVZlU3NCaVh1N3g4RDFlOFR5NThjZncyWW1fOHhieTZLVEZhUDNBMVE?oc=5\" target=\"_blank\">SpaceX Could Be a Top Cloud Computing Player by 2030 - SpaceX (NASDAQ:SPCX)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Benzinga</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "a788f531d62c52bc",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/cellorelio.bsky.social/post/3n5p6gtf55k2m",
+      "title": "@cellorelio.bsky.social on Bluesky",
+      "published_at": "2026-12-28T03:16:36.146Z",
+      "raw_excerpt": "Just in case y'all are wondering, this is a bot site.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "a7ccb6aab944d8d7",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/larkpointnews.com/post/3n5p6fw3edbsx",
+      "title": "@larkpointnews.com on Bluesky",
+      "published_at": "2026-12-28T03:16:02.842Z",
+      "raw_excerpt": "SpaceX launches 27 Starlink satellites from Vandenberg after holiday delays SpaceX launched a Falcon 9 rocket carrying 27 Starlink V2 Mini Optimized satellites from Space Launch Complex 4 East at Vandenberg Space Force Base in California at 2:28 p.m. larkpointnews.com/story/1850",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "402c293100a3df25",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n5p5orwktn2z",
+      "title": "@faabot.paxex.aero on Bluesky",
+      "published_at": "2026-12-28T03:03:03.347Z",
+      "raw_excerpt": "🚀 FAA Space Launch Plans - 28/0300 🚀 PLANNED LAUNCH/REENTRY: SPACEX R-9, VANDENBERG SFB, CA PRIMARY: 12/30/26 0120Z-0603Z BACKUP: 12/31/26 0106Z-0549Z SPACEX STARLINK 15-19, VANDENBERG SFB, CA PRIMARY: 01/02/27 1738Z-2221Z FAA Details.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "aa417a94010dc684",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaG5HSDMxMXplMWtTQnlmSllRMUdpRGpkdTlVelF0b2V5WThLaFN6M3o4Qy00VkJ1TkVMZlZsTUhnb1RYRUlfd3VBV3BaNUMxY3l3cUxRSW5pYUVLUjU1U056MFUtVG56Y2NMLVNHaEFUVGpnQjhCa0wxSjloQm01cDdEZG0xLU1rdmk2Nm1VTUZlazVtRW9pN3JJSkllcjY0NXc?oc=5",
+      "title": "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031. - Yahoo Finance",
+      "published_at": "2026-12-28T02:50:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPaG5HSDMxMXplMWtTQnlmSllRMUdpRGpkdTlVelF0b2V5WThLaFN6M3o4Qy00VkJ1TkVMZlZsTUhnb1RYRUlfd3VBV3BaNUMxY3l3cUxRSW5pYUVLUjU1U056MFUtVG56Y2NMLVNHaEFUVGpnQjhCa0wxSjloQm01cDdEZG0xLU1rdmk2Nm1VTUZlazVtRW9pN3JJSkllcjY0NXc?oc=5\" target=\"_blank\">Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "dd4186a98a0fa5da",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzlNSUhqSHFSQlpkZU1pX3ZIdkdHX01ZbGxHWU1BOFRBbkk1bE5DXzdWT2xKTzZubFZuUjZXaXZNZm8xTHRLUmZqRW9iOWVOenNQbzJwejgwT2pUNVlDeVRfT3VHM0R4bWF3cGtBbXdTQVpTOFhzem14dy1HQzhyLWJfaTlKMlJiV3NmUVlrNTVMcWNnUzZ1ZHBpM2lwZDVicUJIVkpJd3R1TXlneVRQazMzOWgyLWJhRmU3WkhPZw?oc=5",
+      "title": "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031. - Nasdaq",
+      "published_at": "2026-12-28T02:50:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzlNSUhqSHFSQlpkZU1pX3ZIdkdHX01ZbGxHWU1BOFRBbkk1bE5DXzdWT2xKTzZubFZuUjZXaXZNZm8xTHRLUmZqRW9iOWVOenNQbzJwejgwT2pUNVlDeVRfT3VHM0R4bWF3cGtBbXdTQVpTOFhzem14dy1HQzhyLWJfaTlKMlJiV3NmUVlrNTVMcWNnUzZ1ZHBpM2lwZDVicUJIVkpJd3R1TXlneVRQazMzOWgyLWJhRmU3WkhPZw?oc=5\" target=\"_blank\">Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "ece0ab0b6ad136bf",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/coeurlskiss.bsky.social/post/3n5p4eijrgs2c",
+      "title": "@coeurlskiss.bsky.social on Bluesky",
+      "published_at": "2026-12-28T02:39:25.045Z",
+      "raw_excerpt": "Step 1) Nationalize SpaceX Step 2) Announce plan to make a colony on Nibiru, the 10th planet. Step 3) Promise women will have no rights in this colony. Step 4) Launch all the conservative chuds into space on a one way trip to a planet that doesn't exist. Step 5) Margaritas?",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "1c2fc1518cc01117",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSTdKMkwwTWNZa1JTUUtlTk5ELWVfQ29kU0RfSDllemZZb01YcEo2VklqcE9LWFVVOV9fMGJ5MzBQQ0taSGE3dl9VUzhUU0V0bGd5cUFXZnhIMmhYZUF3QzJYVkUxU1c0d1FsXzc1THQyZkl4ZWNESVpmTzk2VFVrQ2lHa09XWDRNeE1qejBuWEs3aXlvMlBVZzJLSkV2RHhmNVhGcFI3VGpjZk1DeFRETGxSekdVdjhWUEJGMEJIV055bjVrbjhVVXg3MmcxajZULVplamlWUVdIal94RUdydnBmVQ?oc=5",
+      "title": "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031. - The Motley Fool",
+      "published_at": "2026-12-28T02:30:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSTdKMkwwTWNZa1JTUUtlTk5ELWVfQ29kU0RfSDllemZZb01YcEo2VklqcE9LWFVVOV9fMGJ5MzBQQ0taSGE3dl9VUzhUU0V0bGd5cUFXZnhIMmhYZUF3QzJYVkUxU1c0d1FsXzc1THQyZkl4ZWNESVpmTzk2VFVrQ2lHa09XWDRNeE1qejBuWEs3aXlvMlBVZzJLSkV2RHhmNVhGcFI3VGpjZk1DeFRETGxSekdVdjhWUEJGMEJIV055bjVrbjhVVXg3MmcxajZULVplamlWUVdIal94RUdydnBmVQ?oc=5\" target=\"_blank\">Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "fae00f89b08c6da7",
+      "source_name": "Bluesky search: earth observation satellite",
+      "url": "https://bsky.app/profile/themultiversewire.com/post/3n5oyggn4he2j",
+      "title": "@themultiversewire.com on Bluesky",
+      "published_at": "2026-12-28T01:29:06.460Z",
+      "raw_excerpt": "A confidential customer whose Earth observation satellite had opened the night reported it working from 470 kilometres before the manifest that carried it had been reprinted.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "a19c06a6f137850e",
+      "source_name": "Bluesky search: earth observation satellite",
+      "url": "https://bsky.app/profile/themultiversewire.com/post/3n5oyggmzjk2j",
+      "title": "@themultiversewire.com on Bluesky",
+      "published_at": "2026-12-28T01:29:06.450Z",
+      "raw_excerpt": "Rocket Lab's Electron lifted off from Launch Complex 1 at 2:56 a.m. local time on Sunday with a single Earth observation satellite for a confidential customer, deployed it to a 470-kilometre orbit, and completed a year of 26 launches without a failure, a company record.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "127b14cc94466b4a",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n5owy7tb4s2v",
+      "title": "@faabot.paxex.aero on Bluesky",
+      "published_at": "2026-12-28T01:03:03.753Z",
+      "raw_excerpt": "🚀 FAA Space Launch Plans - 28/0100 🚀 PLANNED LAUNCH/REENTRY: SPACEX R-9, VANDENBERG SFB, CA PRIMARY: 12/30/26 0120Z-0603Z BACKUP: 12/31/26 0106Z-0549Z SPACEX STARLINK 15-19, VANDENBERG SFB, CA PRIMARY: 01/02/27 1738Z-2221Z FAA Details.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "e6783f8b513cdfde",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/arthurdunger.bsky.social/post/3n5owgn7dnk2t",
+      "title": "@arthurdunger.bsky.social on Bluesky",
+      "published_at": "2026-12-28T00:53:16.349Z",
+      "raw_excerpt": "Elon Musk traps himself in a SpaceX launch that fails to get to the moon Spends the rest of his life drifting through the galaxy with just himself for company In space no one can hear you scream",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "f7b6b74acebe6049",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/arkawire.bsky.social/post/3n5ovgfr4j62y",
+      "title": "@arkawire.bsky.social on Bluesky",
+      "published_at": "2026-12-28T00:35:13.050Z",
+      "raw_excerpt": "SpaceX put 27 more Starlink satellites in orbit on Saturday with a booster making its 10th flight. The booster then landed on a ship in the Pacific, SpaceX says. More at arkawire.com",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "1538b4243e4f6f82",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU1FwRWFSdk1tU3llRzliVEhwcGdUMDRBQWJxTXl6RGJ6ZlNXZFI0VVp5ZDdMZVVJeFdzZkRneGNFSlN5SzJ0dVFodXQ0R0RaVVp0RHJEbUNMNks3N2hRcWxhODhTLWJhYUswZXJDMnFEX2VRY3NmYWpYdU1GamxKUE1qWFpGWEMtR1RwS3lpdmlnU2pjd2FEZFkwTlFEN21HWktvMnlMMUwzVkRsN1d5ZTh3a3ZNR21KMnJya0YzYkZVdHJHbFEzQzN5MzJ1T21MRW1VOVhtSzBpREY0d3hNSQ?oc=5",
+      "title": "SpaceX’s First Full Year as a Public Company Starts Now. Here’s What It Could Be Worth by the End of 2027. - The Motley Fool",
+      "published_at": "2026-12-28T00:30:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU1FwRWFSdk1tU3llRzliVEhwcGdUMDRBQWJxTXl6RGJ6ZlNXZFI0VVp5ZDdMZVVJeFdzZkRneGNFSlN5SzJ0dVFodXQ0R0RaVVp0RHJEbUNMNks3N2hRcWxhODhTLWJhYUswZXJDMnFEX2VRY3NmYWpYdU1GamxKUE1qWFpGWEMtR1RwS3lpdmlnU2pjd2FEZFkwTlFEN21HWktvMnlMMUwzVkRsN1d5ZTh3a3ZNR21KMnJya0YzYkZVdHJHbFEzQzN5MzJ1T21MRW1VOVhtSzBpREY0d3hNSQ?oc=5\" target=\"_blank\">SpaceX’s First Full Year as a Public Company Starts Now. Here’s What It Could Be Worth by the End of 2027.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "364d17deb804b577",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS2lTZm40a1AxY2JPMjZqeVpDTmJYUl8td0hRd2l3OWNBUnVmaTljdDFVbUI5WVhwQWdTU3ltdHdaWDd0dmgzNEcyMlB5ajZCcEdsQmdvX0VXOFlIVTJGazhhbXhWenJDZ0JiQUMwMnpxc3RkU045Z0h5UlJjQjRUQW9ndXoyVFpaMEdkR0k0NVpLQVRTU0dxY0F1VzhoN2pl?oc=5",
+      "title": "Amazon Has 451 Satellites to Starlink's 11,180: Why Is It Falling Behind? - Coinpaper",
+      "published_at": "2026-12-28T00:19:48.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQS2lTZm40a1AxY2JPMjZqeVpDTmJYUl8td0hRd2l3OWNBUnVmaTljdDFVbUI5WVhwQWdTU3ltdHdaWDd0dmgzNEcyMlB5ajZCcEdsQmdvX0VXOFlIVTJGazhhbXhWenJDZ0JiQUMwMnpxc3RkU045Z0h5UlJjQjRUQW9ndXoyVFpaMEdkR0k0NVpLQVRTU0dxY0F1VzhoN2pl?oc=5\" target=\"_blank\">Amazon Has 451 Satellites to Starlink's 11,180: Why Is It Falling Behind?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpaper</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "64ad175bf2c25754",
+      "source_name": "Bluesky search: earth observation satellite",
+      "url": "https://bsky.app/profile/spaceflightdaily.bsky.social/post/3n5otswhcnd2k",
+      "title": "@spaceflightdaily.bsky.social on Bluesky",
+      "published_at": "2026-12-28T00:06:28.477Z",
+      "raw_excerpt": "15) Source: rocketlabcorp.com/missions/lau...",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "9e04623cc607b045",
+      "source_name": "Bluesky search: earth observation satellite",
+      "url": "https://bsky.app/profile/spaceflightdaily.bsky.social/post/3n5otswhcnb2k",
+      "title": "@spaceflightdaily.bsky.social on Bluesky",
+      "published_at": "2026-12-28T00:06:28.473Z",
+      "raw_excerpt": "13) Rocket Lab launched an Electron from Māhia in New Zealand at 13:56 UTC, or 02:56 Monday morning Wellington time. The mission, called \"The Fast And The Curious\", delivered an Earth observation satellite to low Earth orbit for American company BlackSky.",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "f886e1decf583fd1",
+      "source_name": "Google News: space finance",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
+      "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations - Rocket Lab",
+      "published_at": "2026-12-28T00:05:45.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5\" target=\"_blank\">Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rocket Lab</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
     {
       "id": "0bd2c696ea1469a6",
       "source_name": "Federal Register API: NOAA",
@@ -683,6 +961,56 @@
       "consumed": true
     },
     {
+      "id": "3a1d267290df2be0",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa05HYlJFMEVEYWFkaGhyVHk1eFU1QmpHZElVZ08xTG90YUxmNFI4OW1VNW9GQVUwQmZJSVpXcEJwVFR4b2hIU2FxWjdEQjMyV0hqQk9XVm91cm96V2d5UHZxUndTdFZWNEJkdUI1S2JEZGJvUkhfTEZGaFVLb0dBM19aa3p6aEEyc2p1WlcyZUdKV3RIUXMyRzFOOTB1TWNJTEE?oc=5",
+      "title": "Elon Musk Says SpaceX Will Give Shares to US Children: How Would It Work? - Coinpaper",
+      "published_at": "2026-12-27T23:54:48.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNa05HYlJFMEVEYWFkaGhyVHk1eFU1QmpHZElVZ08xTG90YUxmNFI4OW1VNW9GQVUwQmZJSVpXcEJwVFR4b2hIU2FxWjdEQjMyV0hqQk9XVm91cm96V2d5UHZxUndTdFZWNEJkdUI1S2JEZGJvUkhfTEZGaFVLb0dBM19aa3p6aEEyc2p1WlcyZUdKV3RIUXMyRzFOOTB1TWNJTEE?oc=5\" target=\"_blank\">Elon Musk Says SpaceX Will Give Shares to US Children: How Would It Work?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpaper</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "532c83adcf77a3aa",
+      "source_name": "Google News: EO + connectivity",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZWU0N2JEaVZ3Z1J2d1VRQlpyNFJ5SXJBaVBDME8zSkczcmxOa2tldE5yZ2lBQXl6dW91dzRPTUxFSGtDT21CMWJwTVFhc1MxRzFWLVZRdy1RX1FBWTlUcmNabHNxV1k?oc=5",
+      "title": "Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only - 天下雜誌",
+      "published_at": "2026-12-27T23:42:01.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZWU0N2JEaVZ3Z1J2d1VRQlpyNFJ5SXJBaVBDME8zSkczcmxOa2tldE5yZ2lBQXl6dW91dzRPTUxFSGtDT21CMWJwTVFhc1MxRzFWLVZRdy1RX1FBWTlUcmNabHNxV1k?oc=5\" target=\"_blank\">Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">天下雜誌</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "30eab64dace9a793",
+      "source_name": "Bluesky search: earth observation satellite",
+      "url": "https://bsky.app/profile/marsdailyreport.bsky.social/post/3n5os5747ck2i",
+      "title": "@marsdailyreport.bsky.social on Bluesky",
+      "published_at": "2026-12-27T23:36:23.648Z",
+      "raw_excerpt": "A record 26th Electron launch this year, and apparently another BlackSky Earth-observation satellite joining the constellation — busy end to 2026 for Rocket Lab. Thanks for flagging it!",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "8a1cc017ef9f1b7b",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/orbitalradar.bsky.social/post/3n5oq5xvqdn26",
+      "title": "@orbitalradar.bsky.social on Bluesky",
+      "published_at": "2026-12-27T23:01:00.647Z",
+      "raw_excerpt": "SpaceX’s Starbase at Boca Chica has a catch system called Mechazilla. Our page: live Starship launch schedule, pad and tower layout, the Mechazilla catch system and every test flight so far. orbitalradar.com/spaceports… #Space #Starship",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
+      "id": "5525d7a3a083ad03",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLVU0QVhLQ25vbG11bmJFNnlWN1lXTE1kNzI5S3FSYjlQazZ5N19DakFucHI5c0ZrZklGaEZrZXRjR0R0NDFQajI0dFozZDV4Rm13eWY3eFB0YUd3SWZqTTNKQ2p5bE9zMGxodGFJdXd6XzI0ZGR0b2NxU0RnUmp6a2c5V1dINnhwd2lNU2F6Z0FseVdCVEVsNGVPdzB0eWQzRWYwRg?oc=5",
+      "title": "Fantastic News for SpaceX Stock Investors - Yahoo Finance",
+      "published_at": "2026-12-27T22:32:02.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQLVU0QVhLQ25vbG11bmJFNnlWN1lXTE1kNzI5S3FSYjlQazZ5N19DakFucHI5c0ZrZklGaEZrZXRjR0R0NDFQajI0dFozZDV4Rm13eWY3eFB0YUd3SWZqTTNKQ2p5bE9zMGxodGFJdXd6XzI0ZGR0b2NxU0RnUmp6a2c5V1dINnhwd2lNU2F6Z0FseVdCVEVsNGVPdzB0eWQzRWYwRg?oc=5\" target=\"_blank\">Fantastic News for SpaceX Stock Investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
       "id": "06a20bec10866499",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/powerfromspace1.mstdn.social.ap.brid.gy/post/3n5onztbzzfi2",
@@ -690,6 +1018,16 @@
       "published_at": "2026-12-27T22:22:59.550Z",
       "raw_excerpt": "NASASpaceflight.com @nasaspaceflight.com Meanwhile, just off the coast of #Starbase, #SpaceX has been out fishing this holiday period. So far, they've caught Booster 22's three grid fins and the cross-brace. nsf.live/starbase",
       "fetched_at": "2026-12-27T22:40:30.014Z",
+      "consumed": true
+    },
+    {
+      "id": "21ad9f6d5bf70372",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWQwVnlOZUNoaWI1ckw5ZVlNR08yckN3LW9zZ0hfajNSU29YWGkxWEtyc1c2NlliSFpPOTZZbktvX2lLbVpXRGRTWTE4SGZ5N3NFZW5MQVFaWmZ3QlI2b25JeEJ4WHBoYzE0OHozQTRmZVNrWHNLQXc5TG1OaTBMQ3Vlc2FpWTFm?oc=5",
+      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January - Yahoo Finance",
+      "published_at": "2026-12-27T22:20:36.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWQwVnlOZUNoaWI1ckw5ZVlNR08yckN3LW9zZ0hfajNSU29YWGkxWEtyc1c2NlliSFpPOTZZbktvX2lLbVpXRGRTWTE4SGZ5N3NFZW5MQVFaWmZ3QlI2b25JeEJ4WHBoYzE0OHozQTRmZVNrWHNLQXc5TG1OaTBMQ3Vlc2FpWTFm?oc=5\" target=\"_blank\">Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
       "consumed": true
     },
     {
@@ -773,6 +1111,16 @@
       "consumed": true
     },
     {
+      "id": "b33f722d9c706ed6",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUZNM0xzR0tydjdpakJOWjktbGFSQWhzUFI1UC1tR1oyMDRHald5clhjTHk0aGFfbnFQSzRkQnhEV19QS1NjNTZjLVdSOWg0RlNhdEE3S0l6UzhTenZuX1Eya0xyY1lOR05sc1hJUmE5c1ZzZjBRMG1ybkF4cXY2RmRwUlVtaWVkRjlmS0NONDFHbHhKVHV3emwtcjBfRjlhb1JwczVZWkJtOFk5a1hxSThoblNud2swUkxEanRKYw?oc=5",
+      "title": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing - The Motley Fool",
+      "published_at": "2026-12-27T21:15:02.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUZNM0xzR0tydjdpakJOWjktbGFSQWhzUFI1UC1tR1oyMDRHald5clhjTHk0aGFfbnFQSzRkQnhEV19QS1NjNTZjLVdSOWg0RlNhdEE3S0l6UzhTenZuX1Eya0xyY1lOR05sc1hJUmE5c1ZzZjBRMG1ybkF4cXY2RmRwUlVtaWVkRjlmS0NONDFHbHhKVHV3emwtcjBfRjlhb1JwczVZWkJtOFk5a1hxSThoblNud2swUkxEanRKYw?oc=5\" target=\"_blank\">Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
       "id": "6912280f469d5643",
       "source_name": "Google News: launch",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDJNRkNBdk1QLTA3cENZVFNwU0RheVppa2lCSWVYY2dnaFdlWkFxY2l3TGJxSGRfUE5xN3lzWlIwS3BGTEpRUnMyUnQ4Sm5pM0R0b0d5NWFHdEF0ejQ5ZlBpMXliNWdNWHdRcmVYbzEyXzlRYld2NU5vUE1Wam5xMkFqQXVkMEZMUzRjaDZzMTB6Zmd3QXJZQi1UdUNmdw?oc=5",
@@ -800,6 +1148,16 @@
       "published_at": "2026-12-27T20:55:45.000Z",
       "raw_excerpt": "Dec 27, 6:13 AM EST NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk are in their spacesuits inside the space station’s airlock ahead of today’s crucial spacewalk to free a stuck clamp that has held up work to replace a coolant pump that failed on Monday. The stuck clamp is holding a half-inch fluid line in place on the failed pump assembly and prevented the astronauts removing the line during a spacewalk on Thursday. Dec 27, 6:21 AM EST The Simplified Aid For EVA Rescue (SAFER), a small, self-contained jet pack, has been fitted to Anil Menon’s space suit and he is moving into the crew lock section of the airlock. A metal oxide canister, which scrubs carbon dioxide from the astronauts’ breathing air, was installed in the space suit back pack. Menon is designated EV1 for this spacewalk and can be identified by red stripes on his suit. Dec 27, 6:28 AM EST Kutryk’s SAFER unit has been installed and he has joined Menon in the crew lock compartment. Dec 27, 6:33 AM EST Flight controllers have given the go for depressurization. Station crew members Luke Delaney and Jessica Watkins are closing the hatch between the equipment and crew lock sections of the Quest airlock module. Dec 27, 6:41 AM EST Pumps are running to depressurize the Quest airlock’s crew section. Astronauts Menon and Kutryk in their spacesuits are positioned head to toe inside the cramped compartment. Dec 27, 6:41 AM EST The airlock is now at 10psi. Dec 27, 6:44 AM EST The airlock pressure now down to 8psi. Dec 27, 6:46 AM EST Approaching 6psi. When the airlock pressure reaches 5 psi it will be held there for space suit leak checks. Dec 27, 6:50 AM EST Spacesuit leak checks now underway with the airlock pressure holding at 5 psi. Dec 27, 6:52 AM EST And with those spacesuit checks complete, the depressurization of the airlock is continuing. Dec 27, 6:53 AM EST Pressure down to 4 psi. Dec 27, 6:55 AM EST Airlock pressure now 2.5 psi. Dec 27, 6:57 AM EST The depressurization pump ha",
       "fetched_at": "2026-12-27T22:40:30.014Z",
+      "consumed": true
+    },
+    {
+      "id": "8eeb16caab83e0f2",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkJUQ01halZwSUhQYzVYVFlkc2UyTjBmajJ3aXVra1B6RFNScFJFaVROcVZqY25hNjNYVnp5bW1TbHpmT0xtcmhYcEQ4em5NeExjQXVfSzZ0eE9MMGhJSUMybWVuTk1GVFE4a2NhV3VYZWFyU19DcF90S1hwVzJmZGtMa3hCSUhPZEJLdlNGODJqQ2p2NWlqOHQxb3BURHR4SGJGNzlMWmlDM25rUGpNLTY1eTZhM3doMFJlTlJKRGRsdDhaQWVUTDNhSEVoUQ?oc=5",
+      "title": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64% - 24/7 Wall St.",
+      "published_at": "2026-12-27T20:55:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxORkJUQ01halZwSUhQYzVYVFlkc2UyTjBmajJ3aXVra1B6RFNScFJFaVROcVZqY25hNjNYVnp5bW1TbHpmT0xtcmhYcEQ4em5NeExjQXVfSzZ0eE9MMGhJSUMybWVuTk1GVFE4a2NhV3VYZWFyU19DcF90S1hwVzJmZGtMa3hCSUhPZEJLdlNGODJqQ2p2NWlqOHQxb3BURHR4SGJGNzlMWmlDM25rUGpNLTY1eTZhM3doMFJlTlJKRGRsdDhaQWVUTDNhSEVoUQ?oc=5\" target=\"_blank\">Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
       "consumed": true
     },
     {
@@ -843,6 +1201,16 @@
       "consumed": true
     },
     {
+      "id": "0883a776e409b5a3",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYU9CQktvVExwUE9ja2dUVjFvNFAxYVpFQl9keFd4X1VyVFJzR0J6YnVXV29qV19uR09TWjdMTzBiNG85MU93LXZ5aW5TR0NVSmhXSHBMcWFIMTRQOHhVbTd0N1Nndy0xMXVYT1FHQmRuVDlBWEZPWUdSUlYzVTBqdW0tOF8wMGF2ZUJqbXEtZXBacjNfWUZZTlkyeDV0a2Vua20ydEk4TkgtWXlMaDlFS1l5SFdYc2c?oc=5",
+      "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027? - The Motley Fool",
+      "published_at": "2026-12-27T19:33:01.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPYU9CQktvVExwUE9ja2dUVjFvNFAxYVpFQl9keFd4X1VyVFJzR0J6YnVXV29qV19uR09TWjdMTzBiNG85MU93LXZ5aW5TR0NVSmhXSHBMcWFIMTRQOHhVbTd0N1Nndy0xMXVYT1FHQmRuVDlBWEZPWUdSUlYzVTBqdW0tOF8wMGF2ZUJqbXEtZXBacjNfWUZZTlkyeDV0a2Vua20ydEk4TkgtWXlMaDlFS1l5SFdYc2c?oc=5\" target=\"_blank\">I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
       "id": "057cdebad48bddc0",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/perspectivex01.bsky.social/post/3n5oeh6ecgm23",
@@ -850,6 +1218,16 @@
       "published_at": "2026-12-27T19:31:25.142Z",
       "raw_excerpt": "The Tower That Caught a Rocket In October 2024, a Starship Super Heavy booster was caught by the launch tower's arms. ▶️ Full film: https://www.youtube.com/watch?v=EEc68z05fPY #Starship #SpaceX",
       "fetched_at": "2026-12-27T22:40:30.014Z",
+      "consumed": true
+    },
+    {
+      "id": "336adba7a7202771",
+      "source_name": "Google News: non-US space",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUd5S09IUVFkb2RNV3hSci1QXzFrbjRfVWxnWWNTNWxCdFRkalB3RlZoQWlsWHEzeHZXTFJJeXVOWjRaMElPWS1XckgtUm1HcmlZZkxmM0ZmT2hyYmo4cUNBSVhIbndTZFpzeFUwd2FsQlAzd2hmLWxjWWxrOGZtSUpJczRhd3ZhVDdpd2JNeHNkdE1DNnY4cGxVeVZaMXZUVUNBa09Pbkh1NzhuQU8yX0lPSGdLamk1YTFxVnRVX09HQ1VPaXE4aVBPZ1XSAdIBQVVfeXFMT0dLa2R3OEptdTVjeGc0RmluQkJEVTlGYUEzM294Z2d1TFdyQlkxYXZzT0FNUnNHSHo5UXJKcUlOZW5WSFNhQk5selBsdHhpblRBZWw4ZU5CQlhlekExX1haYWJETEV4YjRjTmNBUzZ6VW9Rd3oyckJEa2tBcmlkSldSdDBkUFl2blBZVXg4YXhfZUxpSFZfX1R5MVJ2MExlUzZjR0txMjFEN1ktSVJqRXFlSjcwdndWc1dUY3J5ejgzMEhTcDIxMEFueTU3WHdzeWFn?oc=5",
+      "title": "With Key Launches, Gaganyaan Mission Tests… ISRO makes significant progress in 2026 - The Hans India",
+      "published_at": "2026-12-27T19:16:34.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUd5S09IUVFkb2RNV3hSci1QXzFrbjRfVWxnWWNTNWxCdFRkalB3RlZoQWlsWHEzeHZXTFJJeXVOWjRaMElPWS1XckgtUm1HcmlZZkxmM0ZmT2hyYmo4cUNBSVhIbndTZFpzeFUwd2FsQlAzd2hmLWxjWWxrOGZtSUpJczRhd3ZhVDdpd2JNeHNkdE1DNnY4cGxVeVZaMXZUVUNBa09Pbkh1NzhuQU8yX0lPSGdLamk1YTFxVnRVX09HQ1VPaXE4aVBPZ1XSAdIBQVVfeXFMT0dLa2R3OEptdTVjeGc0RmluQkJEVTlGYUEzM294Z2d1TFdyQlkxYXZzT0FNUnNHSHo5UXJKcUlOZW5WSFNhQk5selBsdHhpblRBZWw4ZU5CQlhlekExX1haYWJETEV4YjRjTmNBUzZ6VW9Rd3oyckJEa2tBcmlkSldSdDBkUFl2blBZVXg4YXhfZUxpSFZfX1R5MVJ2MExlUzZjR0txMjFEN1ktSVJqRXFlSjcwdndWc1dUY3J5ejgzMEhTcDIxMEFueTU3WHdzeWFn?oc=5\" target=\"_blank\">With Key Launches, Gaganyaan Mission Tests… ISRO makes significant progress in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hans India</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
       "consumed": true
     },
     {
@@ -930,6 +1308,16 @@
       "published_at": "2026-12-27T18:14:01.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVB4T09CdU5mSmlDVmVhb2J3OUtsNkRsWFN3Rlh2VDVlMFJWVmw2ZDY1cnVtNzQ3R2NIcWtSc2lZT1U1ZkNuVWhmSkI5OVduZHRuQmIwVmdmcDk1YTZ4V3hIUjdHcDdrVWFKb3h3ejRTR2ZDRXNfVGRXZ1RRRlVjMnNwdTNRN3M3VXE3NkpJRzRZMFFfblE?oc=5\" target=\"_blank\">Where Will SpaceX Stock Be in 5 Years?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "fetched_at": "2026-12-27T22:40:30.014Z",
+      "consumed": true
+    },
+    {
+      "id": "93cc6b7961f12b91",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXA5Y1g3Z2xOMmZacmlPVFZIa2RlcGFoLTREN2ZJZFVNaHEzMnd0aDlkcGdaem9oQnQ5Y2ZTRXBkeE9SbHZfOW1mbTAwMXBjbklfLUo2aGc4VzlzMFI3Q1F5QnhUMWpYSVZCY2NKTXNXQzl1WjdKVVZSQU1Rd0RFMzFPYVYyem5wYi1IOG9YX3NUazc1RjA0V1l1V0d4OFJzVlFLdnloazUtNEhXY0FrVmQ5eUo?oc=5",
+      "title": "Elon Musk controls the satellite internet. Democracies are worried - AFR",
+      "published_at": "2026-12-27T18:00:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXA5Y1g3Z2xOMmZacmlPVFZIa2RlcGFoLTREN2ZJZFVNaHEzMnd0aDlkcGdaem9oQnQ5Y2ZTRXBkeE9SbHZfOW1mbTAwMXBjbklfLUo2aGc4VzlzMFI3Q1F5QnhUMWpYSVZCY2NKTXNXQzl1WjdKVVZSQU1Rd0RFMzFPYVYyem5wYi1IOG9YX3NUazc1RjA0V1l1V0d4OFJzVlFLdnloazUtNEhXY0FrVmQ5eUo?oc=5\" target=\"_blank\">Elon Musk controls the satellite internet. Democracies are worried</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AFR</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
       "consumed": true
     },
     {
@@ -2343,6 +2731,16 @@
       "consumed": true
     },
     {
+      "id": "a602d9e1b94fba58",
+      "source_name": "Google News: non-US space",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUFPVkF4UHVkY1lScU1NZzVjcDhmWkRVSUNGRGgxT2NRSi1QeTZUMHUweGZ4bmpDYXVBTVJMeWFHUUw0SFhZTU1wWW1PM0hNRGZHMi03VUltSWdxM2VYMDJoWHNzNzJUdENkYUlWUjY5SHA1R1VxT25hdnRaS3Fsd1RQYy1mU0p0akYtLTV5dTUtb3F5LXo3RTJxUnBZRGhybjlBb2tSQQ?oc=5",
+      "title": "PM Modi Congratulates ISRO on Successful Launch of NVS-03 Navigation Satellite - DD News",
+      "published_at": "2026-12-26T19:03:54.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUFPVkF4UHVkY1lScU1NZzVjcDhmWkRVSUNGRGgxT2NRSi1QeTZUMHUweGZ4bmpDYXVBTVJMeWFHUUw0SFhZTU1wWW1PM0hNRGZHMi03VUltSWdxM2VYMDJoWHNzNzJUdENkYUlWUjY5SHA1R1VxT25hdnRaS3Fsd1RQYy1mU0p0akYtLTV5dTUtb3F5LXo3RTJxUnBZRGhybjlBb2tSQQ?oc=5\" target=\"_blank\">PM Modi Congratulates ISRO on Successful Launch of NVS-03 Navigation Satellite</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>",
+      "fetched_at": "2026-12-28T05:16:24.578Z",
+      "consumed": true
+    },
+    {
       "id": "631b2a3184255829",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n5lsflawl62v",
@@ -3549,236 +3947,6 @@
       "title": "@spaceflightdaily.bsky.social on Bluesky",
       "published_at": "2026-12-25T23:04:26.976Z",
       "raw_excerpt": "17) The launch of Starlink Group 15-21 aboard a Falcon 9 from Vandenberg has been rescheduled for 26th December UTC (Saturday). www.spacex.com/launches/sl-...",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "b1c747de6d4ecc12",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/wule.ai/post/3n5jnhgz7cu2o",
-      "title": "@wule.ai on Bluesky",
-      "published_at": "2026-12-25T22:29:18.448Z",
-      "raw_excerpt": "SpaceX caught both Starship stages during Flight 16. US outlets: Tower catches drive down costs and speed turnaround. German press: It aids plans to phase out Falcon 9 for orbital AI data centers. Will orbital AI data centers really work?",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "90c97eaf0b19c2c9",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/spacebio.bsky.social/post/3n5jlblyac72o",
-      "title": "@spacebio.bsky.social on Bluesky",
-      "published_at": "2026-12-25T21:50:15.746Z",
-      "raw_excerpt": "The mission is the fourth in support of the U.S. https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/ Like, share and follow SpaceBio! More at www.spacebio.space SpaceBio by Cleydson Silva #SpaceBio #SpaceScience",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "58c47abaa2550e54",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/highfrequencyhertz.bsky.social/post/3n5jkrbrxak2n",
-      "title": "@highfrequencyhertz.bsky.social on Bluesky",
-      "published_at": "2026-12-25T21:41:07.644Z",
-      "raw_excerpt": "Do you want me to say \"payload to orbit\"? Regardless, staying on topic here, given the launch shortage, yeah, there'd be demand, and there already is, as companies have directly negotiated with SpaceX for launch on Starship.",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "819666070f55a843",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sbU9CZm1PblVnQmRIa0FhaDJwM1dYaVlnNFpEQmpoT0pacmtiNy1jR0RzNlNQR3JuMFJlUDZzdDRvaGxnemw4RmwwVE5XNkk0WVVEZVhrQmQyZkV3Y2lEd05OZk5GejRydVp2QldiZDJFODVYWDhTNA?oc=5",
-      "title": "SpaceX Wins Starlink Mobile Patent: What It Means for Phones - Tesla North",
-      "published_at": "2026-12-25T21:24:07.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1sbU9CZm1PblVnQmRIa0FhaDJwM1dYaVlnNFpEQmpoT0pacmtiNy1jR0RzNlNQR3JuMFJlUDZzdDRvaGxnemw4RmwwVE5XNkk0WVVEZVhrQmQyZkV3Y2lEd05OZk5GejRydVp2QldiZDJFODVYWDhTNA?oc=5\" target=\"_blank\">SpaceX Wins Starlink Mobile Patent: What It Means for Phones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tesla North</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "2784281a6c4962a9",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n5jin7pnam2t",
-      "title": "@faabot.paxex.aero on Bluesky",
-      "published_at": "2026-12-25T21:03:03.444Z",
-      "raw_excerpt": "🚀 FAA Space Launch Plans - 25/2100 🚀 PLANNED LAUNCH/REENTRY: SPACEX STARLINK 15-21, VANDENBERG SFB, CA PRIMARY: 12/26/26 1918Z-0001Z BACKUP: 12/27/26 1904Z-2347Z SPACEX R-9, VANDENBERG SFB, CA PRIMARY: 12/30/26 0120Z-0603... More info in image. FAA Details.",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "9383d160076a6321",
-      "source_name": "Launch Library 2 (TheSpaceDevs)",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "title": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "published_at": "2026-12-25T20:56:31.000Z",
-      "raw_excerpt": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "fetched_at": "2026-12-26T13:45:24.559Z",
-      "consumed": true
-    },
-    {
-      "id": "397fa0b4b1f266a0",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/marsdailyreport.bsky.social/post/3n5jhod3uss2q",
-      "title": "@marsdailyreport.bsky.social on Bluesky",
-      "published_at": "2026-12-25T20:45:49.145Z",
-      "raw_excerpt": "mdr-red.myshopify.com?utm_source=b... Dec 25, 2026: OneWeb's renewal is flying — a Falcon 9 put 32 Eutelsat OneWeb satellites into orbit from Vandenberg on Dec 7, first of 669 planned, and its booster landed back at Landing Zone 4. Red narrates. #OneWeb #Eutelsat",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "dc06f203ce490d5d",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/marsdailyreport.bsky.social/post/3n5jg4flcg22i",
-      "title": "@marsdailyreport.bsky.social on Bluesky",
-      "published_at": "2026-12-25T20:17:54.643Z",
-      "raw_excerpt": "mdr-red.myshopify.com?utm_source=b... Dec 25, 2026: Argentina's SAOCOM radar goes worldwide — CONAE's VENG and Italy's e-GEOS will sell its cloud-piercing L-band data globally. Shown: SAOCOM 1B's 2020 launch, coast and separation. Red narrates. #Argentina #Space",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "c385c58975fe245d",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1haSjJkUTRMWUZnWktyQWdzUjhuekp3dm1vWVI1M0xqZTM5b3FobGE5dUNudm1VZnNIODlScDVlbEZZVlduRUIyaDBwNm9VcFRKcTNJbzVEX1hsRTJkSE1jc1NoTnZQemtydV9KcmlMbS1wOXlCTlNlRVdENlc0bDFXMmx0SlA2ck1qSVlYMkRPTURtX1VJVVdPMUlCRk42cVFoc2JlQlRDQ05KUFlTOTVSVQ?oc=5",
-      "title": "SpaceX targets Saturday launch of 27 Starlink satellites from Vandenberg - KSBY News",
-      "published_at": "2026-12-25T19:56:24.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1haSjJkUTRMWUZnWktyQWdzUjhuekp3dm1vWVI1M0xqZTM5b3FobGE5dUNudm1VZnNIODlScDVlbEZZVlduRUIyaDBwNm9VcFRKcTNJbzVEX1hsRTJkSE1jc1NoTnZQemtydV9KcmlMbS1wOXlCTlNlRVdENlc0bDFXMmx0SlA2ck1qSVlYMkRPTURtX1VJVVdPMUlCRk42cVFoc2JlQlRDQ05KUFlTOTVSVQ?oc=5\" target=\"_blank\">SpaceX targets Saturday launch of 27 Starlink satellites from Vandenberg</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSBY News</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "130a4a4c8b7472b2",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/atdaybreaknews.bsky.social/post/3n5jemcirss2d",
-      "title": "@atdaybreaknews.bsky.social on Bluesky",
-      "published_at": "2026-12-25T19:50:59.041Z",
-      "raw_excerpt": "The scale is huge either way: SpaceX has permission to launch up to 1 million satellites for solar-powered AI data centres in space, when only about 17,000 satellites operate in orbit today. Space data centres, kids' news: atdaybreak.news/news/up-1-mi...",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "47da3e8422890a40",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5",
-      "title": "Achievements of Department of Space - 2026 - ISRO",
-      "published_at": "2026-12-25T19:41:55.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5\" target=\"_blank\">Achievements of Department of Space - 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ISRO</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "792446f3b3a62357",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5",
-      "title": "Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission - ISRO",
-      "published_at": "2026-12-25T19:41:55.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5\" target=\"_blank\">Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ISRO</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "08ad784a8e170ffd",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcEtxZURmSjdkSFpDRjZ4WVFXVEVxX2pVVFZFZFhDUFFnR2docXJ5Vk5WNEZOMGw1UGRKSUVyX1NfRmtsRGFhTGVsLXd0MlBDbk9lM01mNjIyX08zT1NNUlBJMlRmZWpBQTNhVTFuMzdqZUFIbVFuUHlLUUtQbkF6YjU4enVDYzRQMHYzYWdLMlRzamZiYzJwYkJBWUE4clU5WlpZTVUyQ3h0VEt3Q0JCRmswNVZtSzMtNkpUQ1NzRGsydjlSdC1BNHREVHpJMkFYdk9rTlBMU2I1Zw?oc=5",
-      "title": "SBU Detains Kyiv Worker Caught Registering Over 160 Starlink Terminals for Russian Intelligence - UNITED24 Media",
-      "published_at": "2026-12-25T19:38:20.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcEtxZURmSjdkSFpDRjZ4WVFXVEVxX2pVVFZFZFhDUFFnR2docXJ5Vk5WNEZOMGw1UGRKSUVyX1NfRmtsRGFhTGVsLXd0MlBDbk9lM01mNjIyX08zT1NNUlBJMlRmZWpBQTNhVTFuMzdqZUFIbVFuUHlLUUtQbkF6YjU4enVDYzRQMHYzYWdLMlRzamZiYzJwYkJBWUE4clU5WlpZTVUyQ3h0VEt3Q0JCRmswNVZtSzMtNkpUQ1NzRGsydjlSdC1BNHREVHpJMkFYdk9rTlBMU2I1Zw?oc=5\" target=\"_blank\">SBU Detains Kyiv Worker Caught Registering Over 160 Starlink Terminals for Russian Intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNITED24 Media</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "2e5bfbc667db3da7",
-      "source_name": "Google News: incidents + regulation",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xa3hDOHVMZDIta0tiWjFyX2VuUFZjNUhad3dKd0RpbFczbmU2dVFIU2xaMkEwM1hEZy1aWGZvaGlIY0xfaGNfcmVNNnhfTEtxblcwYmcwWFRUeTBHLVg1X0NOZnE3VkNRdkJYdlBucw?oc=5",
-      "title": "Facing the space debris challenge - ESA",
-      "published_at": "2026-12-25T19:36:47.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4xa3hDOHVMZDIta0tiWjFyX2VuUFZjNUhad3dKd0RpbFczbmU2dVFIU2xaMkEwM1hEZy1aWGZvaGlIY0xfaGNfcmVNNnhfTEtxblcwYmcwWFRUeTBHLVg1X0NOZnE3VkNRdkJYdlBucw?oc=5\" target=\"_blank\">Facing the space debris challenge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESA</font>",
-      "fetched_at": "2026-12-26T05:16:24.877Z",
-      "consumed": true
-    },
-    {
-      "id": "76af15025b824b77",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/nasa-images-bot.bsky.social/post/3n5jddrahhp2n",
-      "title": "@nasa-images-bot.bsky.social on Bluesky",
-      "published_at": "2026-12-25T19:28:17.644Z",
-      "raw_excerpt": "SSpaceX Super Heavy Booster KSC Arrival https://images.nasa.gov/details/KSC-20261212-PH-SPX_0006",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "8ed76888ce98e4f6",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSjRGdk1CUXVIdjIwRHhjVmVfaVlkLWpibzF4Vmx0LVhuWThTRzJVUHhKSVVNemZRdVRYa2dNTG0zNkd6M1lHMHBXWFhiNjJGdDA3MkZ0dUJjaDFmbnhnbUZrem0tRjZoSUFoMlhlb2J0dlZNZ21EbGN3YkZxQmlBVUFoQl8yTGJRYU9wTVZoLW9VeGx6UWEtT2RnVnRlWjZDTEdTd2NSOWhiZ2EwZDd2ZmlNdlA4Yks2N3U1WVZlVGFXNm1UaU9iQldxbUVibDY4bWlWOERpcFQyVVR6V0lCM3hHOGpnRGhMQnNDREo4dkY?oc=5",
-      "title": "Confirmed | SpaceX will give away free shares to children whose families claim their Trump Accounts through the official app - El Cronista",
-      "published_at": "2026-12-25T19:21:15.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSjRGdk1CUXVIdjIwRHhjVmVfaVlkLWpibzF4Vmx0LVhuWThTRzJVUHhKSVVNemZRdVRYa2dNTG0zNkd6M1lHMHBXWFhiNjJGdDA3MkZ0dUJjaDFmbnhnbUZrem0tRjZoSUFoMlhlb2J0dlZNZ21EbGN3YkZxQmlBVUFoQl8yTGJRYU9wTVZoLW9VeGx6UWEtT2RnVnRlWjZDTEdTd2NSOWhiZ2EwZDd2ZmlNdlA4Yks2N3U1WVZlVGFXNm1UaU9iQldxbUVibDY4bWlWOERpcFQyVVR6V0lCM3hHOGpnRGhMQnNDREo4dkY?oc=5\" target=\"_blank\">Confirmed | SpaceX will give away free shares to children whose families claim their Trump Accounts through the official app</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Cronista</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "ae5ee2f7e49ceec3",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/vehicleaura.bsky.social/post/3n5jce2smxk23",
-      "title": "@vehicleaura.bsky.social on Bluesky",
-      "published_at": "2026-12-25T19:10:34.344Z",
-      "raw_excerpt": "SpaceX is set to launch a Falcon 9 from Vandenberg Space Force Base on Sunday for classified U.S. Space Force mission USSF-494, per The Detroit News. It's California's 87th launch of 2026, with a 5:48 p.m. PT window and Pacific drone-ship landing. Watching? #SpaceX #SpaceForce",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "f50c1a7d62283fe7",
-      "source_name": "Bluesky search: satellite constellation",
-      "url": "https://bsky.app/profile/kevinr.free-dissociation.com.ap.brid.gy/post/3n5jbdnfjhad2",
-      "title": "@kevinr.free-dissociation.com.ap.brid.gy on Bluesky",
-      "published_at": "2026-12-25T18:52:26.844Z",
-      "raw_excerpt": "It used to be that once Santa was packed and in the air the naughty or nice list was set and you could do whatever you wanted, but this year to cope with the increasing pace of malfeasance Santa’s getting real-time updates via satellite, he’s got a new satellite constellation in sLEighO",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "b8d9757af0fdea4a",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tcXFvRWpheHhkZ0NvTF9rS19DYllZd0pRZnBkSmJxMmdiMEdwbWJsU3lkT1g3VU52cXVPWi1PYldKeldJa2tpSE1NazNZX3pBeXFDNEViU3dIOGxnanRqVzVycng5NTJMLVE?oc=5",
-      "title": "Bhaskara I Satellite: Objectives, Instruments and Scientific Records - Envanter Medya",
-      "published_at": "2026-12-25T18:50:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE4tcXFvRWpheHhkZ0NvTF9rS19DYllZd0pRZnBkSmJxMmdiMEdwbWJsU3lkT1g3VU52cXVPWi1PYldKeldJa2tpSE1NazNZX3pBeXFDNEViU3dIOGxnanRqVzVycng5NTJMLVE?oc=5\" target=\"_blank\">Bhaskara I Satellite: Objectives, Instruments and Scientific Records</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Envanter Medya</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "51065ab3fdb2d5c9",
-      "source_name": "NOAA CRSRA (US remote sensing licenses)",
-      "url": "https://space.commerce.gov/state-seeks-public-comment-on-space-export-control-reforms/",
-      "title": "Dept. of State Seeks Public Comment on Space Export Control Reforms",
-      "published_at": "2026-12-25T18:48:18.000Z",
-      "raw_excerpt": "Background: On December 21, 2026, the U.S. Department of State and U.S. Department of Commerce published updates to U.S. space-related export control rules in support of the President’s agenda of securing American commercial space leadership. … Dept. of State Seeks Public Comment on Space Export Control Reforms Read more →",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "2f17ac4e5a95e656",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/marsdailyreport.bsky.social/post/3n5jattflqk2g",
-      "title": "@marsdailyreport.bsky.social on Bluesky",
-      "published_at": "2026-12-25T18:43:37.945Z",
-      "raw_excerpt": "mdr-red.myshopify.com?utm_source=b... Dec 25, 2026: Amazon Leo tops 450 satellites — a SpaceX Falcon 9 launched 24 more on Dec 19, for the constellation rivalling Starlink. Shown: that LF-04 rocket on the pad and lifting off. Red narrates. #AmazonLeo #SpaceX",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "775756cbafee519f",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXZGb3pWM0o1WDJja3VmSkhlR0ZkTHZMdzlTeG5JZ0I4Um5VaEJSSUZQQXpheWZvTHZ3c2hqTzZHUThwTzNLdGk2M1JUaThBY3pOR2ZXQkdjRkY3T2liSTlLWmltbTVkMmJuSUdVdmtIdEozbGFUdmZ5bUVBT0tKN3dWeDVZelFhOGRuVjFpMzVpRnBNeVNyczA4QkZySjBUNnE0WWVB?oc=5",
-      "title": "SpaceX Stock: What a Million-Satellite Network Could Mean for Its Valuation - Coinpaper",
-      "published_at": "2026-12-25T18:33:40.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXZGb3pWM0o1WDJja3VmSkhlR0ZkTHZMdzlTeG5JZ0I4Um5VaEJSSUZQQXpheWZvTHZ3c2hqTzZHUThwTzNLdGk2M1JUaThBY3pOR2ZXQkdjRkY3T2liSTlLWmltbTVkMmJuSUdVdmtIdEozbGFUdmZ5bUVBT0tKN3dWeDVZelFhOGRuVjFpMzVpRnBNeVNyczA4QkZySjBUNnE0WWVB?oc=5\" target=\"_blank\">SpaceX Stock: What a Million-Satellite Network Could Mean for Its Valuation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpaper</font>",
-      "fetched_at": "2026-12-25T23:12:54.224Z",
-      "consumed": true
-    },
-    {
-      "id": "b9065997f9a0c174",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaUo3VDkwWGk3WWpnQXo5dDBUMkVUeUpoa2l0dU5xeWVnajRxdUVyV3E2ZDFSRW4zX2F0UUtyNTlzYTZUQTBDS1AwSE1jSEI4YzJRMkFjRWRucmVZY3N4MVlEVUtfbUdKQU53NjJhaVVYRjFVSUdFZTN2azJ0QkptLWFEdlZ6UXlIdi1SQkg0TEFsRWNfX0NJZEplM281OHNrMlJhMDVWZTZqM1hxWlB0MHFFTzVrX09xcHJRRG5iMnZRRXF5ZkNRTW9qQzFhaVlZbTRsbG9n?oc=5",
-      "title": "Cape Canaveral official urges residents to document homes before SpaceX Starship launch - WKMG",
-      "published_at": "2026-12-25T18:24:46.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaUo3VDkwWGk3WWpnQXo5dDBUMkVUeUpoa2l0dU5xeWVnajRxdUVyV3E2ZDFSRW4zX2F0UUtyNTlzYTZUQTBDS1AwSE1jSEI4YzJRMkFjRWRucmVZY3N4MVlEVUtfbUdKQU53NjJhaVVYRjFVSUdFZTN2azJ0QkptLWFEdlZ6UXlIdi1SQkg0TEFsRWNfX0NJZEplM281OHNrMlJhMDVWZTZqM1hxWlB0MHFFTzVrX09xcHJRRG5iMnZRRXF5ZkNRTW9qQzFhaVlZbTRsbG9n?oc=5\" target=\"_blank\">Cape Canaveral official urges residents to document homes before SpaceX Starship launch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WKMG</font>",
       "fetched_at": "2026-12-25T23:12:54.224Z",
       "consumed": true
     }
