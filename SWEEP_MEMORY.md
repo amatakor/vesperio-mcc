@@ -3623,3 +3623,53 @@ a newer entry if a lesson changes.
   since a security-vulnerability disclosure touches no org-vitals field). Signals pass covered 10 of 17
   fetchable channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted, per
   the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~10h gap, unfiltered full source list (2026-12-29, third)
+
+- 2026-12-29-J: ISRO's own Dec. 26-29 approval of two new SpaDeX docking missions (SpaDeX-02 for
+  Chandrayaan-4 sample-transfer tech, SpaDeX-03 for Bharatiya Antariksh Station docking) was left
+  undrafted on the same no-named-commercial-prime-contractor, no-stated-contract/market-access-outcome
+  test that excluded the China human-spaceflight cases in 2026-12-26-A and 2026-12-28-B; this is the
+  first India data point on the same standing question, extending the pattern beyond China specifically.
+  Worth flagging to Florian alongside the three China cases, since a government-only design-review
+  milestone with no commercial angle stated by the source is now excluded identically across three
+  different national programs.
+- 2026-12-29-K: A WebSearch-surfaced "Astroscale Signs Launch Agreement with NewSpace India Limited"
+  hit that read as fresh (appeared in a "December 2026" results list) traced, on direct fetch of
+  Astroscale's own release, to a September 11, **2025** announcement, over a year stale despite the
+  search engine surfacing it under a current-dated query. A second similar trap: a "satellite collision
+  debris anomaly" search surfaced the Starlink-35956 breakup, which fetched sources dated to December
+  **2025**, not 2026. Lesson: a WebSearch hit's apparent recency from the query/snippet is not reliable;
+  always fetch the actual source page and confirm its stated date before drafting, especially for
+  search-synthesized leads rather than candidates-context queue entries (which already carry verified
+  `published_at` timestamps).
+- 2026-12-29-L: A stale "EU sanctions Russia's Starlink rival" Google News hit (a PR-wire-farm
+  recirculation, text identical across openpr.com/presswire.com/financialcontent.com/etc.) traced to the
+  EU's Dec. 14 22nd-sanctions-package designation of Bureau 1440/Rassvet, already fully covered as
+  `2026-12-14-eu-22nd-sanctions-rassvet-bureau1440` (SNR 4, EEAS official-record source attached). The
+  wire text's one genuinely new detail, a US House bill naming Shanghai Spacecom (SSST) alongside the
+  Russian designees, traced only to the same PR-wire-farm cluster plus one Ukrainian NGO site with no
+  stronger independent confirmation found; left unattached given the bill is at committee stage (not law)
+  and the only sourcing available was wire-farm tier.
+- 2026-12-29-M: Andrew Parsonson's bluesky leg (rotated to the full fetch this run) surfaced two genuine
+  finds the queue never carried: ArianeGroup's Toulouse ammonium-perchlorate capacity expansion (drafted,
+  single-trade-source `found_none` landing at SNR 2) and AERTH Space Solutions' proposed Alcaraz Space
+  Lab in Spain (left undrafted: a regional-government-backed feasibility interview with no secured
+  funding, no named orbital launch capability, and an unknown company, reading closer to speculative
+  than newsworthy at this stage). A Scotland "Spaceport 1 preferred bidder selected" queue item was
+  similarly left undrafted: the facility is explicitly suborbital-only per its own coverage, and CLAUDE.md's
+  scope line specifies "spaceports and launch infrastructure, orbital sites worldwide."
+- 2026-12-29-N: `bun scripts/finalize-sweep.ts` rejected the first two draft attempts (missing
+  `dedup_distinct` on the Lunarlink item against the same-week, same-company, same-category El Salvador
+  Starlink D2D concession item; then a missing `via` field on an `updates[].attach` entry); merged
+  cleanly on the third attempt ("merged 3 new, 1 updated, 0 held"). Confirmed via a direct read of all
+  three new items' `snr`/`category`/`impact` fields (Lunarlink: SNR 4, mainstream base plus
+  `corroboration_2plus`; Firefly/Lunar Outpost: SNR 5, first-party ceiling; ArianeGroup: SNR 2,
+  single-trade-source `corroboration_none` penalty) and the ISS Loop-B item's grown `secondary_urls`
+  (16, up from 15) with `snr` unchanged at its first-party ceiling of 5, plus a `jq empty` parse check on
+  all five touched data files (items, state, source_ledger, sources, candidates); held (unchanged, 1
+  entry) and registry-candidates (unchanged, 3 entries) were both untouched, since all three new items'
+  crossfeed facts lists were empty with notes (no funding/M&A/status/headcount/HQ fact stated for SpaceX,
+  Firefly, Lunar Outpost, or ArianeGroup). Signals pass covered 11 of 17 fetchable channels; discovery
+  pass ran an 8-query matrix covering the full required coverage. `bun run build` was not attempted, per
+  the 2026-09-09 CLAUDE.md procedure update.
