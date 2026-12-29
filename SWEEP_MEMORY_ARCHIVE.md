@@ -20826,3 +20826,103 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   sources up from 2; Axelspace GRUS-3: SNR unchanged at its first-party ceiling of 5, grown `secondary_urls`).
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
 
+## Narrow re-check, ~8.5h gap, unfiltered full source list (2026-11-28)
+
+- 2026-11-28-A: An 86-candidate queue was almost entirely two already-handled sagas (the Nov. 25 FCC
+  Starmind reaction wave and the Musk/SpaceX kids'-stock-pledge doubling, out of scope per the standing
+  personal-philanthropy precedent) plus Black-Friday/retail-deal filler from Space.com and Futurism noise
+  unrelated to space. The lone genuine new item was a routine Chinese Yaogan-50 04 recon-satellite launch,
+  found via Launch Library and confirmed with Xinhua's own English piece (english.news.cn) plus China In
+  Space's independent write-up, same sourcing pattern as the 50-02/50-03 precedents.
+- 2026-11-28-B: Bluesky profile pages (`bsky.app/profile/<handle>`) still render as blank JS shells on
+  plain WebFetch; the `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=10`
+  endpoint worked cleanly for all 10 bluesky fetchable channels this run, continuing the standing
+  workaround. Three of ten (chenryspace, tmfassociates, sciguyspace) again served months-old cached feeds
+  (same stale-cache pattern as 2026-11-26-J), confirming it recurs on largely the same accounts run over
+  run, not randomly; worth flagging those three specifically for a fresher cache or an alternate fetch path
+  if it keeps happening. spacepolicyonline.com's plain page 403'd/bot-checked but its bluesky channel
+  substituted cleanly; europeanspaceflight.substack.com/feed 403'd but the site itself and the author's own
+  bluesky both worked, so coverage of that person was not lost.
+- 2026-11-28-C: European Spaceflight's own top headline, "Hundreds of ArianeGroup Workers Strike in Bremen"
+  (a 24-hour IG Metall action, nearly the whole Bremen Ariane-6-upper-stage workforce), was left undrafted
+  once ArianeGroup's own statement (also on the same outlet, in a same-day follow-up) confirmed the strike
+  did not affect the Ariane 6 delivery schedule: a labor action with an explicit no-commercial-impact
+  outcome reads as below the inclusion bar even though the employer and vehicle are both tracked.
+- 2026-11-28-D: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 0
+  updated, 0 held"), 1375 items up from 1374. Confirmed via a direct `jq` read of the new Yaogan-50 04
+  item's `snr`/`snr_trace`/`category`/`impact` fields (SNR 4, mainstream base off Xinhua plus
+  `corroboration_2plus` from China In Space) and a `jq empty` parse check on all six touched data files
+  (items, held, state, source_ledger, sources, candidates); held and registry-candidates were untouched (no
+  held entries; the item's crossfeed facts list was empty with a note, since a military recon launch states
+  no organization-level fact for CASC). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
+
+## Narrow re-check, ~3.5h gap, unfiltered full source list (2026-11-28, second)
+
+- 2026-11-28-E: A near-total-junk 32-candidate queue (fabricated/bot-shaped Bluesky outrage over the Nov.
+  25 FCC Starmind grant, the already-fully-covered Mexico/Sheinbaum airspace-talks escalation, unflown
+  USSF-380/Cygnus NG-25 previews) yielded one genuine new item found via the queue's own Google News:
+  launch entry: Bloomberg reported (via a Briefs republish, Bloomberg itself unfetchable) that SpaceX is
+  exploring acquiring Anterix's and NextNav's 900 MHz spectrum for its direct-to-device push; every other
+  mirror found (oninvest, Yahoo Finance, webull, tipranks) explicitly credited Bloomberg as the source, so
+  a genuine quoted-phrase corroboration search still landed `crawl: "found_none"` despite real stock-market
+  reaction, an honest SNR 2. Separately, Rocket Lab's own 101st-Electron release plus Space.com/
+  spaceanddefense.io write-ups confirmed the mission was also the vehicle's 22nd launch of 2026, a new
+  annual record beating 2025's 21; folded into the existing same-day item as a no-bump copy enrichment
+  (already at its wire_pr ceiling of 4).
+- 2026-11-28-F: `bun scripts/finalize-sweep.ts` rejected the first draft attempt on an updated item's
+  patched `explainer.tagline` at 158 chars (the original item's own tagline was well under the limit, but
+  folding the "annual record" phrase into it pushed it over); trimming it merged cleanly on the second
+  attempt ("merged 1 new, 1 updated, 0 held"), 1376 items up from 1375. Confirmed via a direct read of the
+  new Anterix/NextNav item's `snr`/`snr_trace`/`category`/`impact` fields and the Rocket Lab item's patched
+  `explainer` fields, plus a `jq empty`-equivalent grep sanity check on the touched data files (items,
+  state, source_ledger, sources, candidates). `bun run build` was not attempted, per the 2026-09-09
+
+## Narrow re-check, ~3.5h gap, unfiltered full source list (2026-11-28, third)
+
+- 2026-11-28-G: Several Indian outlets (Inshorts, The Hindu, NewsBytes, thereader.ai) reported ISRO's
+  Human Space Flight Centre "Mission ANTARIKSH" analog-training-facility industry invitation as a fresh
+  November 26 Expression of Interest; the actual document, found via ISRO's own `eproc.isro.gov.in`
+  portal (tender no. HSFC/Group-A/HS202600021801, a readable PDF once WebFetch's "compressed/encoded"
+  response was re-read via the Read-tool-on-local-copy workaround), is dated 05-10-2026 with a bid
+  submission due date of 04-11-2026, already three weeks past by this run. Left undrafted as
+  stale/misdated rather than trust a cluster of secondary outlets' "EoI" framing over the primary
+  document's own dates; worth the reminder that a government e-procurement portal is the fastest way to
+  settle a "fresh government invitation" story's real age when several news write-ups agree on a date
+  that conflicts with the primary record.
+- 2026-11-28-H: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 0
+  updated, 0 held"), 1376 items unchanged (zero-new-item sweep). Confirmed via a direct `jq` read of
+  `state.json`'s new sweep-log entry (summary, signals 14-channel/0 X handles, discovery 8-query matrix)
+  and a `jq empty`-equivalent check on all four touched data files (candidates, source_ledger, sources,
+  state); items and held were untouched. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
+
+## Narrow re-check, ~1h20m gap, unfiltered full source list (2026-11-28, fourth)
+
+- 2026-11-28-I: A near-total-junk ~23-candidate queue (SpaceX/Tesla-merger stock chatter, unflown
+  USSF-380/Cygnus NG-25/Kinetica-1 launch previews, the already-published FCC Starmind/Aerospacelab-
+  factory/Anterix-spectrum stories) still yielded two genuine finds, both analyst/credit-market pieces
+  on SpaceX: record CDS spreads (24/7 Wall St. lead, a TIKR piece independently sourcing JPMorgan data
+  via an investor's X post as `corroboration_2plus` despite citing different basis-point figures than
+  the lead, a legitimate metric-mismatch-is-annotated case) and Gary Black's Tesla-merger dilution
+  warning. A Benzinga piece on Black's warning 403'd at its own domain but was readable in full via a
+  Longbridge syndication mirror that explicitly attributed it to Benzinga by byline; led the item on
+  that mirror URL, classed `trade`/"Benzinga (via Longbridge)", same republication-attribution pattern
+  as the 2026-11-01-G Yahoo/Benzinga case. Black's own X post was dated Nov. 24, three days before the
+  Nov. 28 24/7 Wall St. pickup that actually surfaced it in the queue; dated the item on the original
+  Nov. 24 statement per the predates-window chase convention rather than today's pickup date. A thin
+  Musk X remark ("Google is interested in additional SpaceX capacity," no figure or timeline beyond the
+  already-published $920M/month deal) was left undrafted per the standing thin-Musk-tweet-restating-
+  known-facts precedent, as was a one-day-later PhoneArena rewrite of the already-published Nov. 27
+  Anterix/NextNav spectrum item (same URL slug shape, unconfirmable since the page 403'd and the
+  `r.jina.ai` proxy hit a Cloudflare block, so left unattached rather than assume it added anything).
+- 2026-11-28-J: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 2 new, 0
+  updated, 0 held"), 1378 items up from 1376. Confirmed via a direct read of both new items' `snr`/
+  `snr_trace`/`category`/`impact`/`kind` fields (both SNR 4: trade base 3 plus `corroboration_2plus`)
+  and the sweep log's `signals`/`discovery` blocks (15-channel signals pass, 5 X handles, 8-query
+  discovery matrix). A direct check confirmed all five touched data files (items, state, source_ledger,
+  sources, candidates) parsed and matched expectations; held and registry-candidates were untouched (no
+  held entries; both items' crossfeed facts lists were empty with a note, since a CDS spread and a
+  merger-dilution scenario are neither one a registry-eligible organization fact). `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
