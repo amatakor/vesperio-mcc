@@ -124740,7 +124740,7 @@
       "headline": "China launches Yaogan 51-01/02/03 satellite trio, sets annual launch record",
       "explainer": {
         "tagline": "A Long March 2C launched three Yaogan 51-series reconnaissance satellites from Xichang, China's 91st orbital launch of 2026.",
-        "what_happened": "A Long March 2C rocket launched three Yaogan 51-01, 51-02, and 51-03 satellites from Xichang Satellite Launch Center at 22:27 Beijing time on Dec. 24, with Xinhua and China News Service both reporting a complete success and stating the satellites will be used for scientific experiments and electromagnetic environment detection. Xinhua said the mission was the Long March rocket family's 689th flight. Space industry tracker BehindTheBlack counted the launch as China's 91st successful orbital launch of 2026, breaking its own record of 90 set in 2025, against SpaceX's 138 launches, Rocket Lab's 22, and Russia's 17 for the year.",
+        "what_happened": "A Long March 2C rocket launched three Yaogan 51-01, 51-02, and 51-03 satellites from Xichang Satellite Launch Center at 22:27 Beijing time on Dec. 24, with Xinhua and China News Service both reporting a complete success and stating the satellites will be used for scientific experiments and electromagnetic environment detection. Xinhua said the mission was the Long March rocket family's 689th flight. Space industry tracker BehindTheBlack counted the launch as China's 91st successful orbital launch of 2026, breaking its own record of 90 set in 2025, against SpaceX's 138 launches, Rocket Lab's 22, and Russia's 17 for the year. China closed out 2026 with 99 total orbital launch attempts, per SatNews, one short of its own stated goal of at least 100.",
         "why_it_matters": "China's recon-satellite cadence keeps expanding alongside its overall launch rate, which reset the country's own annual record this year; the gap to SpaceX's launch tempo remains wide, but China's total is now the clear second-largest national launch program, a data point launch-market planners and competing national programs both track."
       },
       "kind": "event",
@@ -124757,7 +124757,8 @@
       "source_url": "https://www.news.cn/tech/20261224/725d2b91c11943af9330418299d3dba6/c.html",
       "secondary_urls": [
         "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
-        "https://behindtheblack.com/behind-the-black/points-of-information/china-launches-three-classified-remote-sensing-satellites-2/"
+        "https://behindtheblack.com/behind-the-black/points-of-information/china-launches-three-classified-remote-sensing-satellites-2/",
+        "https://satnews.com/2026/12/28/china-closes-2026-with-record-99-orbital-launch-attempts/"
       ],
       "snr": 4,
       "snr_trace": {
@@ -124797,6 +124798,13 @@
           "class": "informal",
           "added": "2026-12-24",
           "via": "corroboration"
+        },
+        {
+          "url": "https://satnews.com/2026/12/28/china-closes-2026-with-record-99-orbital-launch-attempts/",
+          "outlet": "SatNews",
+          "class": "trade",
+          "added": "2026-12-29",
+          "via": "corroboration"
         }
       ],
       "publishDate": "2026-12-24T23:29:40.580Z",
@@ -124806,7 +124814,14 @@
           "ref": "organizations/casc"
         }
       ],
-      "image": null
+      "image": null,
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "kind": "copy",
+          "note": "China closed out 2026 with a national-record 99 orbital launch attempts, one short of its own 100-launch goal, per SatNews."
+        }
+      ]
     },
     {
       "id": "2026-12-24-cmsa-2027-mission-manifest",
@@ -126224,6 +126239,85 @@
         "origin_url": "https://teslanorth.com/2026/12/28/ericsson-europe-telecom-mergers-starlink/",
         "width": 1200,
         "height": 675
+      }
+    },
+    {
+      "id": "2026-12-27-spacex-starlink-dish-vulnerability-disclosed",
+      "date": "2026-12-27",
+      "headline": "SpaceX patched a Starlink dish takeover flaw TU Wien students found",
+      "explainer": {
+        "tagline": "TU Wien students found a flaw giving full remote takeover of Starlink dishes; SpaceX patched it the same day in March.",
+        "what_happened": "Georg Felber and Johannes Berndorfer, TU Wien students, presented a full-chain remote exploit (CVE-2026-90478) against the Starlink user terminal at the 40th Chaos Communication Congress in Hamburg on Dec. 27, per heise online. The flaw was in sxtftpd, an internal file-transfer service that delivers firmware updates to the dish's power supply unit; chained with a known Linux kernel bug, it let an attacker with local network access gain full root control without physically opening the dish. The pair reported the flaw to SpaceX privately in March 2026; SpaceX fixed it the same day and paid a $100,000 bug bounty, per Notebookcheck and Bytes Europe.",
+        "why_it_matters": "It is the first demonstrated software-only full takeover of a Starlink user terminal, a reminder that the dish, not just the satellites, is part of the attack surface for anyone relying on Starlink for critical connectivity. SpaceX's same-day fix and $100,000 bounty are a data point on its security response time that resellers and enterprise or government Starlink customers evaluating the service's security posture can use.",
+        "for_who": "Starlink resellers, enterprise and government connectivity buyers"
+      },
+      "tags": [
+        "connectivity"
+      ],
+      "category": "product",
+      "impact": "notable",
+      "companies": [
+        "SpaceX"
+      ],
+      "source_url": "https://www.heise.de/en/news/40C3-Researchers-demonstrate-root-access-to-Starlink-user-terminal-11572731.html",
+      "secondary_urls": [
+        "https://www.notebookcheck.net/Starlink-dish-hacked-by-two-students-over-a-network-cable.1490375.0.html",
+        "https://www.byteseu.com/2612252/"
+      ],
+      "kind": "event",
+      "snr": 4,
+      "snr_trace": {
+        "base": {
+          "tier": 3,
+          "source": "https://www.heise.de/en/news/40C3-Researchers-demonstrate-root-access-to-Starlink-user-terminal-11572731.html",
+          "reason": "base tier 3 from lead source class \"trade\" (heise online)"
+        },
+        "modifiers": [
+          {
+            "type": "corroboration_2plus",
+            "delta": 1,
+            "reason": "3 distinct sources (>=2)"
+          }
+        ],
+        "final": 4,
+        "scorer_version": 2
+      },
+      "sources": [
+        {
+          "url": "https://www.heise.de/en/news/40C3-Researchers-demonstrate-root-access-to-Starlink-user-terminal-11572731.html",
+          "outlet": "heise online",
+          "class": "trade",
+          "added": "2026-12-29",
+          "via": "initial"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Starlink-dish-hacked-by-two-students-over-a-network-cable.1490375.0.html",
+          "outlet": "Notebookcheck",
+          "class": "trade",
+          "added": "2026-12-29",
+          "via": "corroboration"
+        },
+        {
+          "url": "https://www.byteseu.com/2612252/",
+          "outlet": "Bytes Europe",
+          "class": "informal",
+          "added": "2026-12-29",
+          "via": "corroboration"
+        }
+      ],
+      "publishDate": "2026-12-29T05:26:45.373Z",
+      "entities": [
+        {
+          "name": "SpaceX",
+          "ref": "organizations/spacex"
+        }
+      ],
+      "image": {
+        "src": "/img/items/2026-12-27-spacex-starlink-dish-vulnerability-disclosed.webp",
+        "credit": "Image: notebookcheck.net",
+        "origin_url": "https://www.notebookcheck.net/Starlink-dish-hacked-by-two-students-over-a-network-cable.1490375.0.html",
+        "width": 1200,
+        "height": 900
       }
     }
   ]

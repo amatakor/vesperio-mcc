@@ -3577,3 +3577,49 @@ a newer entry if a lesson changes.
   redundant with their bluesky/site legs already fetched); discovery pass ran an 8-query matrix covering
   the full required coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
   update.
+
+## Narrow re-check, ~3h gap, unfiltered full source list (2026-12-29, second)
+
+- 2026-12-29-E: A near-total-junk ~16-candidate queue (SpaceX stock-prediction chatter, Trump-Account
+  giveaway follow-ups, a Starship Flight 16 recap, the already-excluded-same-day Ukraine Starlink-jammer
+  piece, the already-published IRIDE Vega-C/39-to-45-satellite story) still yielded one genuine, well-
+  outside-the-queue find chased from a one-line Google News entry: two TU Wien students (Georg Felber,
+  Johannes Berndorfer) presented a full-chain remote root exploit (CVE-2026-90478) against the Starlink
+  user terminal's sxtftpd firmware-update service at the 40th Chaos Communication Congress on Dec. 27;
+  SpaceX had privately received, fixed same-day, and paid a $100,000 bounty for it back in March 2026. No
+  category fits cleanly (CLAUDE.md's `incident` is explicitly orbital-safety only, not cybersecurity);
+  used `product` for the Starlink terminal/firmware angle, `impact: notable`. heise online (established
+  German tech trade outlet, first sighting in this file) and Notebookcheck were genuinely independent
+  technical write-ups; Bytes Europe (byteseu.com) and the original queue entry's sofx.com were newer,
+  unfamiliar aggregator-tier outlets with no prior classification precedent here, treated `informal`.
+- 2026-12-29-F: A shattered.io "Starlink Mobile Aims for Early 2028 vs 3 US Carriers" Google News hit,
+  dated today's slug, traced via a direct StockTitan fetch to Gwynne Shotwell's Oct. 20 earnings-call
+  timeline shift (published Nov. 10, merely "updated" Dec. 1) and an Oct. 9 carrier market-cap hit, both
+  two months stale; extends the standing shattered.io/content-farm stale-recirculation pattern
+  (2026-12-06-F, 2026-12-27-B) to a case where even the underlying facts (not just the outlet) were
+  genuinely newsworthy once, just not this week.
+- 2026-12-29-G: Andrew Jones's Bluesky repost of his own SpaceNews piece, "China closes out 2026 with
+  record 99 orbital launch attempts" (one short of China's own 100-launch goal), updated the existing
+  Dec. 24 "China sets annual launch record" item (which had stated an interim 91-launch BehindTheBlack
+  count) with a later, larger same-metric figure from a different tracker (SatNews/SpaceNews) -- a
+  monotonic-counter supersession, not a contradiction, per SNR_SPEC §6.6. spacenews.com itself 429'd
+  twice; satnews.com (established space trade outlet, no credit-line issue) gave the clean verbatim
+  figures directly. orbital-wire.com's mirror of the same story explicitly credited SatNews/SpaceNews in
+  its footer and was correctly left out of scoring, the standing outlet-credits-another-outlet
+  non-independence pattern.
+- 2026-12-29-H: Two discovery-pass M&A leads traced to real but out-of-scope deals: Space-Eyes's
+  acquisition of KMS Solutions (a Navy submarine-engineering services firm, no stated space angle beyond
+  Space-Eyes's own geospatial-intelligence line) and Rise Space's purchase of bankrupt Space Perspective's
+  balloon assets (stratospheric tourism, not orbital; an asset sale is neither a "first flight" nor an
+  "incident," the only carve-outs for routine suborbital-tourism events). Both left undrafted on the same
+  tests as the EOS-X Space precedent (2026-11-30-E).
+- 2026-12-29-I: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 1
+  updated, 0 held"). Confirmed via a direct `jq` read of the new item's `snr`/`snr_trace`/`category`/
+  `impact` fields (SNR 4: trade base 3 off heise online plus `corroboration_2plus` from 3 distinct
+  sources) and the China launch-record item's grown `sources` (4, up from 3) and `updates` (1) arrays with
+  `snr` unchanged at 4, plus a `jq empty` parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates); held (20 entries) and registry-candidates (0
+  entries) were both unchanged (no held entries; the new item's crossfeed facts list was empty with a note,
+  since a security-vulnerability disclosure touches no org-vitals field). Signals pass covered 10 of 17
+  fetchable channels; discovery pass ran the full 8-query matrix. `bun run build` was not attempted, per
+  the 2026-09-09 CLAUDE.md procedure update.
