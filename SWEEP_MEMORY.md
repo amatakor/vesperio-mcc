@@ -3673,3 +3673,42 @@ a newer entry if a lesson changes.
   Firefly, Lunar Outpost, or ArianeGroup). Signals pass covered 11 of 17 fetchable channels; discovery
   pass ran an 8-query matrix covering the full required coverage. `bun run build` was not attempted, per
   the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~1.5h gap, unfiltered full source list (2026-12-29, fourth)
+
+- 2026-12-29-O: A near-total-junk ~25-candidate queue (SpaceX stock/Trump-Account chatter, Lunarlink and
+  the Starlink-dish-exploit stories both already published the prior sweep, ISRO SpaDeX-2/3 already ruled
+  out of scope) yielded nothing; all three new items came from the discovery pass's financial query, which
+  surfaced three Chinese funding rounds no English-language source had carried: Zhongke Tianta's 300M yuan
+  laser-comm A++ round, Huosheng Aerospace's near-100M-yuan methalox-engine Series A, and AZSPACE's B3
+  cargo-spacecraft round. Worth the general reminder that routine Chinese funding rounds often surface only
+  via a plain "space company funding round" discovery query, not the queue or any fetchable signals channel.
+- 2026-12-29-P: Two durable Chinese-outlet identification notes: `chinastarmarket.cn` (科创板日报) is
+  Cailianshe's (财联社) own publication, not a third-party mirror, so eastmoney/10jqka pieces that explicitly
+  credit 财联社 or 科创板日报 as their original are reprints of it, not independent corroboration; `news.pedaily.cn`
+  (投资界/PEdaily), by contrast, bylines its own funding-round writeups as original reporting ("文章来源：投资界")
+  and is a legitimate `trade`-tier lead distinct from a reprinting outlet. Treat both as recognized,
+  classifiable Chinese financial-trade domains going forward rather than unknowns needing re-research each
+  time.
+- 2026-12-29-Q: A Gizmodo "Chinese spacecraft nearly slammed into Starlink satellite" piece, surfaced via a
+  discovery-pass incident/debris query and reading as a fresh December-2026 story (CAS Space's Kinetica-1
+  deployment passing within 200m of a Starlink satellite), is dated December 15, **2025** on direct fetch, a
+  year-stale trap of the same shape repeatedly flagged this month (2026-12-26-C, 2026-12-29-K). Left
+  undrafted. Separately, Vivienne Machi's Aviation Week "Space Force, Industry See Upswing For Orbital
+  Maneuvering In 2027" (Dec. 24) retrospective traces its one concrete named example, BAE Systems' "Ascent"
+  space-tug reveal, to an April 14, 2026 announcement, 8+ months stale; a future hit restating Ascent/BAE's
+  cislunar space-tug line is not new unless it states a fresh contract or delivery milestone.
+- 2026-12-29-R: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 0
+  updated, 0 held"), 1649 items up from 1646. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`snr_trace`/`category`/`impact` fields (Zhongke Tianta: SNR 3, trade base, no lift since its two
+  attached sources' near-identical headlines wire-collapsed into one unit; Huosheng Aerospace: SNR 4, trade
+  base plus `corroboration_2plus` after one of its two corroboration sources also collapsed; AZSPACE: SNR 2,
+  mainstream base minus `corroboration_none` after all three of its sources collapsed into the one Cailianshe
+  original) and the sweep log's four `corroboration_collapses` entries (all `wire_rewrite`), plus a `jq empty`
+  parse check on all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held (20 entries) and registry-candidates were both unchanged (no held entries; all
+  three new items' crossfeed facts lists were empty with notes, since none of Zhongke Tianta, Huosheng
+  Aerospace, or AZSPACE has a registry profile). Signals pass covered 10 of 17 fetchable channels (rotated
+  out the three chronically-stale bluesky accounts and four redundant site/substack duplicates); discovery
+  pass ran the full 8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
