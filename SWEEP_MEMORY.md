@@ -3712,3 +3712,33 @@ a newer entry if a lesson changes.
   out the three chronically-stale bluesky accounts and four redundant site/substack duplicates); discovery
   pass ran the full 8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
   procedure update.
+
+## Narrow re-check, ~6.5h gap, unfiltered full source list (2026-12-29, fifth)
+
+- 2026-12-29-S: A near-total-junk ~89-candidate queue (SpaceX Lunarlink FCC filing covered by roughly 20
+  syndicated Google News variants, Trump-Account/stock-chatter clickbait, Vandenberg Falcon 9 schedule
+  alerts) yielded zero new items; every non-junk lead, both from the queue and from a 10-of-17 signals pass
+  and an 8-query discovery matrix, traced to a story already published in the prior two sweeps: the GAO's
+  Dec. 18 denial of both Rocket Lab Mars-relay protests (already an update on the Sept. 11 item), the Dec.
+  28 Vega C/IRIDE Nimbus SAR launch (already rescored to SNR 5 the same day it flew), Blue Origin's and
+  Astrobase's funding rounds, the Starlink-35956 debris anomaly, China's 99-launch record, JAXA's SDA
+  satellite date, and the FCC's light-licensing vote. Two genuine follow-throughs on already-published
+  *plans* (not new events) were filed as updates instead: ISS Cooling Loop B's restoration after the third
+  spacewalk, and the Artemis III short stack's on-schedule Dec. 28 rollout.
+- 2026-12-29-T: A Times of India piece on ISRO's PSLV-C63/TDS-01 stacking (begun Dec. 21, outside this
+  window) restated the already-published Nov. 12 third-stage-redesign ground test with one new fact, that
+  the modified stage will fly operationally for the first time on this mission, no launch date yet set.
+  Left undrafted as a thin pre-launch process update on a known story rather than a new event; flagging the
+  judgment call in case a future sweep sees the actual launch date and wants the full history.
+- 2026-12-29-U: An ESA "Facing the space debris challenge" Google News hit and an ISRO "Six decades of
+  enduring partnerships" anniversary piece were both generic evergreen explainer content with no dated
+  event stated, left undrafted on the standing evergreen-explainer exclusion.
+- 2026-12-29-V: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 2
+  updated, 0 held"). Confirmed via a direct `jq` read of both updated items' final `updates[]` entries and
+  `snr` (ISS Loop B: attach-only, no score change; Artemis III: attach-only, unchanged at its first-party
+  ceiling of 5) and a `jq empty` parse check on all seven touched data files; held and registry-candidates
+  were both unchanged (updates never carry a crossfeed block). Signals pass covered 10 of 17 fetchable
+  channels via the public `getAuthorFeed` API (rotated out the 4 site/substack legs redundant with their
+  already-checked bluesky leg; Eric Berger's feed returned only months-stale cached posts, consistent with
+  the standing pattern); discovery pass ran an 8-query matrix covering the full required coverage. `bun run
+  build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
