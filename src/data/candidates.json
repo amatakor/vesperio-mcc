@@ -1,24 +1,24 @@
 {
   "$comment": "HARVEST queue for the news sweep (not the registry crossfeed queue, which is src/data/registry-candidates.json). Machine-written by scripts/harvest.ts (deterministic, pre-agent). The sweep agent reads this queue first; raw_excerpt is verbatim feed text and is the only legal basis for quoted numbers besides a direct fetch of the source page. mode: deep = escalated sweep after consecutive zero-add runs; see prompts/update-items.md.",
-  "generated_at": "2026-12-29T23:56:34.133Z",
-  "window_start": "2026-12-27T17:29:14.413Z",
+  "generated_at": "2026-12-30T05:16:15.874Z",
+  "window_start": "2026-12-28T00:06:18.915Z",
   "mode": "normal",
   "health": [
     {
       "source_name": "Planet Labs IR",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-18T21:03:00.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "BlackSky IR",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-17T13:48:00.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Vantor (ex-Maxar Intelligence)",
@@ -65,7 +65,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 10,
-      "newest_entry": "2026-12-29T20:33:23.000Z",
+      "newest_entry": "2026-12-30T03:13:06.000Z",
       "detail": "10 entries"
     },
     {
@@ -81,7 +81,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 20,
-      "newest_entry": "2026-12-28T00:00:00.000Z",
+      "newest_entry": "2026-12-29T00:00:00.000Z",
       "detail": "20 entries"
     },
     {
@@ -89,7 +89,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 20,
-      "newest_entry": "2026-12-28T00:00:00.000Z",
+      "newest_entry": "2026-12-29T00:00:00.000Z",
       "detail": "20 entries"
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 20,
-      "newest_entry": "2026-12-28T00:00:00.000Z",
+      "newest_entry": "2026-12-29T00:00:00.000Z",
       "detail": "20 entries"
     },
     {
@@ -263,10 +263,10 @@
     {
       "source_name": "SpacePolicyOnline",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 10,
-      "newest_entry": "2026-12-29T23:04:41.000Z",
-      "detail": "10 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Space.com",
@@ -318,18 +318,18 @@
     },
     {
       "source_name": "UNOOSA press releases (UNIS Vienna)",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 24,
-      "newest_entry": "2026-11-13T16:04:39.000Z",
-      "detail": "24 entries"
+      "ok": false,
+      "http_status": null,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "timeout"
     },
     {
       "source_name": "Google News: launch",
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-29T23:37:00.000Z",
+      "newest_entry": "2026-12-30T05:05:17.000Z",
       "detail": "100 entries"
     },
     {
@@ -337,23 +337,23 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-29T20:38:08.000Z",
+      "newest_entry": "2026-12-30T01:18:00.000Z",
       "detail": "100 entries"
     },
     {
       "source_name": "Google News: space finance",
       "ok": true,
       "http_status": 200,
-      "entry_count": 55,
+      "entry_count": 56,
       "newest_entry": "2026-12-24T19:02:28.000Z",
-      "detail": "55 entries"
+      "detail": "56 entries"
     },
     {
       "source_name": "Google News: incidents + regulation",
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-28T22:54:38.000Z",
+      "newest_entry": "2026-12-30T01:53:59.000Z",
       "detail": "100 entries"
     },
     {
@@ -361,7 +361,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 100,
-      "newest_entry": "2026-12-29T18:01:00.000Z",
+      "newest_entry": "2026-12-30T04:57:42.000Z",
       "detail": "100 entries"
     },
     {
@@ -369,7 +369,7 @@
       "ok": true,
       "http_status": 200,
       "entry_count": 41,
-      "newest_entry": "2026-12-29T23:46:29.000Z",
+      "newest_entry": "2026-12-30T02:28:36.000Z",
       "detail": "41 entries"
     },
     {
@@ -384,84 +384,524 @@
       "source_name": "Bluesky search: spacex launch",
       "ok": true,
       "http_status": 200,
-      "entry_count": 23,
-      "newest_entry": "2026-12-29T23:03:03.446Z",
-      "detail": "23 entries"
+      "entry_count": 24,
+      "newest_entry": "2026-12-30T05:14:00.945Z",
+      "detail": "24 entries"
     },
     {
       "source_name": "Bluesky search: satellite constellation",
       "ok": true,
       "http_status": 200,
       "entry_count": 25,
-      "newest_entry": "2026-12-29T21:43:58.348Z",
+      "newest_entry": "2026-12-30T01:45:04.252Z",
       "detail": "25 entries"
     },
     {
       "source_name": "Bluesky search: earth observation satellite",
       "ok": true,
-      "http_status": 200,
-      "entry_count": 25,
-      "newest_entry": "2026-12-29T20:52:57.244Z",
-      "detail": "25 entries"
+      "http_status": 304,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "304 not modified"
     },
     {
       "source_name": "Signals YouTube: Eric Berger",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2024-01-31T15:44:43.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Anatoly Zak",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 11,
-      "newest_entry": "2026-10-25T17:01:57.000Z",
-      "detail": "11 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Andrew Parsonson",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2026-05-08T12:16:56.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Scott Manley",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2026-12-27T21:54:10.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Tim Dodd",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2026-12-28T22:11:00.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Marcus House",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2026-12-23T02:36:53.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     },
     {
       "source_name": "Signals YouTube: Felix Schlang",
-      "ok": true,
-      "http_status": 200,
-      "entry_count": 15,
-      "newest_entry": "2026-12-22T22:18:06.000Z",
-      "detail": "15 entries"
+      "ok": false,
+      "http_status": 503,
+      "entry_count": 0,
+      "newest_entry": null,
+      "detail": "HTTP 503"
     }
   ],
   "candidates": [
+    {
+      "id": "0cf330868c225d1a",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/tryshuttlespy.bsky.social/post/3n5ufwseyfp2o",
+      "title": "@tryshuttlespy.bsky.social on Bluesky",
+      "published_at": "2026-12-30T05:14:00.945Z",
+      "raw_excerpt": "SpaceX wants to put 605 satellites around the Moon and on the way there. 🌕 It's called Lunarlink. Think Starlink, but for astronauts and rovers. It filed the plan in the US on Monday. No launch date or price yet, and it still needs approval. Who needs Moon internet first? Source: The Next Web",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "7b345a0e04214677",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/macro-markets.bsky.social/post/3n5ufl6yfxrpq",
+      "title": "@macro-markets.bsky.social on Bluesky",
+      "published_at": "2026-12-30T05:07:32.041Z",
+      "raw_excerpt": "SpaceX asks to launch satellite network for moon communications.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "01ff4495f79b8a5f",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODRZREl3QzJxQ3Q3ZXJwa0p6ZkNvbllpc2FlVk9YTHZUdXZiYTNPQlJTeWc4WHhMQ2ZtZjdKdnFlT3g0Mk41d2tQRFFFQl92R1ZRQkIwYW1FUmpzTzBOQW53NG1DeVdEd1FZaGJNRVU3MlVpLV8tNkdsXzVaR1VhZC0wcFdIc0VVNmY1OC13?oc=5",
+      "title": "SpaceX wants to build a 605-satellite network around the Moon and along the route to it - Latin Times",
+      "published_at": "2026-12-30T05:05:17.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOODRZREl3QzJxQ3Q3ZXJwa0p6ZkNvbllpc2FlVk9YTHZUdXZiYTNPQlJTeWc4WHhMQ2ZtZjdKdnFlT3g0Mk41d2tQRFFFQl92R1ZRQkIwYW1FUmpzTzBOQW53NG1DeVdEd1FZaGJNRVU3MlVpLV8tNkdsXzVaR1VhZC0wcFdIc0VVNmY1OC13?oc=5\" target=\"_blank\">SpaceX wants to build a 605-satellite network around the Moon and along the route to it</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "d59cd35f956bf92f",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5ufddm2a22a",
+      "title": "@gazewire.com on Bluesky",
+      "published_at": "2026-12-30T05:03:08.844Z",
+      "raw_excerpt": "SpaceX concludes its 2026 launch schedule Tuesday with a Falcon 9 flight carrying Space Data Network satellites for the U.S. Space Force. 🔗 Read the full story on GazeWire #Aerospace #Spacex #Nasa #GazeWire",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "af308ffb5647d29e",
+      "source_name": "Google News: non-US space",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONlYyektxR1Z0RGlXOU9wV054QXl4MUxZMDFfbnZ1LTVZU3pxUHltN2VNTWRBSVBHX2w1d2c2bjY0RncwUW9WeEF2WnNyRk1xTjIzenFTZENXbE1ObkZnTlRZbTdmQTI3U2trdXJ1cFplenZtUGFpenRZRmdtdW9jaUxrdXNST2FMejZHcHV6cE9ZS2taTGJMVA?oc=5",
+      "title": "Chairman of ISRO to retire in January-who will make it? - Whispers in the Corridors",
+      "published_at": "2026-12-30T04:57:42.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxONlYyektxR1Z0RGlXOU9wV054QXl4MUxZMDFfbnZ1LTVZU3pxUHltN2VNTWRBSVBHX2w1d2c2bjY0RncwUW9WeEF2WnNyRk1xTjIzenFTZENXbE1ObkZnTlRZbTdmQTI3U2trdXJ1cFplenZtUGFpenRZRmdtdW9jaUxrdXNST2FMejZHcHV6cE9ZS2taTGJMVA?oc=5\" target=\"_blank\">Chairman of ISRO to retire in January-who will make it?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Whispers in the Corridors</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "b66c81ffe5a8d226",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3JoVUZpVF9sdEJJU0pNbF91bWVRUmNuTlFsZE5CTlJralBZUDhUWmRiRFFCRG80RXBQeE9YZkxyZXJTUmRPZFJyOE1zdUhWSGd2U3cwdkg3Y3lKUWh2bmhFOGdoMTlUdV84MksxbUlFNXlOSUpoMU84RXdRS09pTDRaa0lFNHBDNEFKWnRhYWxObUdUUzZwdlFGakRzcHhwWERV?oc=5",
+      "title": "Russia denies it asked Musk to limit Starlink in Ukraine - Breakingthenews.net",
+      "published_at": "2026-12-30T04:46:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3JoVUZpVF9sdEJJU0pNbF91bWVRUmNuTlFsZE5CTlJralBZUDhUWmRiRFFCRG80RXBQeE9YZkxyZXJTUmRPZFJyOE1zdUhWSGd2U3cwdkg3Y3lKUWh2bmhFOGdoMTlUdV84MksxbUlFNXlOSUpoMU84RXdRS09pTDRaa0lFNHBDNEFKWnRhYWxObUdUUzZwdlFGakRzcHhwWERV?oc=5\" target=\"_blank\">Russia denies it asked Musk to limit Starlink in Ukraine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Breakingthenews.net</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "aa9161e0b41b5e82",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/fladdle.bsky.social/post/3n5ucnlkta22w",
+      "title": "@fladdle.bsky.social on Bluesky",
+      "published_at": "2026-12-30T04:15:12.955Z",
+      "raw_excerpt": "Ha! This rocket must be launching tomorrow! Will the ship return to Earth or will it be the first rubbish on Mars?",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "7520aa33173031b0",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQURnUXFHNjVBemRvVmM5a29CWEZxUEdFTWVxWG9mQ1p0U0pzZ0dONG10MmprUUc4UXdYeU9lb1d6ZUV4UXppRmJHX0VIVkRPak1pS1dWQzVRWGNHOE5IVlFqb0pINFpRaXU0aGhKUDVsd3lVYnN0QzdOcC1mUFNSZld4dmZIR3FFc1QyOUdzcldNd3hhbTFzTGllYmpjTjMtWDRRd216dzl6SHFFVURyb2hWZXpuQVVF?oc=5",
+      "title": "Moon to get its own Starlink? SpaceX seeks approval for 605-satellite Lunarlink network - Firstpost",
+      "published_at": "2026-12-30T04:12:59.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQURnUXFHNjVBemRvVmM5a29CWEZxUEdFTWVxWG9mQ1p0U0pzZ0dONG10MmprUUc4UXdYeU9lb1d6ZUV4UXppRmJHX0VIVkRPak1pS1dWQzVRWGNHOE5IVlFqb0pINFpRaXU0aGhKUDVsd3lVYnN0QzdOcC1mUFNSZld4dmZIR3FFc1QyOUdzcldNd3hhbTFzTGllYmpjTjMtWDRRd216dzl6SHFFVURyb2hWZXpuQVVF?oc=5\" target=\"_blank\">Moon to get its own Starlink? SpaceX seeks approval for 605-satellite Lunarlink network</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Firstpost</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "cdaa95623b6c7617",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/aaronharme.bsky.social/post/3n5u7qq6juz2m",
+      "title": "@aaronharme.bsky.social on Bluesky",
+      "published_at": "2026-12-30T03:23:15.748Z",
+      "raw_excerpt": "Before the moon has much of an economy, SpaceX is asking to build the phone lines. On Monday, the company filed with the FCC to launch Lunarlink, a network of 605 satellites. Most of its traffic would travel by laser to Starlink, SpaceX's existing satellite internet service. …",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "c84562245fd5fdbb",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSSXNOOXFOcGUyaFFOM2Z6MVpWSTQ4VlVOYUd0VVJXOElNZXdaakpqVG9tenM0LVpEUkdxSFROalVZR1JRMF9rdUhfRGhvQzZiTWx4aldEQTZIWW5vR3RNVEZaVUc?oc=5",
+      "title": "SpaceX Seeks FCC Approval for 605-Satellite Lunar Communications Network - kaohoon international",
+      "published_at": "2026-12-30T03:13:42.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSSXNOOXFOcGUyaFFOM2Z6MVpWSTQ4VlVOYUd0VVJXOElNZXdaakpqVG9tenM0LVpEUkdxSFROalVZR1JRMF9rdUhfRGhvQzZiTWx4aldEQTZIWW5vR3RNVEZaVUc?oc=5\" target=\"_blank\">SpaceX Seeks FCC Approval for 605-Satellite Lunar Communications Network</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kaohoon international</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "818fc44ebb71d653",
+      "source_name": "Launch Library 2 (TheSpaceDevs)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "title": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "published_at": "2026-12-30T03:13:06.000Z",
+      "raw_excerpt": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "118a8101c9ac4c06",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGg3VDVuMkhWNzBHTkd2V18xTGdfM21GQVdkaUxJb2pQenVPSWVERzYtRUY1eG8xOWdGS05fbVVqeWUtajl6SkFnckhnMkVId0ZOZF9RaTd1VXNLUnJaeTkxVlE1cjhoYTduSXRiOVpsMDltZ2piUmFVNjRoWld1ZXlBRXREcGFwOGhVamJtMlVBR3lwLXBjYzRSWXZseXR6UWlfQWNWcnRocGJzaFpWX1RrWkjSAcgBQVVfeXFMTXhBeHlSb2dsSXg4YWlVeGpvQzY4MXJkSnVhbi04Yjg4emxBUWoxWlEwcGdLaU9IVXdSU3JnSWdfaHlhbFdZbFBZRURiWjF6d0RpNnNhLU1rRG96WklDVnBzM2VHbG93UGNTc0tpc0R4YmRMelYtSk9LaUR1eU9iTHVOZ2JQTkR6aXlIbk1hak9XNnc2N3BydU9RREV3a19aSlRfX2k0VDhfSFBrbHB0Zml1bU5TMlRHd0lzTVdPVFJGREpYSUhpZjc?oc=5",
+      "title": "SpaceX spaceport plan brings promise of jobs, questions to Vermilion Parish - KATC",
+      "published_at": "2026-12-30T03:11:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGg3VDVuMkhWNzBHTkd2V18xTGdfM21GQVdkaUxJb2pQenVPSWVERzYtRUY1eG8xOWdGS05fbVVqeWUtajl6SkFnckhnMkVId0ZOZF9RaTd1VXNLUnJaeTkxVlE1cjhoYTduSXRiOVpsMDltZ2piUmFVNjRoWld1ZXlBRXREcGFwOGhVamJtMlVBR3lwLXBjYzRSWXZseXR6UWlfQWNWcnRocGJzaFpWX1RrWkjSAcgBQVVfeXFMTXhBeHlSb2dsSXg4YWlVeGpvQzY4MXJkSnVhbi04Yjg4emxBUWoxWlEwcGdLaU9IVXdSU3JnSWdfaHlhbFdZbFBZRURiWjF6d0RpNnNhLU1rRG96WklDVnBzM2VHbG93UGNTc0tpc0R4YmRMelYtSk9LaUR1eU9iTHVOZ2JQTkR6aXlIbk1hak9XNnc2N3BydU9RREV3a19aSlRfX2k0VDhfSFBrbHB0Zml1bU5TMlRHd0lzTVdPVFJGREpYSUhpZjc?oc=5\" target=\"_blank\">SpaceX spaceport plan brings promise of jobs, questions to Vermilion Parish</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KATC</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "e92ba240257064f1",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n5u6mnxnc42l",
+      "title": "@faabot.paxex.aero on Bluesky",
+      "published_at": "2026-12-30T03:03:04.646Z",
+      "raw_excerpt": "🚀 FAA Space Launch Plans - 30/0300 🚀 PLANNED LAUNCH/REENTRY: SPACEX STARLINK 15-19, VANDENBERG SFB, CA PRIMARY: 01/02/27 1738Z-2221Z FAA Details.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "537d3bbf10437b7c",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/trendspider.com/post/3n5u6hvxmag2u",
+      "title": "@trendspider.com on Bluesky",
+      "published_at": "2026-12-30T03:00:25.654Z",
+      "raw_excerpt": "SpaceX #SPCX just asked the FCC to launch 605 \"Lunarlink\" satellites around the Moon... Taking \"to the moon\" literally. 🚀",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "d5700f08ac021786",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/toppnews.bsky.social/post/3n5u6cz2rxc2g",
+      "title": "@toppnews.bsky.social on Bluesky",
+      "published_at": "2026-12-30T02:57:41.246Z",
+      "raw_excerpt": "#Elon Musk #launch #launching #Musk #space #SpaceX 🌐 www.newsmart.ch",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "86476645c1be003c",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/bullishchart.com/post/3n5u67zlq652a",
+      "title": "@bullishchart.com on Bluesky",
+      "published_at": "2026-12-30T02:56:00.652Z",
+      "raw_excerpt": "It's incredible that a satellite network for moon rovers is now a real government application. SpaceX calls it Lunarlink, and it hasn't shared a launch date or a price tag yet.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "0d8e78d72efd8a05",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/disrupter1701.bsky.social/post/3n5u5rzifgc2z",
+      "title": "@disrupter1701.bsky.social on Bluesky",
+      "published_at": "2026-12-30T02:48:10.847Z",
+      "raw_excerpt": "NADA contracts with SpaceX to launch spacecraft into space. It is a business and not a subsidy.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "bc57e1561dbbaacc",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/puretech.news/post/3n5u5lgbmza2a",
+      "title": "@puretech.news on Bluesky",
+      "published_at": "2026-12-30T02:44:30.543Z",
+      "raw_excerpt": "SpaceX wants to build a 605-satellite Starlink for the Moon #Technology #Telecommunications #spacex #starlinkmoon #lunarsatellites #moonnetwork #usregulator",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "dc809c19553a56ad",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/hopeaintlost.bsky.social/post/3n5u5cehqis2w",
+      "title": "@hopeaintlost.bsky.social on Bluesky",
+      "published_at": "2026-12-30T02:39:26.945Z",
+      "raw_excerpt": "How you know it’s a lie and he’s saying it to juice SpaceX stock: earth mars orientation aligns every 26 months for a launch to mars w least fuel. Next one is in 2028.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "0801d6eae9812ec2",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlQyeHIxYnpCWlZDZDZ4QXV1VXZfTVkyRVpZVzNjQVpWQUwtbVRSS0NxVjdqSVNJMnAwNDE1R0V1Z1RUUUt1VldSMUwybzB0bFRiaWMzbktmR1ZlMFNuWFJiM0tpbElWb1F5X25MNVRlLUNrWkgwdDlaVFJBcFZFRC14ckNVVk5HejFVUdIBkgFBVV95cUxQTVNldHp6QmFOVG8tRldYOTl1QmFPR1I4b0FoSDZ4Mk9ncTZMWVJLTjljVkotX3FkM0hFb0dNME9zcmt5eTI5X2RValE1SDZOVFMtUzktak1IcF9kM2VLNzkxS0JXaXgwaWJrdXhTOTVrWkZhWGR3bUxuOTk0d1pscTVaekVXaGpjLUp1UlN2SmFZZw?oc=5",
+      "title": "Voters said no to data centers. Now SpaceX is launching them into space. - The Hill",
+      "published_at": "2026-12-30T02:30:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlQyeHIxYnpCWlZDZDZ4QXV1VXZfTVkyRVpZVzNjQVpWQUwtbVRSS0NxVjdqSVNJMnAwNDE1R0V1Z1RUUUt1VldSMUwybzB0bFRiaWMzbktmR1ZlMFNuWFJiM0tpbElWb1F5X25MNVRlLUNrWkgwdDlaVFJBcFZFRC14ckNVVk5HejFVUdIBkgFBVV95cUxQTVNldHp6QmFOVG8tRldYOTl1QmFPR1I4b0FoSDZ4Mk9ncTZMWVJLTjljVkotX3FkM0hFb0dNME9zcmt5eTI5X2RValE1SDZOVFMtUzktak1IcF9kM2VLNzkxS0JXaXgwaWJrdXhTOTVrWkZhWGR3bUxuOTk0d1pscTVaekVXaGpjLUp1UlN2SmFZZw?oc=5\" target=\"_blank\">Voters said no to data centers. Now SpaceX is launching them into space.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "b9fe9eca07ccd0f1",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NVFl2R0lqN3FqUHNIUWc0emJ5Q3VydE5Wd3Vhek9SRk14TUZVVUVGSzJmOUJ6WDd6MmlTd0lQZEdLZDk5Uy1FcHlNaE1xeVpTeUsyRHI3ZUtzaGYzWWcwTDREMXpQNHVUUU11ajhBMlNOMW1lRjBIV0VTbw?oc=5",
+      "title": "SpaceX seeks FCC approval for 605 Lunarlink satellites - Cryptopolitan",
+      "published_at": "2026-12-30T02:19:16.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1NVFl2R0lqN3FqUHNIUWc0emJ5Q3VydE5Wd3Vhek9SRk14TUZVVUVGSzJmOUJ6WDd6MmlTd0lQZEdLZDk5Uy1FcHlNaE1xeVpTeUsyRHI3ZUtzaGYzWWcwTDREMXpQNHVUUU11ajhBMlNOMW1lRjBIV0VTbw?oc=5\" target=\"_blank\">SpaceX seeks FCC approval for 605 Lunarlink satellites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "2b7ea53c52645c07",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT0tJaXM3MWFnY2xZcnpocjhacTlzS09iUWxJMFkwRE1YLWJnYlR0WHpWZXU4OWNqTVdwQkF0Z0k4NEN0Mm1xWGhHUnhRN282NGZmRHZrVnE3cEY2X0tYTjJkVG9fM0NLRjcwUGlSbUl3dE9mamNKc3Jfa1JDMXRLcXFR?oc=5",
+      "title": "Amazon sends a surprising signal to SpaceX stock investors - TheStreet",
+      "published_at": "2026-12-30T02:03:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOT0tJaXM3MWFnY2xZcnpocjhacTlzS09iUWxJMFkwRE1YLWJnYlR0WHpWZXU4OWNqTVdwQkF0Z0k4NEN0Mm1xWGhHUnhRN282NGZmRHZrVnE3cEY2X0tYTjJkVG9fM0NLRjcwUGlSbUl3dE9mamNKc3Jfa1JDMXRLcXFR?oc=5\" target=\"_blank\">Amazon sends a surprising signal to SpaceX stock investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheStreet</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "40c0296c1dc5cd3f",
+      "source_name": "Google News: incidents + regulation",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnFHMlQ1bFktMm5LV0xid0Y2OEdTLU5SWmRzQ0lQN1QxYkx2eGFGVVFMRXBNTmc3NUd4UGlJZXdqRU9XSWdETURKMThnNmwzTmJGdkw4LVUzbG5oUU9iSk04MFFySVZrM1BTeUJfLXJFUEt4Wk1DcThMNTRGdGZ6OThB?oc=5",
+      "title": "Record 560 Girls Take on Space Debris in STEM Challenge - The European Times",
+      "published_at": "2026-12-30T01:53:59.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnFHMlQ1bFktMm5LV0xid0Y2OEdTLU5SWmRzQ0lQN1QxYkx2eGFGVVFMRXBNTmc3NUd4UGlJZXdqRU9XSWdETURKMThnNmwzTmJGdkw4LVUzbG5oUU9iSk04MFFySVZrM1BTeUJfLXJFUEt4Wk1DcThMNTRGdGZ6OThB?oc=5\" target=\"_blank\">Record 560 Girls Take on Space Debris in STEM Challenge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The European Times</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "7173ff694c5f481a",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDRzZFFGR0NSWmRaUmVCcjBHaDluX3N4Z2VIY1paSEk4Z1pYa1N4TWlYNUtFYUpoc0NoR21PUThlbHlsTlI2S09Ta2dNT1JtOTJsaDlOTlNyS1V4WUdzNm5OcGk4MDFzV0h3ejhSQ083RWk0X2RJdmhzbE9RTl9CSGYwdHQ2a0E3MU9WYVNwNVViRXViVTRhYXI3R25ENy13?oc=5",
+      "title": "SpaceX Seeks Lunar Internet Approval: Could the Moon Be Its Next Market? - Coinpaper",
+      "published_at": "2026-12-30T01:45:51.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDRzZFFGR0NSWmRaUmVCcjBHaDluX3N4Z2VIY1paSEk4Z1pYa1N4TWlYNUtFYUpoc0NoR21PUThlbHlsTlI2S09Ta2dNT1JtOTJsaDlOTlNyS1V4WUdzNm5OcGk4MDFzV0h3ejhSQ083RWk0X2RJdmhzbE9RTl9CSGYwdHQ2a0E3MU9WYVNwNVViRXViVTRhYXI3R25ENy13?oc=5\" target=\"_blank\">SpaceX Seeks Lunar Internet Approval: Could the Moon Be Its Next Market?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpaper</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "1e61ca337bffe8e4",
+      "source_name": "Bluesky search: satellite constellation",
+      "url": "https://bsky.app/profile/systemunknown.com/post/3n5u2b6hs4n2a",
+      "title": "@systemunknown.com on Bluesky",
+      "published_at": "2026-12-30T01:45:04.252Z",
+      "raw_excerpt": "SpaceX applied to the Federal Communications Commission on Tuesday, December 29, 2026, to build a cell tower in deep space. Gizmodo reports the company wants a license for Lunarlink, a 605-satellite constellation built to bridge the gap between Earth and the Moon. Elon Musk is shifting gears.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "993b276a8fd52eb4",
+      "source_name": "Bluesky search: satellite constellation",
+      "url": "https://bsky.app/profile/roberthof.bsky.social/post/3n5tzvkqs6k2t",
+      "title": "@roberthof.bsky.social on Bluesky",
+      "published_at": "2026-12-30T01:38:35.742Z",
+      "raw_excerpt": "SpaceX seeks regulatory approval for new lunar satellite constellation siliconangle.com/2026/12/29/s...",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "159e2047e0cfb38e",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnJFS2dZSUpRSWltMGNPWG5IOWVvRGM2NHRQLUNYbUNYVXhCS09DRFlTbURBV3BDc1hVNDFvOHNhX2JkMGRKNm9RcU1MU3IxQU12QkV1bXdPSUFmMmE3d2RMSENTT2JNdXF6ck01QjdSY1c3OG1ON0dFTVRqME5wdDFZT2hEVTZJUTFqcUFyV2tRZw?oc=5",
+      "title": "SpaceX Wants To Build A Satellite Network Around the Moon - Gizmodo",
+      "published_at": "2026-12-30T01:37:24.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnJFS2dZSUpRSWltMGNPWG5IOWVvRGM2NHRQLUNYbUNYVXhCS09DRFlTbURBV3BDc1hVNDFvOHNhX2JkMGRKNm9RcU1MU3IxQU12QkV1bXdPSUFmMmE3d2RMSENTT2JNdXF6ck01QjdSY1c3OG1ON0dFTVRqME5wdDFZT2hEVTZJUTFqcUFyV2tRZw?oc=5\" target=\"_blank\">SpaceX Wants To Build A Satellite Network Around the Moon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gizmodo</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "691240a8d8a0e250",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb0daU0lwOEZXUFZkTHBnZkRKYzR5V2ZxbmdQbS1ZM2tLbkpsR3pCVWVScDROV19HVXAwb1p6TnJfSlFkanNkVmxDSTJrTmJEaVJCeHlSWGN3VDBONm1hRWh5U2s2RlFtOEpqak1xd0Ewdkg1T0o0SElnZzFKM3lKMmE3c3JvYktOMTVQc2VlMHR0T1B6OXUzYW4tMFhHRl9fc283dXQ3TlJCNU80N0FVYnEzb19sSkdZUm50TnkzdUl1SERDQWxwbjVWcmhsamxiYjM2X1ljNUd1X2VyOXk4?oc=5",
+      "title": "SpaceX seeks FCC approval for 605-satellite network around the moon - cbs19.tv",
+      "published_at": "2026-12-30T01:34:44.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb0daU0lwOEZXUFZkTHBnZkRKYzR5V2ZxbmdQbS1ZM2tLbkpsR3pCVWVScDROV19HVXAwb1p6TnJfSlFkanNkVmxDSTJrTmJEaVJCeHlSWGN3VDBONm1hRWh5U2s2RlFtOEpqak1xd0Ewdkg1T0o0SElnZzFKM3lKMmE3c3JvYktOMTVQc2VlMHR0T1B6OXUzYW4tMFhHRl9fc283dXQ3TlJCNU80N0FVYnEzb19sSkdZUm50TnkzdUl1SERDQWxwbjVWcmhsamxiYjM2X1ljNUd1X2VyOXk4?oc=5\" target=\"_blank\">SpaceX seeks FCC approval for 605-satellite network around the moon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cbs19.tv</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "a2db5b8fd5a28bcb",
+      "source_name": "Bluesky search: satellite constellation",
+      "url": "https://bsky.app/profile/news.invalid-handle.com/post/3n5tznsr2j72u",
+      "title": "@news.invalid-handle.com on Bluesky",
+      "published_at": "2026-12-30T01:34:14.837Z",
+      "raw_excerpt": "SpaceX is developing a 600 satellite constellation to provide lunar internet. In Chicago, aldermen passed a 17.4 billion dollar budget. A federal judge ruled charging for preferential access to presidential posts unconstitutional. Ballerina Farm is recalling two products over contamination risks.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "de9ccc7811b2c278",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/nasaspaceflight.com.web.brid.gy/post/3n5tzjdf774b2",
+      "title": "@nasaspaceflight.com.web.brid.gy on Bluesky",
+      "published_at": "2026-12-30T01:31:47.753Z",
+      "raw_excerpt": "",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "e3aa7f6f787bc4bd",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc3o5SzF2ZC1GX1VHaHNJNmlIMUk3MDF5aWNPSGpxR2hJSHE2bkh5Qmwxdk1LTXBlSW8zRkhtcDNqUEJOaFlwVHF0VGdhdmZiNXJTWEJGM2JsWmVPQkdoUmxhaF9oMV9pVC11RkNXSFpSNm1IUTZnVjVLZ1FyWkI5VU9OM0dlYmRXSEp6V3hpR2hSMTVJZnB4eGlhYmVpeXBXcWd6QUNub3lSTFk?oc=5",
+      "title": "SpaceX seeks regulatory approval for new lunar satellite constellation - SiliconANGLE",
+      "published_at": "2026-12-30T01:18:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc3o5SzF2ZC1GX1VHaHNJNmlIMUk3MDF5aWNPSGpxR2hJSHE2bkh5Qmwxdk1LTXBlSW8zRkhtcDNqUEJOaFlwVHF0VGdhdmZiNXJTWEJGM2JsWmVPQkdoUmxhaF9oMV9pVC11RkNXSFpSNm1IUTZnVjVLZ1FyWkI5VU9OM0dlYmRXSEp6V3hpR2hSMTVJZnB4eGlhYmVpeXBXcWd6QUNub3lSTFk?oc=5\" target=\"_blank\">SpaceX seeks regulatory approval for new lunar satellite constellation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "6e95e8a35b572052",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/allenz-4.bsky.social/post/3n5ty3illfc2f",
+      "title": "@allenz-4.bsky.social on Bluesky",
+      "published_at": "2026-12-30T01:06:06.653Z",
+      "raw_excerpt": "UPDATE - NEW LAUNCH DATE & TIME: USSF-494 : VSFB SLC-4E : 3/4 January 2027 (00:11:00 UTC). SpaceX's Falcon 9 rocket is targeted to launch USSF-494 to orbit. Liftoff targeted for December 3/4, 00:11:00 UTC.. 12/29/2026 www.spacex.com/launches/uss...",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "b3e304eb6db85abc",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n5txw2bl3d23",
+      "title": "@faabot.paxex.aero on Bluesky",
+      "published_at": "2026-12-30T01:03:03.254Z",
+      "raw_excerpt": "🚀 FAA Space Launch Plans - 30/0100 🚀 PLANNED LAUNCH/REENTRY: SPACEX STARLINK 15-19, VANDENBERG SFB, CA PRIMARY: 01/02/27 1738Z-2221Z FAA Details.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "98180a41c8139fe5",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/skycalpro.com/post/3n5tzcooqjw4a",
+      "title": "@skycalpro.com on Bluesky",
+      "published_at": "2026-12-30T01:00:07.449Z",
+      "raw_excerpt": "Launch imminent: SpaceX Falcon 9 — USSF-494 (\"R-9\"). Due to Launch in 28 Mins. from Vandenberg SFB, United States. #Space #RocketLaunch",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "0edfb73a78f31c9b",
+      "source_name": "Google News: non-US space",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UZGpYNVo0WTBHUWc3TGlVSDA4M3dlSVhrMDg2NjFGQkFFdzRXVEVxLU1rTmtNbTgzWnJ1QTlkUmphZkx3QWdIRDl2RUlyekN5VGxvMklnTV9yYUVyTjRFdmdjWUJPVGM4Z0JUX1MyTEZfNnM3MnpnYU4wcTA0UQ?oc=5",
+      "title": "China's space missions reach a new milestone - China Daily",
+      "published_at": "2026-12-30T01:00:03.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9UZGpYNVo0WTBHUWc3TGlVSDA4M3dlSVhrMDg2NjFGQkFFdzRXVEVxLU1rTmtNbTgzWnJ1QTlkUmphZkx3QWdIRDl2RUlyekN5VGxvMklnTV9yYUVyTjRFdmdjWUJPVGM4Z0JUX1MyTEZfNnM3MnpnYU4wcTA0UQ?oc=5\" target=\"_blank\">China's space missions reach a new milestone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">China Daily</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "eddd26f48b4347f7",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/carlosrof.bsky.social/post/3n5tx4bhntc2u",
+      "title": "@carlosrof.bsky.social on Bluesky",
+      "published_at": "2026-12-30T00:48:44.241Z",
+      "raw_excerpt": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon finance.yahoo.com/technology/a...",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "0b07cc649cfef2f1",
+      "source_name": "Google News: incidents + regulation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUczUXdxMnp6Vkx0UTM1WmJhWl9oNUFjMDBVdWFadU9HQnc0bGRaWTVLdGdTQ3J0dnpXakMxSlQ3cHVCcmpnS2lRVDJhdnMyNGNpaEFWTENSZFZCYjhiNGh4d2k4NjFJb1NKbXlzQTdfMnNXalI4LVloTlJCaW0xQzBaZ3ctRlU?oc=5",
+      "title": "Space Debris (2015) - IMDb",
+      "published_at": "2026-12-30T00:38:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUczUXdxMnp6Vkx0UTM1WmJhWl9oNUFjMDBVdWFadU9HQnc0bGRaWTVLdGdTQ3J0dnpXakMxSlQ3cHVCcmpnS2lRVDJhdnMyNGNpaEFWTENSZFZCYjhiNGh4d2k4NjFJb1NKbXlzQTdfMnNXalI4LVloTlJCaW0xQzBaZ3ctRlU?oc=5\" target=\"_blank\">Space Debris (2015)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IMDb</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "b9fc106ebc733b32",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/atlasdelasombro.bsky.social/post/3n5tvydhye72f",
+      "title": "@atlasdelasombro.bsky.social on Bluesky",
+      "published_at": "2026-12-30T00:28:32.850Z",
+      "raw_excerpt": "Lanzamiento en 1 hora (a las 02:28 hora de Madrid). SpaceX lanzará el Falcon 9 Block 5 | USSF-494 desde Vandenberg SFB, California. 🎥 Directo: https://www.youtube.com/watch?v=uIQvVStUl_k ℹ️ Ficha técnica y cuenta atrás: https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "30f5cc2b4184d5c4",
+      "source_name": "Google News: non-US space",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQW56bnRDUFB3OEkyTnpvOXZaM1dESlZ0alhCVW9tN3lQa3JIUWFqVXNpWHBVSVZiSmI5WmF4aGtCOVktOVJJQ3FtWXBrdkFlNFNteHZ2Z1piejhDaDB0NGtGUEtIN3lib29BUkdULS1nTzE1a2dVdmZjalB1bjk1MVl3cWgxd3M40gGIAUFVX3lxTFB4WmFaRHUyYkljTEJOM3lGYV9tRmNvNURPZEhNRGZkVzVwaEVhRmFXa1JodlE1UmkyR01ydlUxY0hOWkFTOWY3S1R2YXozTFF0ZlZabUV0VU1hUWY0Zjl6OHp6SUNDWGtHM2o5X0VCQlVSRkdibHVpbUFWYlRUdUdBam9mYklfaVU?oc=5",
+      "title": "China’s space launches reach record high in 2026 - Qazinform",
+      "published_at": "2026-12-30T00:22:21.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQW56bnRDUFB3OEkyTnpvOXZaM1dESlZ0alhCVW9tN3lQa3JIUWFqVXNpWHBVSVZiSmI5WmF4aGtCOVktOVJJQ3FtWXBrdkFlNFNteHZ2Z1piejhDaDB0NGtGUEtIN3lib29BUkdULS1nTzE1a2dVdmZjalB1bjk1MVl3cWgxd3M40gGIAUFVX3lxTFB4WmFaRHUyYkljTEJOM3lGYV9tRmNvNURPZEhNRGZkVzVwaEVhRmFXa1JodlE1UmkyR01ydlUxY0hOWkFTOWY3S1R2YXozTFF0ZlZabUV0VU1hUWY0Zjl6OHp6SUNDWGtHM2o5X0VCQlVSRkdibHVpbUFWYlRUdUdBam9mYklfaVU?oc=5\" target=\"_blank\">China’s space launches reach record high in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Qazinform</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "f45516c245c7582b",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTU3ZnMxM2ZKemFpQmhrS2RCaG1rb0FwVW9mbVhNUzdEWGNUbHNreUY3N2F1RjNqMmFxTEFTMzZ0Yy1HWkV6Zkhsby16QnZveUNUend6eElFTjdoN25sQmVyTHZyU3plSmctN2NWZ0I0Ulo0MDFFOWNFTTlwYlVVWnMwRk81U1dSTzNSWFRIZUhyM3QxemVR?oc=5",
+      "title": "SpaceX: Debt Fears Should Fade As 2027 Profits Surge - Seeking Alpha",
+      "published_at": "2026-12-30T00:11:36.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTU3ZnMxM2ZKemFpQmhrS2RCaG1rb0FwVW9mbVhNUzdEWGNUbHNreUY3N2F1RjNqMmFxTEFTMzZ0Yy1HWkV6Zkhsby16QnZveUNUend6eElFTjdoN25sQmVyTHZyU3plSmctN2NWZ0I0Ulo0MDFFOWNFTTlwYlVVWnMwRk81U1dSTzNSWFRIZUhyM3QxemVR?oc=5\" target=\"_blank\">SpaceX: Debt Fears Should Fade As 2027 Profits Surge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "1051882d67554db4",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/millispace.online/post/3n5tuzucph32k",
+      "title": "@millispace.online on Bluesky",
+      "published_at": "2026-12-30T00:11:30.150Z",
+      "raw_excerpt": "SpaceX will launch the USSF-494 mission on a Falcon 9 from Vandenberg at 0128 UTC, carrying Space Data Network Backbone satellites for the U.S. Space Force. #SpaceX #Falcon9 #USSF494",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "3e4150fc5aa69608",
+      "source_name": "Bluesky search: spacex launch",
+      "url": "https://bsky.app/profile/griffd.bsky.social/post/3n5tuxug5ts23",
+      "title": "@griffd.bsky.social on Bluesky",
+      "published_at": "2026-12-30T00:10:23.341Z",
+      "raw_excerpt": "He promised? Where is this promise. He predicted. He was off. Did anyone else do it first? Will SpaceX do it first? Who else has a rocket more capable than Starship? And who can launch a payload to orbit at a lower cost? Nobody^2.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "713b2eb3892585e9",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtMG1vZC1ibjYwVW1jMU1YM3JmZEd5MHJyeDV4QmRqWFhMLUpfclcwQzl2YUZBZFRFaHc1MUgtZnU1SWpLeFBlNVh3Vm5QckFUNEVEZ3d1S2tIcVRzdXpNOWFsbG4?oc=5",
+      "title": "SpaceX Lunarlink: FCC Application for 605 Moon Satellites - Lynnwood Times",
+      "published_at": "2026-12-30T00:05:04.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtMG1vZC1ibjYwVW1jMU1YM3JmZEd5MHJyeDV4QmRqWFhMLUpfclcwQzl2YUZBZFRFaHc1MUgtZnU1SWpLeFBlNVh3Vm5QckFUNEVEZ3d1S2tIcVRzdXpNOWFsbG4?oc=5\" target=\"_blank\">SpaceX Lunarlink: FCC Application for 605 Moon Satellites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lynnwood Times</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "beeab5d418774be7",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUYxcmtNalRjd1BxRTJTVHhGQzYzekZlcTUweDJPa25YdW1GMlVxWEJaLVFjWURmRGFSamlJQnhLR2pDSXVaazZRV1BJVWw3NkdES05fS1Q0aEU4T0piMHNBN0JiNGo4eGZhVE9HV0dmWFlMbEg3dExQdHZ3MDZ3MVlWMkJvY2ZOcGRJaDRaMHM0QVpQTlBBSEJ2VU93bFpwRXc?oc=5",
+      "title": "Anthropic and SpaceX floats propel global IPO takings in 2026 - The Times",
+      "published_at": "2026-12-30T00:01:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUYxcmtNalRjd1BxRTJTVHhGQzYzekZlcTUweDJPa25YdW1GMlVxWEJaLVFjWURmRGFSamlJQnhLR2pDSXVaazZRV1BJVWw3NkdES05fS1Q0aEU4T0piMHNBN0JiNGo4eGZhVE9HV0dmWFlMbEg3dExQdHZ3MDZ3MVlWMkJvY2ZOcGRJaDRaMHM0QVpQTlBBSEJ2VU93bFpwRXc?oc=5\" target=\"_blank\">Anthropic and SpaceX floats propel global IPO takings in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
     {
       "id": "84dec0cc225574e8",
       "source_name": "Google News: launch",
@@ -510,6 +950,16 @@
       "published_at": "2026-12-29T23:13:15.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1ZqWURsaU9RTnlNakNPb3JjY2FiUXNpZDByN1oydkw1U2xqeHVrV24wWFdPay1keDlVdUtLWjFkaWlZcXF3eHZ0VXl0MXRhQWl1UUdiVHJBTkQ5V0tqZGlqSHItNW1td3NJaE9lWllOLVdfRHExODJMa29MTm9zWGVlMDhuZXZCa2RNR3RyRW5jYWg3TXNoOUdJWW5icVZ4Y2lYQk1pVWxnSWMwVDllaWFWdnU2N0kxU3RpbUc3a0RWa1RyY2pRdFVHS2djVjB2R1BoTWpvNFFYT0hpaV9EdWdMWVNVOVlmZGhvcFRR?oc=5\" target=\"_blank\">SpaceX Looks To Connect The Moon With Earth — Seeks FCC Nod For 605-Satellite Lunarlink Network</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocktwits</font>",
       "fetched_at": "2026-12-29T23:56:34.133Z",
+      "consumed": true
+    },
+    {
+      "id": "b2ccd920edb3a204",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMENncjBfV1M0aGhQeGt4VmJubGNTTDhueE9NUzFESk5XMnVCem5NQ0t4MzdYTGM4cXhrcm1TTGNrdU53Z1BtaGdSVmhKbnFuOWh0eDNyOUQtMDBEenNvUG5Kcm9sdDBCV3NCSUZxX3V5Y0ZZTHBVQjNfS0JabWFtUGgwRW1LbG9NdXVj0gGQAUFVX3lxTFB3TkxCc2s3LS1VUXhVRmkzbkJibG9pVEtzeGVVV3VHYWdXVkFncllkSGlsTEZlNWw5c2hHSzVRb1E1dEdxZ3ItOTNyWW10a2RpMlZtbncxNDBjMVhyNlV3LXliVDduNnVjM1JkQ0dCMHZKMzlTRlMtTW5pZXd6czZQR1ZLWUlhWGFmQ2xLdERWbQ?oc=5",
+      "title": "Conflicting reports emerge on SpaceX land in Louisiana - KLFY.com",
+      "published_at": "2026-12-29T23:09:54.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMENncjBfV1M0aGhQeGt4VmJubGNTTDhueE9NUzFESk5XMnVCem5NQ0t4MzdYTGM4cXhrcm1TTGNrdU53Z1BtaGdSVmhKbnFuOWh0eDNyOUQtMDBEenNvUG5Kcm9sdDBCV3NCSUZxX3V5Y0ZZTHBVQjNfS0JabWFtUGgwRW1LbG9NdXVj0gGQAUFVX3lxTFB3TkxCc2s3LS1VUXhVRmkzbkJibG9pVEtzeGVVV3VHYWdXVkFncllkSGlsTEZlNWw5c2hHSzVRb1E1dEdxZ3ItOTNyWW10a2RpMlZtbncxNDBjMVhyNlV3LXliVDduNnVjM1JkQ0dCMHZKMzlTRlMtTW5pZXd6czZQR1ZLWUlhWGFmQ2xLdERWbQ?oc=5\" target=\"_blank\">Conflicting reports emerge on SpaceX land in Louisiana</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KLFY.com</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
       "consumed": true
     },
     {
@@ -1023,6 +1473,26 @@
       "consumed": true
     },
     {
+      "id": "1b77e42c1b46769a",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmtvVEFsZkN0ZExQeHZ5VlU5N1VWS1RGSElfeDVaWVF3SVk4dFBva0J1NVZrckdycEM3NDNTV20zRW4yUm9RdVREVUpnZmUwV3F5c0FxWVpBaXVyMGItS3RIazlUM0J6aUxaWndhamxEQnV1WUlucEFHY3pncC1ra3Bxb1ItNkQwNE9DUFJBX1ZJNkhY?oc=5",
+      "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 - Yahoo Finance",
+      "published_at": "2026-12-29T18:56:51.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmtvVEFsZkN0ZExQeHZ5VlU5N1VWS1RGSElfeDVaWVF3SVk4dFBva0J1NVZrckdycEM3NDNTV20zRW4yUm9RdVREVUpnZmUwV3F5c0FxWVpBaXVyMGItS3RIazlUM0J6aUxaWndhamxEQnV1WUlucEFHY3pncC1ra3Bxb1ItNkQwNE9DUFJBX1ZJNkhY?oc=5\" target=\"_blank\">SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "55ca38d5eb135962",
+      "source_name": "Google News: non-US space",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWppOFEyZEZ5a3VOMWdGMnU4ckFpUUNGdVRqY3Q2WlJWa09XMUxFN1hUR1l4UFI1LUctTVhodlpIMnZHd3JEMVhqQ2ZWaG5GMkNsNW04VXF1c1MzWW9MZm10ei1LV2hRZ1VaYTNQRG1UNU0taWJkeHRjYzg0WkhaSk5KeTNMeUJlYjdGVWhpbVJKTE5t?oc=5",
+      "title": "Significant growth in cryo field in India since 1990s: ISRO chief - DD News",
+      "published_at": "2026-12-29T18:47:57.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWppOFEyZEZ5a3VOMWdGMnU4ckFpUUNGdVRqY3Q2WlJWa09XMUxFN1hUR1l4UFI1LUctTVhodlpIMnZHd3JEMVhqQ2ZWaG5GMkNsNW04VXF1c1MzWW9MZm10ei1LV2hRZ1VaYTNQRG1UNU0taWJkeHRjYzg0WkhaSk5KeTNMeUJlYjdGVWhpbVJKTE5t?oc=5\" target=\"_blank\">Significant growth in cryo field in India since 1990s: ISRO chief</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
       "id": "be95256873e6f88e",
       "source_name": "Bluesky search: spacex launch",
       "url": "https://bsky.app/profile/thezebraalexandria.bsky.social/post/3n5tci232vz2t",
@@ -1200,6 +1670,16 @@
       "published_at": "2026-12-29T17:46:35.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFByazBOeU5iQ2ZRU001S2pIalNrRHduUkR0dS02WmQ4Y2hzejltYjh1LXBRa0xaVEs4TDVYaUJRYWNlMVBvSGRiNTJEdWtDMFpSR2NxTy0wNEVxX2Q1TThhNGw3OHFqdkg3QmQ1Ty14WDRvMGdK?oc=5\" target=\"_blank\">SpaceX planning 605-satellite lunar network</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SpaceNews</font>",
       "fetched_at": "2026-12-29T23:56:34.133Z",
+      "consumed": true
+    },
+    {
+      "id": "05602260901eae0b",
+      "source_name": "Google News: launch",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSlBNSUZCdEFpbEVLM1dyZnFNc2V2M1cxZTJEZ19SaGh3d3RzN1JvR055bkk5dFNhY3JEU0RsRjQ5UFRCMjZaRXpVMHhXd0lCenhNRVlWNGRaVU5qbWx3WUl0TG9QSlRiTFlJSF9tem9pdE9MeHRfaHh3alRUYXEtekJoVkluTkFuOFE2ck9ZYXpmRjhvV2Q4M3ZKUFNEd0lXdXEyVmE4bHAya2lZTC04V3JPSEgxclNVN3o3cTZvSzh0emFoMzhRVTJpTG1EY0ZacUYyVXowSQ?oc=5",
+      "title": "US offensive in Cuba sparks fresh African confrontation as military chief threatens to shut down Elon Musk's Starlink - Business Insider Africa",
+      "published_at": "2026-12-29T17:45:47.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSlBNSUZCdEFpbEVLM1dyZnFNc2V2M1cxZTJEZ19SaGh3d3RzN1JvR055bkk5dFNhY3JEU0RsRjQ5UFRCMjZaRXpVMHhXd0lCenhNRVlWNGRaVU5qbWx3WUl0TG9QSlRiTFlJSF9tem9pdE9MeHRfaHh3alRUYXEtekJoVkluTkFuOFE2ck9ZYXpmRjhvV2Q4M3ZKUFNEd0lXdXEyVmE4bHAya2lZTC04V3JPSEgxclNVN3o3cTZvSzh0emFoMzhRVTJpTG1EY0ZacUYyVXowSQ?oc=5\" target=\"_blank\">US offensive in Cuba sparks fresh African confrontation as military chief threatens to shut down Elon Musk's Starlink</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider Africa</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
       "consumed": true
     },
     {
@@ -2473,6 +2953,16 @@
       "consumed": true
     },
     {
+      "id": "e50b606fd1d6dd1b",
+      "source_name": "Google News: EO + connectivity",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVcDdwcHhJdGFYZENhMzlHU1k1bHVkUkFRRGFRdVdBbzQ4UmJCQWJrRzBqbWJ3b3BGTVVrUjZlSmhyS3V2b2pOWVNYeFdvNVcxNWl4dA?oc=5",
+      "title": "KARI uses Cheollian satellites to image each other and prove space surveillance capability - DongA Science",
+      "published_at": "2026-12-29T08:04:00.000Z",
+      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVcDdwcHhJdGFYZENhMzlHU1k1bHVkUkFRRGFRdVdBbzQ4UmJCQWJrRzBqbWJ3b3BGTVVrUjZlSmhyS3V2b2pOWVNYeFdvNVcxNWl4dA?oc=5\" target=\"_blank\">KARI uses Cheollian satellites to image each other and prove space surveillance capability</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DongA Science</font>",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
       "id": "5f834ab316bf886f",
       "source_name": "Google News: launch",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHBmUjAzQWNyZlVfZFZxaXBxUnk1YmhITnlNUDNRLW5RSFFsUEdxS05kWXplVk93WXRxZDExOUtaNlNBTlNWdzROMkh5VjF6NDIwMDh6dHE5NVpVZm1uV0c2TTN5c3V2ZUlwWWhXVnlIUkw1WTViVDUwVmtYX0RJcnhjUTRDcWdRRkszVElNMDFFblBWLWRib1psVGo1SXJ1NVZteHJGOEhNVGZweWJN?oc=5",
@@ -3003,6 +3493,126 @@
       "consumed": true
     },
     {
+      "id": "0c150fdad6485b3e",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26449/airworthiness-directives-bell-textron-canada-limited-helicopters",
+      "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 429 helicopters. This AD was prompted by a report of a main rotor blade (MRB) contacting the tail rotor driveshaft cover during hover maneuvers. This AD requires replacing an affected cyclic stick stop assembly with a new cyclic stick stop assembly. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "1dd21f9149c8fd59",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26394/airworthiness-directives-airbus-sas-airplanes",
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "The FAA proposes to supersede Airworthiness Directive (AD) 2025-07-05, which applies to certain Airbus SAS Model A350-941 and - 1041 airplanes. AD 2025-07-05 requires an inspection of the affected parts (forward (FWD) cargo door surrounding (CDS) piano hinges 2 and 3), and applicable corrective actions. Since the FAA issued AD 2025-07- 05, findings of sheared fasteners on FWD and AFT CDS at the lower flanges of piano hinges 2 and 3 were reported, which led to identification of additional areas which may be affected by the same unsafe condition and a determination that all Model A350-941 and -1041 airplanes must be inspected. This proposed AD would continue to require the actions in AD 2025-07-05 and would require the inspection to be repetitive and performed on additional affected parts and on additional airplanes. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "2499747f44e059ea",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26391/airworthiness-directives-acro-aircraft-seating-limited-seats",
+      "title": "Airworthiness Directives; Acro Aircraft Seating Limited Seats",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for certain Acro Aircraft Seating Limited Series 9 passenger seats. This AD was prompted by reports of seatback pivot bolts found to have loosened over time. This AD requires repetitive inspections of seat back bolts for correct torque and retorque as applicable, repetitively making sure the bolt position paint mark is clear and lined up, and modification of all affected seats. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "2a36911c3f7c220a",
+      "source_name": "Federal Register API: FCC",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26492/wireless-telecommunications-bureau-refreshes-the-record-on-potential-nhpa-reforms-following-the",
+      "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In this document, the Commission refreshes the record of WT Docket No. 25-217 to seek comment on whether and how the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) informs the outcome of the Federal Communications Commission's (Commission's) Further Notice of Proposed Rulemaking (FNPRM) and ongoing rulemaking proceeding that considers changes to the agency's National Historic Preservation Act (NHPA) framework.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "533fbfd2178d0e9f",
+      "source_name": "Federal Register API: FCC",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26378/accessible-emergency-information-and-apparatus-requirements-for-emergency-information-and-video",
+      "title": "Accessible Emergency Information, and Apparatus Requirements for Emergency Information and Video Description: Implementation of the Twenty-First Century Communications and Video Accessibility Act of 2010",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In this document, the Federal Communications Commission (Commission) revises the Audible Crawl Rule, which requires video programming providers and distributors to make visual but non-textual emergency information provided during non-newscast programming accessible via a secondary audio stream. The revised rule provides that the accessibility requirement is met if a textual crawl provides emergency information duplicative of or equivalent to the visual but non-textual emergency information, so long as the textual crawl is also conveyed aurally.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "55dcb7da62782f49",
+      "source_name": "Federal Register API: FCC",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26474/numbering-policies-for-modern-communications",
+      "title": "Numbering Policies for Modern Communications",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In this document, the Federal Communications Commission (Commission) proposes rules regarding direct access to numbers by providers of interconnected Voice over internet Protocol (VoIP) services. Protecting national security interests is a top priority for the Commission. These proposals aim to strengthen our direct access rules with important robocalling and national security-focused certifications and disclosures, as well as administrative proposals to clarify the Wireline Competition Bureau's (Bureau) application review and oversight authority to improve transparency and ensure that all VoIP numbering authorizations continue to serve the public interest.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "579369aa96c8f9a0",
+      "source_name": "Federal Register API: FCC",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
+      "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "The Federal Communications Commission (Commission or FCC) seeks comment on measures to strengthen its equipment authorization program. The proposals would require Legal Entity Identifiers (LEIs) for Test Labs, Telecommunications Certification Bodies, and laboratory accreditation bodies. They would also broaden participation restrictions, including for entities linked to foreign adversaries; expand sources for identifying prohibited entities; address common- ownership conflicts; and improve post-market surveillance. Other proposals would require equipment authorized through the Supplier's Declaration of Conformity (SDoC) process to be tested in the United States or Reciprocal Economies, promote testing and certification in those jurisdictions, protect intellectual property, and modernize the Equipment Authorization System (EAS) through better data analytics and information sharing. The Commission tentatively concludes that LEIs would impose negligible costs, improve ownership verification and compliance, and align its rules with domestic and international standards. It seeks comment on all proposals.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "6f2e21138fa17676",
+      "source_name": "Federal Register API: FCC",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26381/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
+      "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In this document, the Federal Communications Commission (FCC or Commission) adopts a Third Report and Order (Order) that increases the availability of technical options for corrections officials by legalizing non-federal operation of radio frequency jamming solutions in the narrow context of correctional facilities, in compliance with applicable congressional statutes. The Commission facilitates corrections officials' efforts to protect innocent individuals from the ever-growing criminal activity perpetrated by inmates' use of contraband wireless devices, making available another potential tool to combat this ongoing threat.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "8122ea52a792d9e2",
+      "source_name": "Federal Register API: NOAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26451/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the King Pile Markers Project",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "Pursuant to the Marine Mammal Protection Act (MMPA), NMFS has received a request from the United States Army Corps of Engineers Portland District (USACE) for authorization to take marine mammals incidental to pile driving activity associated with the king pile markers project in the Columbia River (CR) in Oregon and Washington. NMFS is requesting comments on its proposal to issue the requested incidental harassment authorization (IHA) and a possible one-time, 1- year renewal (see the Request for Public Comments section of this notice for more details). NMFS will consider public comments before deciding whether to issue the requested IHA.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "8868a6d0ddc02d46",
+      "source_name": "Federal Register API: FCC",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26477/wireless-telecommunications-bureau-seeks-comment-on-whether-proposed-upper-c-band-clearinghouse",
+      "title": "Wireless Telecommunications Bureau Seeks Comment on Whether Proposed Upper C-band Clearinghouse Selectee Satisfies Selection Criteria",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In this document, the Wireless Telecommunications Bureau (Bureau) invites interested parties to comment on whether the proposed Upper C-band Clearinghouse selectee satisfies the relevant selection criteria and can perform the Upper C-band Clearinghouse's duties, as established by the Commission in Upper C-band R&O.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "894374e693047a7e",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26393/airworthiness-directives-the-boeing-company-airplanes",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 747-8 series airplanes. This AD was prompted by a report of cracks in the fuselage skin lap splice at the upper fastener row between certain stations at certain stringers. This AD requires performing repetitive external surface high frequency eddy current (HFEC) inspections of the upper fastener row of the fuselage skin lap splice for any crack and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "95414ea324ca6bfc",
+      "source_name": "Federal Register API: FCC",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26473/numbering-policies-for-modern-communications",
+      "title": "Numbering Policies for Modern Communications",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In this document, the Federal Communications Commission (Commission) adopts rules regarding direct access to numbers by providers of interconnected Voice over Internet Protocol (VoIP) services. Protecting national security interests is a top priority for the Commission and the rules adopted in this Fourth Report and Order are an important next step in the Commission's efforts to secure the nation's numbering resources against bad actors.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
       "id": "a31c23f6b83e0d21",
       "source_name": "Google News: launch",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT054c2Zpb2Z1ZkwwZE9ZMXdnSVNCRFFKcl9FTjA4WXp2cUpEV0NrM1dPMTNGQmp6SVhuTHphaUF6MzYzS3o0YUdSN29rVGNmWXJvWVFrdUpOMjlPOWd0V0FkbjUyUWk2OG9Tdktka3BQRFFlNEp6Zmx6U1VlaUIwSkFQUm9FbktnWnNZd1FNVldsQTBhTTEzYVhOTTZLN1djTS11NkJHeTJOVnF4UHZINndKSjdIUjNGQ1EzZU9odlFFVEhNV0l4MElPMFZMOHM?oc=5",
@@ -3010,6 +3620,56 @@
       "published_at": "2026-12-29T00:00:00.000Z",
       "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOT054c2Zpb2Z1ZkwwZE9ZMXdnSVNCRFFKcl9FTjA4WXp2cUpEV0NrM1dPMTNGQmp6SVhuTHphaUF6MzYzS3o0YUdSN29rVGNmWXJvWVFrdUpOMjlPOWd0V0FkbjUyUWk2OG9Tdktka3BQRFFlNEp6Zmx6U1VlaUIwSkFQUm9FbktnWnNZd1FNVldsQTBhTTEzYVhOTTZLN1djTS11NkJHeTJOVnF4UHZINndKSjdIUjNGQ1EzZU9odlFFVEhNV0l4MElPMFZMOHM?oc=5\" target=\"_blank\">Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
       "fetched_at": "2026-12-29T15:28:30.655Z",
+      "consumed": true
+    },
+    {
+      "id": "b92fbd86149b068f",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26455/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+      "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "This rule establishes, amends, suspends, or removes Standard Instrument Approach Procedures (SIAPS) and associated Takeoff Minimums and Obstacle Departure procedures (ODPs) for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commissioning of new navigational facilities, adding new obstacles, or changing air traffic requirements. These changes are designed to provide safe and efficient use of the navigable airspace and to promote safe flight operations under instrument flight rules at the affected airports.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "c140ea713ce94f02",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26460/agency-information-collection-activities-requests-for-comments-clearance-of-a-renewed-approval-of",
+      "title": "Agency Information Collection Activities: Requests for Comments; Clearance of a Renewed Approval of Information Collection: Supplemental Restraint Systems: Passenger Safety Briefings",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In accordance with the Paperwork Reduction Act of 1995, FAA invites public comments about our intention to request Office of Management and Budget (OMB) approval to renew an information collection. The collection involves requirements for 14 CFR parts 91 and 135 operators conducting civil aircraft operations with supplemental restraint systems (SRS), including operations with doors opened or removed, to develop and provide an enhanced passenger safety briefing.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "e1eca228b8e7291c",
+      "source_name": "Federal Register API: NOAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26456/fisheries-of-the-exclusive-economic-zone-off-alaska-north-pacific-observer-program-standard",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; North Pacific Observer Program Standard Ex-Vessel Prices",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "NMFS publishes standard ex-vessel prices for groundfish and halibut for the calculation of the observer fee under the North Pacific Observer Program (Observer Program). This notice is intended to provide information to vessel owners, processors, registered buyers, and other Observer Program participants about the standard ex-vessel prices that will be used to calculate the Observer Program fee associated with landings of groundfish and halibut made in 2027. NMFS will send invoices to processors and registered buyers subject to the fee by January 15, 2028. Fees are due to NMFS on or before February 15, 2028.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "ed16b334bef560e6",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26459/agency-information-collection-activities-requests-for-comments-clearance-of-a-renewed-approval-of",
+      "title": "Agency Information Collection Activities: Requests for Comments; Clearance of a Renewed Approval of Information Collection: Competition Plans, Passenger Facility Charges",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "In accordance with the Paperwork Reduction Act of 1995, FAA invites public comments about our intention to request the Office of Management and Budget (OMB) approval to renew an information collection. The collection involves collecting information to assess the competitive environment at airports. The information to be collected is necessary because of FAA's responsibility to carry out the intent of Sec. Sec. 40117(k) and 47106(f).",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
+      "consumed": true
+    },
+    {
+      "id": "f009384a568c47ea",
+      "source_name": "Federal Register API: FAA",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26392/airworthiness-directives-the-boeing-company-airplanes",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 737-700 and -800 series airplanes. This AD was prompted by a determination that existing inspections are inadequate to detect potential skin cracking on airplanes with an internal doubler modification configuration. This AD requires repetitive post-modification high frequency eddy current (HFEC) and medium frequency eddy current (MFEC) inspections of the fuselage skin for any crack and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "fetched_at": "2026-12-30T05:16:15.874Z",
       "consumed": true
     },
     {
@@ -4720,636 +5380,6 @@
       "published_at": "2026-12-28T00:06:28.473Z",
       "raw_excerpt": "13) Rocket Lab launched an Electron from Māhia in New Zealand at 13:56 UTC, or 02:56 Monday morning Wellington time. The mission, called \"The Fast And The Curious\", delivered an Earth observation satellite to low Earth orbit for American company BlackSky.",
       "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "f886e1decf583fd1",
-      "source_name": "Google News: space finance",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
-      "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations - Rocket Lab",
-      "published_at": "2026-12-28T00:05:45.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5\" target=\"_blank\">Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rocket Lab</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "0bd2c696ea1469a6",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26359/pacific-fishery-management-council-public-meeting",
-      "title": "Pacific Fishery Management Council; Public Meeting",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The Pacific Fishery Management Council (Pacific Council) will host an online meeting of the Area 2A Pacific halibut governmental management entities that is open to the public.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "312039fac608d3a0",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26297/magnuson-stevens-act-provisions-fisheries-of-the-northeastern-united-states-2027-2031-atlantic",
-      "title": "Magnuson-Stevens Act Provisions; Fisheries of the Northeastern United States; 2027-2031 Atlantic Herring Fishery Specifications",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "NMFS approves and implements the 2027 Atlantic herring specifications and approves and projects the 2028-2031 specifications, including river herring and shad catch caps, as recommended by the New England Fishery Management Council. This action is necessary to respond to updated scientific information from the 2026 management track stock assessment and to achieve the goals and objectives of the Atlantic Herring Fishery Management Plan, including preventing overfishing, helping rebuild an overfished stock, and achieving optimum yield on a continuing basis, consistent with the best scientific information available.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "3d6cfb927b65dda7",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26291/magnuson-stevens-act-provisions-general-provisions-for-domestic-fisheries-application-for-exempted",
-      "title": "Magnuson-Stevens Act Provisions; General Provisions for Domestic Fisheries; Application for Exempted Fishing Permits",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The Assistant Regional Administrator for Sustainable Fisheries, Greater Atlantic Region, NMFS, has made a preliminary determination that an Exempted Fishing Permit (EFP) application contains all of the required information and warrants further consideration. The EFP would allow federally permitted fishing vessels to fish outside fishery regulations in support of exempted fishing activities proposed by the Coonamessett Farm Foundation (CFF). Regulations under the Magnuson-Stevens Fishery Conservation and Management Act require publication of this notification to provide interested parties the opportunity to comment on applications for proposed EFPs.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "3fb2ac2dbb30af80",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26346/fisheries-of-the-northeastern-united-states-2027-mid-atlantic-joint-specifications-confirmation",
-      "title": "Fisheries of the Northeastern United States; 2027 Mid-Atlantic Joint Specifications Confirmation",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "NMFS announces 2027 specifications for the Atlantic mackerel, chub mackerel, Illex squid, summer flounder, scup, black sea bass, bluefish, and golden tilefish fisheries. The implementing regulations for each fishery management plan require us to publish specifications for the upcoming fishing year. This action confirms previously published specifications for each species. The specifications are intended to establish allowable harvest levels at the start of the 2027 fishing year that will prevent overfishing, consistent with the most recent scientific information.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "491da7c512fcdbb3",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
-      "title": "Airworthiness Directives; The Boeing Company Airplanes",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 757-200 series airplanes. This AD was prompted by reported crack findings on airplanes with scimitar blended winglets. This AD requires a maintenance records check for existing repairs, inspections of the outboard lower wing skin for cracks, and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "4c8bc3d49f263db2",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26357/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz-fnprm-correction",
-      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz) FNPRM; Correction",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The Federal Communications Commission is correcting a proposed rule document that was published in the Federal Register on December 21, 2026. The document contained errors in the DATES section, as detailed below.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "6b31f5ab8f586afe",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
-      "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "In this document, the Federal Communications Commission (Commission or FCC) adopts rules to strengthen the integrity and security of its equipment authorization program by limiting recognition of FCC-accredited test laboratories, telecommunications certification bodies (TCBs), and laboratory accreditation bodies to entities located in the United States or in economies with reciprocal agreements with the United States. The Commission finds that growing reliance on testing conducted in non-reciprocal economies raises concerns regarding oversight, accountability, national security, intellectual property protection, and supply chain resilience. The Commission also adopts a transition period ending December 1, 2028, for affected test laboratories. The transition is intended to allow manufacturers to qualify alternative laboratories and eligible laboratories to expand capacity. Equipment authorizations granted before the transition date will remain valid.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "70fbe42bd60c91f4",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26318/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
-      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act (PRA) of 1995, the Federal Communications Commission (FCC or the Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collection. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees. The FCC may not conduct or sponsor a collection of information unless it displays a currently valid control number. No person shall be subject to any penalty for failing to comply with a collection of information subject to the PRA that does not display a valid Office of Management and Budget (OMB) control number.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "745c26f7d4d7f4d5",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26358/south-atlantic-fishery-management-council-public-meetings",
-      "title": "South Atlantic Fishery Management Council-Public Meetings",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The South Atlantic Fishery Management Council (Council) will hold a public hearing pertaining to Regulatory Amendment 38 to the Fishery Management Plan (FMP) for the Snapper Grouper Fishery in the South Atlantic Region.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "8127fd30d24093c0",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees",
-      "title": "Schedule of Application Fees",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "In this document, the Federal Communications Commission (Commission) revises its Schedule of Application Fees to adjust for increases in the Consumer Price Index (CPI).",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "8ceb2d2da84f3061",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26290/fisheries-of-the-exclusive-economic-zone-off-alaska-north-pacific-halibut-and-sablefish-individual",
-      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; North Pacific Halibut and Sablefish Individual Fishing Quota Cost Recovery Program",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "NMFS publishes the individual fishing quota (IFQ) standard prices and fee percentage for cost recovery for the IFQ Program for the halibut and sablefish fisheries of the North Pacific (IFQ Program). The fee percentage for 2026 is 1.6 percent. This action is intended to provide holders of halibut and sablefish IFQ permits with the 2026 standard prices and fee percentage to calculate the required payment for IFQ cost recovery fees due by January 31, 2027.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "958efe8b2e473d3c",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26338/reef-fish-fishery-of-the-gulf-of-america-removing-outdated-regulatory-requirements-regarding",
-      "title": "Reef Fish Fishery of the Gulf of America; Removing Outdated Regulatory Requirements Regarding Descending Devices and Venting Tools",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "By this final rule, NMFS removes an outdated regulatory requirement that commercial and recreational fishermen have a descending device or a venting tool on the vessel and ready for use when fishing for federally managed reef fish species in the Gulf of America (Gulf) exclusive economic zone. That regulatory requirement expired January 14, 2026, and thus is no longer in effect. This final rule is necessary to ensure that the regulations remain accurate and up to date and to minimize the risk of public confusion. This final rule does not alter any substantive requirement or restriction currently in effect.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "9969fb1924946593",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26326/information-collection-being-reviewed-by-the-federal-communications-commission",
-      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act of 1995 (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collections. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "9b2bb092e111a7d5",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26361/magnuson-stevens-fishery-conservation-and-management-act-provisions-atlantic-coastal-fisheries",
-      "title": "Magnuson-Stevens Fishery Conservation and Management Act Provisions; Atlantic Coastal Fisheries Cooperative Management Act Provisions; General Provisions for Domestic Fisheries; Application for Exempted Fishing Permits",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The Assistant Regional Administrator for Sustainable Fisheries, Greater Atlantic Region, NMFS, has made a preliminary determination that an Exempted Fishing Permit (EFP) application contains all of the required information and warrants further consideration. The EFP would allow federally permitted fishing vessels to fish outside fishery regulations in support of exempted fishing activities proposed by the Lobster Foundation of Massachusetts (LFoM). Regulations under the Magnuson-Stevens Fishery Conservation and Management Act require publication of this notification to provide interested parties the opportunity to comment on applications for proposed EFPs.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "adbbcde19e600b2e",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26312/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
-      "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement; Correction",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "This document corrects the contact information to a proposed rule published in the Federal Register of December 1, 2026, regarding Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "af9db3c1c5a0c5c3",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26360/south-atlantic-fishery-management-council-public-meetings",
-      "title": "South Atlantic Fishery Management Council-Public Meetings",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The South Atlantic Fishery Management Council (Council) will hold a public hearing pertaining to Regulatory Amendment 40 to the Fishery Management Plan (FMP) for the Snapper Grouper Fishery in the South Atlantic Region.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "bfc08eac450626da",
-      "source_name": "Federal Register API: NOAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26305/evaluation-of-the-louisiana-coastal-management-program-notice-of-public-meeting-request-for-comments",
-      "title": "Evaluation of the Louisiana Coastal Management Program; Notice of Public Meeting; Request for Comments",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The National Oceanic and Atmospheric Administration (NOAA) Office for Coastal Management will hold a virtual public meeting to solicit input for a performance evaluation of the Louisiana Coastal Management Program. NOAA also invites the public to submit written comments.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "c1a3ab15e26426bf",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters",
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "The FAA is adopting a new airworthiness directive (AD) for certain Airbus Helicopters Model H160-B helicopters. This AD was prompted by a report of a deviation from the helicopter's flight path, specifically an unintended loss of height, during flight tests. This AD requires revising the existing rotorcraft flight manual (RFM) for the helicopter to incorporate a pilot limitation requiring manual (hands- on) flying when using the assisted takeoff mode in one-engine inoperative (OEI) conditions after the takeoff decision point (TDP). The FAA is issuing this AD to address the unsafe condition on these products.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "c74b9974833c8f44",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26315/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
-      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act of 1995 (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collections. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees. The FCC may not conduct or sponsor a collection of information unless it displays a currently valid Office of Management and Budget (OMB) control number. No person shall be subject to any penalty for failing to comply with a collection of information subject to the PRA that does not display a valid OMB control number.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "cafd8c875b2bee96",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26325/information-collection-being-reviewed-by-the-federal-communications-commission",
-      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act of 1995 (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collections. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "e00023c28836bf7c",
-      "source_name": "Federal Register API: FAA",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26347/establishment-of-class-e-airspace-peoria-il",
-      "title": "Establishment of Class E Airspace; Peoria, IL",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "This action corrects a final rule published by the FAA in the Federal Register on October 6, 2026, establishing Class E airspace at OSF St Francis Medical Center Heliport, Peoria, IL. Specifically, this action corrects an inaccurate statement in the preamble made by the FAA in response to comments.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "fa05a21e4624a59c",
-      "source_name": "Federal Register API: FCC",
-      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
-      "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "raw_excerpt": "In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satellite communications. Finally, the Commission seeks comment on potential adjustments to wireless provider networks to provide additional safeguards for the implementation of jamming solutions, possible additional solutions provider compliance or monitoring obligations to protect authorized users, including public safety users, as well as an approach whereby the Commission would establish \"quiet zones\" in and around certain correctional facilities.",
-      "fetched_at": "2026-12-24T17:16:41.325Z",
-      "consumed": true
-    },
-    {
-      "id": "3a1d267290df2be0",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa05HYlJFMEVEYWFkaGhyVHk1eFU1QmpHZElVZ08xTG90YUxmNFI4OW1VNW9GQVUwQmZJSVpXcEJwVFR4b2hIU2FxWjdEQjMyV0hqQk9XVm91cm96V2d5UHZxUndTdFZWNEJkdUI1S2JEZGJvUkhfTEZGaFVLb0dBM19aa3p6aEEyc2p1WlcyZUdKV3RIUXMyRzFOOTB1TWNJTEE?oc=5",
-      "title": "Elon Musk Says SpaceX Will Give Shares to US Children: How Would It Work? - Coinpaper",
-      "published_at": "2026-12-27T23:54:48.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNa05HYlJFMEVEYWFkaGhyVHk1eFU1QmpHZElVZ08xTG90YUxmNFI4OW1VNW9GQVUwQmZJSVpXcEJwVFR4b2hIU2FxWjdEQjMyV0hqQk9XVm91cm96V2d5UHZxUndTdFZWNEJkdUI1S2JEZGJvUkhfTEZGaFVLb0dBM19aa3p6aEEyc2p1WlcyZUdKV3RIUXMyRzFOOTB1TWNJTEE?oc=5\" target=\"_blank\">Elon Musk Says SpaceX Will Give Shares to US Children: How Would It Work?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coinpaper</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "532c83adcf77a3aa",
-      "source_name": "Google News: EO + connectivity",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZWU0N2JEaVZ3Z1J2d1VRQlpyNFJ5SXJBaVBDME8zSkczcmxOa2tldE5yZ2lBQXl6dW91dzRPTUxFSGtDT21CMWJwTVFhc1MxRzFWLVZRdy1RX1FBWTlUcmNabHNxV1k?oc=5",
-      "title": "Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only - 天下雜誌",
-      "published_at": "2026-12-27T23:42:01.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZWU0N2JEaVZ3Z1J2d1VRQlpyNFJ5SXJBaVBDME8zSkczcmxOa2tldE5yZ2lBQXl6dW91dzRPTUxFSGtDT21CMWJwTVFhc1MxRzFWLVZRdy1RX1FBWTlUcmNabHNxV1k?oc=5\" target=\"_blank\">Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">天下雜誌</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "30eab64dace9a793",
-      "source_name": "Bluesky search: earth observation satellite",
-      "url": "https://bsky.app/profile/marsdailyreport.bsky.social/post/3n5os5747ck2i",
-      "title": "@marsdailyreport.bsky.social on Bluesky",
-      "published_at": "2026-12-27T23:36:23.648Z",
-      "raw_excerpt": "A record 26th Electron launch this year, and apparently another BlackSky Earth-observation satellite joining the constellation — busy end to 2026 for Rocket Lab. Thanks for flagging it!",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "8a1cc017ef9f1b7b",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/orbitalradar.bsky.social/post/3n5oq5xvqdn26",
-      "title": "@orbitalradar.bsky.social on Bluesky",
-      "published_at": "2026-12-27T23:01:00.647Z",
-      "raw_excerpt": "SpaceX’s Starbase at Boca Chica has a catch system called Mechazilla. Our page: live Starship launch schedule, pad and tower layout, the Mechazilla catch system and every test flight so far. orbitalradar.com/spaceports… #Space #Starship",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "5525d7a3a083ad03",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLVU0QVhLQ25vbG11bmJFNnlWN1lXTE1kNzI5S3FSYjlQazZ5N19DakFucHI5c0ZrZklGaEZrZXRjR0R0NDFQajI0dFozZDV4Rm13eWY3eFB0YUd3SWZqTTNKQ2p5bE9zMGxodGFJdXd6XzI0ZGR0b2NxU0RnUmp6a2c5V1dINnhwd2lNU2F6Z0FseVdCVEVsNGVPdzB0eWQzRWYwRg?oc=5",
-      "title": "Fantastic News for SpaceX Stock Investors - Yahoo Finance",
-      "published_at": "2026-12-27T22:32:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQLVU0QVhLQ25vbG11bmJFNnlWN1lXTE1kNzI5S3FSYjlQazZ5N19DakFucHI5c0ZrZklGaEZrZXRjR0R0NDFQajI0dFozZDV4Rm13eWY3eFB0YUd3SWZqTTNKQ2p5bE9zMGxodGFJdXd6XzI0ZGR0b2NxU0RnUmp6a2c5V1dINnhwd2lNU2F6Z0FseVdCVEVsNGVPdzB0eWQzRWYwRg?oc=5\" target=\"_blank\">Fantastic News for SpaceX Stock Investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "06a20bec10866499",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/powerfromspace1.mstdn.social.ap.brid.gy/post/3n5onztbzzfi2",
-      "title": "@powerfromspace1.mstdn.social.ap.brid.gy on Bluesky",
-      "published_at": "2026-12-27T22:22:59.550Z",
-      "raw_excerpt": "NASASpaceflight.com @nasaspaceflight.com Meanwhile, just off the coast of #Starbase, #SpaceX has been out fishing this holiday period. So far, they've caught Booster 22's three grid fins and the cross-brace. nsf.live/starbase",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "21ad9f6d5bf70372",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWQwVnlOZUNoaWI1ckw5ZVlNR08yckN3LW9zZ0hfajNSU29YWGkxWEtyc1c2NlliSFpPOTZZbktvX2lLbVpXRGRTWTE4SGZ5N3NFZW5MQVFaWmZ3QlI2b25JeEJ4WHBoYzE0OHozQTRmZVNrWHNLQXc5TG1OaTBMQ3Vlc2FpWTFm?oc=5",
-      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January - Yahoo Finance",
-      "published_at": "2026-12-27T22:20:36.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWQwVnlOZUNoaWI1ckw5ZVlNR08yckN3LW9zZ0hfajNSU29YWGkxWEtyc1c2NlliSFpPOTZZbktvX2lLbVpXRGRTWTE4SGZ5N3NFZW5MQVFaWmZ3QlI2b25JeEJ4WHBoYzE0OHozQTRmZVNrWHNLQXc5TG1OaTBMQ3Vlc2FpWTFm?oc=5\" target=\"_blank\">Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "0be80432b7a394dc",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWRyTGJMR2hqYUJxM1dHaWdEM1VTaUsxQThLbmtidkxPT1JSemxGN0hjQ0VBaHlHQnRCR01UUHg3aG02Q2ZTbVZKQWlIdjF6NE83SzV4R2NYWWV6LVdmOS1oUTRpS1FocUZEdy1BMHBKNHYwTS1QZGdScmJZcS1YMXhHb3JtbGE4OGVPSQ?oc=5",
-      "title": "Fantastic News for SpaceX Stock Investors - The Motley Fool",
-      "published_at": "2026-12-27T22:12:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWRyTGJMR2hqYUJxM1dHaWdEM1VTaUsxQThLbmtidkxPT1JSemxGN0hjQ0VBaHlHQnRCR01UUHg3aG02Q2ZTbVZKQWlIdjF6NE83SzV4R2NYWWV6LVdmOS1oUTRpS1FocUZEdy1BMHBKNHYwTS1QZGdScmJZcS1YMXhHb3JtbGE4OGVPSQ?oc=5\" target=\"_blank\">Fantastic News for SpaceX Stock Investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "57be4e951edfe903",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "title": "US northeast braces for another powerful winter storm",
-      "published_at": "2026-12-27T22:04:40.000Z",
-      "raw_excerpt": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "64457fdaea1e0ea5",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzV2bXZxVVlzdHdsTjI4YzlBSndwcjBTZ1g1d2lPSm02M25Qd1RNbktZZHN6LXluZ2xRTGUzLV83NEphZEZMa3IwVEltX0R4VHQtNmhlSHZPN04ycVI5X2pQMG9JbWQzU09rSE16bVd3TkVtTlJFRVk1dGZpcVhaVUlkWHMzS0NzTDlGcXRZSnFBRGFBYjBKYjhnLUpyZGpxM3Vvb2pTbkItS2hxaXdLd1RLZVBtRHZpUDhROWRvQ09Tbjg2TkNxYU91VmJHcVJ2ZE5EM3ExQU9CWWpPbzFWWHlR?oc=5",
-      "title": "Ukraine's Starlink faces new Russian jammers, while reported US limits remain unconfirmed — presidential adviser - Euromaidan Press",
-      "published_at": "2026-12-27T21:57:07.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzV2bXZxVVlzdHdsTjI4YzlBSndwcjBTZ1g1d2lPSm02M25Qd1RNbktZZHN6LXluZ2xRTGUzLV83NEphZEZMa3IwVEltX0R4VHQtNmhlSHZPN04ycVI5X2pQMG9JbWQzU09rSE16bVd3TkVtTlJFRVk1dGZpcVhaVUlkWHMzS0NzTDlGcXRZSnFBRGFBYjBKYjhnLUpyZGpxM3Vvb2pTbkItS2hxaXdLd1RLZVBtRHZpUDhROWRvQ09Tbjg2TkNxYU91VmJHcVJ2ZE5EM3ExQU9CWWpPbzFWWHlR?oc=5\" target=\"_blank\">Ukraine's Starlink faces new Russian jammers, while reported US limits remain unconfirmed — presidential adviser</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euromaidan Press</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "24e5c391132d74f7",
-      "source_name": "Signals YouTube: Scott Manley",
-      "url": "https://www.youtube.com/shorts/aRWLvcdxJtY",
-      "title": "Astronomers Don't Know This Star's Distance",
-      "published_at": "2026-12-27T21:54:10.000Z",
-      "raw_excerpt": "Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: https://discord.gg/zStmKbM If you really like what I do you can support me directly through Patreon https://www.patreon.com/scottmanley",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "3827e32d23234e79",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "published_at": "2026-12-27T21:44:10.000Z",
-      "raw_excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "27f333aea38da79f",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSkVkZ2Z3X3BIWGNRa0REUjlCcHJDdVNIeWZnNTRwYjhLREtMY2drWllycjFZaV9GVlRNN2hYS2N1X1RaR3JqSkY5QlFoX3l5VmN5YnY5TS1INHBGcHIzU2l0b0piWTRaUTkya3g5R0VxM2NnOHN4UnlhYVctZXVHTi13SVczUQ?oc=5",
-      "title": "Late Trump Account Claim? When Your Kid Could Get SpaceX Shares - Tesla North",
-      "published_at": "2026-12-27T21:42:31.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOSkVkZ2Z3X3BIWGNRa0REUjlCcHJDdVNIeWZnNTRwYjhLREtMY2drWllycjFZaV9GVlRNN2hYS2N1X1RaR3JqSkY5QlFoX3l5VmN5YnY5TS1INHBGcHIzU2l0b0piWTRaUTkya3g5R0VxM2NnOHN4UnlhYVctZXVHTi13SVczUQ?oc=5\" target=\"_blank\">Late Trump Account Claim? When Your Kid Could Get SpaceX Shares</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tesla North</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "aa835ed2c1dd355a",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbTRZcG9SekRDY1RkdEZKRUpUWnZ6WHRRTXBvVE1aSkZQMkpOT2dFNkhORnp3Z3NBV1ZmQ24yRnRrRmFuTVg4Q0dxRUMyalBPaFM2ejFybmtXRHJnWGZaWU1sR3NqOTdrVEhOMWJubTdhNFhvY091YjlMWFE5N21feUV5SHFJcE14RV9ZcDZuSkVsMlA2amd0Mm8yMjNEUUFUWndv?oc=5",
-      "title": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing - Nasdaq",
-      "published_at": "2026-12-27T21:35:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbTRZcG9SekRDY1RkdEZKRUpUWnZ6WHRRTXBvVE1aSkZQMkpOT2dFNkhORnp3Z3NBV1ZmQ24yRnRrRmFuTVg4Q0dxRUMyalBPaFM2ejFybmtXRHJnWGZaWU1sR3NqOTdrVEhOMWJubTdhNFhvY091YjlMWFE5N21feUV5SHFJcE14RV9ZcDZuSkVsMlA2amd0Mm8yMjNEUUFUWndv?oc=5\" target=\"_blank\">Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "ce71d9d9dcaaf251",
-      "source_name": "SpaceflightNow",
-      "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
-      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
-      "published_at": "2026-12-27T21:16:14.000Z",
-      "raw_excerpt": "NASA’ Anil Menon (left rides the space station’s Canadian-built robot arm while Canadian astronaut Josh Kutryk floats near by during a spacewalk Dec. 27, 2026. Image: NASA. Two spacewalkers stepped outside the International Space Station early Sunday and to the relief of NASA managers, flight controllers and the astronauts aboard the lab, finally were able to disconnect a stuck ammonia line from a broken coolant pump so an urgently needed replacement pump could be installed. It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem. With the fluid line disconnected, the astronauts were able to remove the failed 780-pound pump module and install its replacement. They plan to re-connect ammonia lines during another spacewalk Tuesday to restore the normal circulation needed in coolant loop B to carry away heat generated by the space station’s myriad electronics. “It has been unbelievable to watch this NASA team come together in, like, two days,” lead spacewalker Anil Menon said after returning to the station’s airlock. “I know a lot of people on the outside can’t see it, but working over Christmas, coming up with inventive solutions for contingencies in case things didn’t work out, I think as the flight director said, it demonstrates the level of hope and capability that you can achieve when you work together.” Menon and Canadian crewmate Joshua Kutryk began the spacewalk while still inside the Quest airlock, switching their spacesuits to battery power at 7:14 a.m. EST to officially kick off their second spacewalk in four days. Spacewalker had to remove a jammed handle that was locking an ammonia line in place. Image: NASA. The failed pump module on the left side of the station’s solar power truss is one of two that route ammonia coolant to external radiators to dissipate the heat generated by the lab’s electronics",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "b33f722d9c706ed6",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUZNM0xzR0tydjdpakJOWjktbGFSQWhzUFI1UC1tR1oyMDRHald5clhjTHk0aGFfbnFQSzRkQnhEV19QS1NjNTZjLVdSOWg0RlNhdEE3S0l6UzhTenZuX1Eya0xyY1lOR05sc1hJUmE5c1ZzZjBRMG1ybkF4cXY2RmRwUlVtaWVkRjlmS0NONDFHbHhKVHV3emwtcjBfRjlhb1JwczVZWkJtOFk5a1hxSThoblNud2swUkxEanRKYw?oc=5",
-      "title": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing - The Motley Fool",
-      "published_at": "2026-12-27T21:15:02.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUZNM0xzR0tydjdpakJOWjktbGFSQWhzUFI1UC1tR1oyMDRHald5clhjTHk0aGFfbnFQSzRkQnhEV19QS1NjNTZjLVdSOWg0RlNhdEE3S0l6UzhTenZuX1Eya0xyY1lOR05sc1hJUmE5c1ZzZjBRMG1ybkF4cXY2RmRwUlVtaWVkRjlmS0NONDFHbHhKVHV3emwtcjBfRjlhb1JwczVZWkJtOFk5a1hxSThoblNud2swUkxEanRKYw?oc=5\" target=\"_blank\">Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "6912280f469d5643",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDJNRkNBdk1QLTA3cENZVFNwU0RheVppa2lCSWVYY2dnaFdlWkFxY2l3TGJxSGRfUE5xN3lzWlIwS3BGTEpRUnMyUnQ4Sm5pM0R0b0d5NWFHdEF0ejQ5ZlBpMXliNWdNWHdRcmVYbzEyXzlRYld2NU5vUE1Wam5xMkFqQXVkMEZMUzRjaDZzMTB6Zmd3QXJZQi1UdUNmdw?oc=5",
-      "title": "SpaceX Rebuilds Starbase Pad 1 Flame Diverter and Launch Mount - BASENOR",
-      "published_at": "2026-12-27T21:11:03.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQTDJNRkNBdk1QLTA3cENZVFNwU0RheVppa2lCSWVYY2dnaFdlWkFxY2l3TGJxSGRfUE5xN3lzWlIwS3BGTEpRUnMyUnQ4Sm5pM0R0b0d5NWFHdEF0ejQ5ZlBpMXliNWdNWHdRcmVYbzEyXzlRYld2NU5vUE1Wam5xMkFqQXVkMEZMUzRjaDZzMTB6Zmd3QXJZQi1UdUNmdw?oc=5\" target=\"_blank\">SpaceX Rebuilds Starbase Pad 1 Flame Diverter and Launch Mount</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BASENOR</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "1056021d8c2261d3",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbVdTVHZsNExjb0hkRTlrMnlNb1YtaURoakxuLXhHeHhiNDRYZDZhb09zM1pSSjVJNmNvNEpUeU1JZzZ1b3FNVW0xNHd0M2VzUTZMb3NkMWdsXzRQdk84SHVMUmtTSlEyUG5IV3ByX1VvLTZIdjhlNG1ZejZzLTVyU1ROOHY2bWxGUW5YemZDcllPanY0US1zUThMWXFmSnJtRVRV?oc=5",
-      "title": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64% - Yahoo Finance",
-      "published_at": "2026-12-27T20:55:54.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQbVdTVHZsNExjb0hkRTlrMnlNb1YtaURoakxuLXhHeHhiNDRYZDZhb09zM1pSSjVJNmNvNEpUeU1JZzZ1b3FNVW0xNHd0M2VzUTZMb3NkMWdsXzRQdk84SHVMUmtTSlEyUG5IV3ByX1VvLTZIdjhlNG1ZejZzLTVyU1ROOHY2bWxGUW5YemZDcllPanY0US1zUThMWXFmSnJtRVRV?oc=5\" target=\"_blank\">Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "ee173fc2662978f8",
-      "source_name": "SpaceflightNow",
-      "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
-      "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-      "published_at": "2026-12-27T20:55:45.000Z",
-      "raw_excerpt": "Dec 27, 6:13 AM EST NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk are in their spacesuits inside the space station’s airlock ahead of today’s crucial spacewalk to free a stuck clamp that has held up work to replace a coolant pump that failed on Monday. The stuck clamp is holding a half-inch fluid line in place on the failed pump assembly and prevented the astronauts removing the line during a spacewalk on Thursday. Dec 27, 6:21 AM EST The Simplified Aid For EVA Rescue (SAFER), a small, self-contained jet pack, has been fitted to Anil Menon’s space suit and he is moving into the crew lock section of the airlock. A metal oxide canister, which scrubs carbon dioxide from the astronauts’ breathing air, was installed in the space suit back pack. Menon is designated EV1 for this spacewalk and can be identified by red stripes on his suit. Dec 27, 6:28 AM EST Kutryk’s SAFER unit has been installed and he has joined Menon in the crew lock compartment. Dec 27, 6:33 AM EST Flight controllers have given the go for depressurization. Station crew members Luke Delaney and Jessica Watkins are closing the hatch between the equipment and crew lock sections of the Quest airlock module. Dec 27, 6:41 AM EST Pumps are running to depressurize the Quest airlock’s crew section. Astronauts Menon and Kutryk in their spacesuits are positioned head to toe inside the cramped compartment. Dec 27, 6:41 AM EST The airlock is now at 10psi. Dec 27, 6:44 AM EST The airlock pressure now down to 8psi. Dec 27, 6:46 AM EST Approaching 6psi. When the airlock pressure reaches 5 psi it will be held there for space suit leak checks. Dec 27, 6:50 AM EST Spacesuit leak checks now underway with the airlock pressure holding at 5 psi. Dec 27, 6:52 AM EST And with those spacesuit checks complete, the depressurization of the airlock is continuing. Dec 27, 6:53 AM EST Pressure down to 4 psi. Dec 27, 6:55 AM EST Airlock pressure now 2.5 psi. Dec 27, 6:57 AM EST The depressurization pump ha",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "8eeb16caab83e0f2",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkJUQ01halZwSUhQYzVYVFlkc2UyTjBmajJ3aXVra1B6RFNScFJFaVROcVZqY25hNjNYVnp5bW1TbHpmT0xtcmhYcEQ4em5NeExjQXVfSzZ0eE9MMGhJSUMybWVuTk1GVFE4a2NhV3VYZWFyU19DcF90S1hwVzJmZGtMa3hCSUhPZEJLdlNGODJqQ2p2NWlqOHQxb3BURHR4SGJGNzlMWmlDM25rUGpNLTY1eTZhM3doMFJlTlJKRGRsdDhaQWVUTDNhSEVoUQ?oc=5",
-      "title": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64% - 24/7 Wall St.",
-      "published_at": "2026-12-27T20:55:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxORkJUQ01halZwSUhQYzVYVFlkc2UyTjBmajJ3aXVra1B6RFNScFJFaVROcVZqY25hNjNYVnp5bW1TbHpmT0xtcmhYcEQ4em5NeExjQXVfSzZ0eE9MMGhJSUMybWVuTk1GVFE4a2NhV3VYZWFyU19DcF90S1hwVzJmZGtMa3hCSUhPZEJLdlNGODJqQ2p2NWlqOHQxb3BURHR4SGJGNzlMWmlDM25rUGpNLTY1eTZhM3doMFJlTlJKRGRsdDhaQWVUTDNhSEVoUQ?oc=5\" target=\"_blank\">Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "6125e318adc773bf",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
-      "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM) - Seeking Alpha",
-      "published_at": "2026-12-27T20:27:36.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5\" target=\"_blank\">2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "5479595eaff3dc9e",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPUl9helNxRkVZQkxzVTU1QTVVN2VzTXo5ZTJ0UFItTjNTejI3Mnl1YnFPUk5tSzBfWVk3MFZXOXFyN05rNnZBdnFYMlkwX3k1b3BlMU1HUjBLSnlMQnZfb29kR2o1NFRkUmE1LWs5QVpCeFAtZk9mTzUyQTE5OTJMOVpvbVk2NHdYNThiMnJySG9xeEdsenl3TEFMRkVtMjJ6cllzQXBNUFFwNVI5U2tMeENYRGhuYV9Wcmp6UjRWS28weml4TkZnTGRZNWdLSkZiYjFtYnR4cWdSeXJvU2htYnZuSlR3RE50SVEzR0lZWTA2STlPV05EVDZBVnM3bU5pRmdRX3lac20xU3dZbHZ1UGlPUHBvdXlRUkdIZXJB?oc=5",
-      "title": "Ukraine's Starlink fails in new way: terminals cut out when they tilt on move. One analyst thinks he knows what may be behind it, and it isn't Ukraine's allies - Euromaidan Press",
-      "published_at": "2026-12-27T20:19:48.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxPUl9helNxRkVZQkxzVTU1QTVVN2VzTXo5ZTJ0UFItTjNTejI3Mnl1YnFPUk5tSzBfWVk3MFZXOXFyN05rNnZBdnFYMlkwX3k1b3BlMU1HUjBLSnlMQnZfb29kR2o1NFRkUmE1LWs5QVpCeFAtZk9mTzUyQTE5OTJMOVpvbVk2NHdYNThiMnJySG9xeEdsenl3TEFMRkVtMjJ6cllzQXBNUFFwNVI5U2tMeENYRGhuYV9Wcmp6UjRWS28weml4TkZnTGRZNWdLSkZiYjFtYnR4cWdSeXJvU2htYnZuSlR3RE50SVEzR0lZWTA2STlPV05EVDZBVnM3bU5pRmdRX3lac20xU3dZbHZ1UGlPUHBvdXlRUkdIZXJB?oc=5\" target=\"_blank\">Ukraine's Starlink fails in new way: terminals cut out when they tilt on move. One analyst thinks he knows what may be behind it, and it isn't Ukraine's allies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euromaidan Press</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "ac5a63427bfc6113",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOazZsb09qMG5DWHFHcWN0MEdnamRjMi1Fa1dEejNpUmxJU1BOejFNWXBEUmdyY3kwNTJCTG1YeFlxenZOYlJuTU50dkxhVzg4NkhySjg2aFZRa2ZtM3BSanZQLWFELS1GVURoQld4UG1FU2U4NW80VEVUMlVlc1VLNjFZdERxbGVGWERDZl9yelNPVDZ1TGYydk1R?oc=5",
-      "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027? - Yahoo Finance",
-      "published_at": "2026-12-27T19:53:01.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOazZsb09qMG5DWHFHcWN0MEdnamRjMi1Fa1dEejNpUmxJU1BOejFNWXBEUmdyY3kwNTJCTG1YeFlxenZOYlJuTU50dkxhVzg4NkhySjg2aFZRa2ZtM3BSanZQLWFELS1GVURoQld4UG1FU2U4NW80VEVUMlVlc1VLNjFZdERxbGVGWERDZl9yelNPVDZ1TGYydk1R?oc=5\" target=\"_blank\">I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-28T17:16:27.924Z",
-      "consumed": true
-    },
-    {
-      "id": "de59d4ca57d4b48d",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalE4Q3I1Mzc1SUJsRXNKc3FRSFFtcDdFVlo2dHFpcWNESGFOYVNRM3dwVFl0emtyNVVaS3lOSXdSOTV4a0ltekRhejVYOTdYR1BhN3RSV2lZXzdkU2hNUVBnWG9aSmZjQTV6bGI1T2xqbnFfVzVXZ0RQekc3UDJwLVN0TVlSZlBHSkhwbXg5aWVYLVVqUlMxZ0lVWHNJbkhp?oc=5",
-      "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027? - Nasdaq",
-      "published_at": "2026-12-27T19:53:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPalE4Q3I1Mzc1SUJsRXNKc3FRSFFtcDdFVlo2dHFpcWNESGFOYVNRM3dwVFl0emtyNVVaS3lOSXdSOTV4a0ltekRhejVYOTdYR1BhN3RSV2lZXzdkU2hNUVBnWG9aSmZjQTV6bGI1T2xqbnFfVzVXZ0RQekc3UDJwLVN0TVlSZlBHSkhwbXg5aWVYLVVqUlMxZ0lVWHNJbkhp?oc=5\" target=\"_blank\">I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "ba7bdba863ef5132",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzFpemR0OENzZklRSER2dGxLd2JUVmRoMHo4MmRDQVZoVjk3SUNFWkRkdm9Na3k5RlNpTURONWlKTnptQmhHS1oxbV9NZnZlY1RrZGZWcVZWTXQzckhtS2hlOU56UDlOenJyVHZRVkxlUmF4cDlJRExKSVF0RE10aGxHUlM1cUZ4YUJWcHZPNnV2YzRzMlBBU1VSYjdDYlFCSGpxMQ?oc=5",
-      "title": "Elon Musk’s one big wish has SpaceX stock investors watching - TheStreet",
-      "published_at": "2026-12-27T19:47:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzFpemR0OENzZklRSER2dGxLd2JUVmRoMHo4MmRDQVZoVjk3SUNFWkRkdm9Na3k5RlNpTURONWlKTnptQmhHS1oxbV9NZnZlY1RrZGZWcVZWTXQzckhtS2hlOU56UDlOenJyVHZRVkxlUmF4cDlJRExKSVF0RE10aGxHUlM1cUZ4YUJWcHZPNnV2YzRzMlBBU1VSYjdDYlFCSGpxMQ?oc=5\" target=\"_blank\">Elon Musk’s one big wish has SpaceX stock investors watching</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheStreet</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "0883a776e409b5a3",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYU9CQktvVExwUE9ja2dUVjFvNFAxYVpFQl9keFd4X1VyVFJzR0J6YnVXV29qV19uR09TWjdMTzBiNG85MU93LXZ5aW5TR0NVSmhXSHBMcWFIMTRQOHhVbTd0N1Nndy0xMXVYT1FHQmRuVDlBWEZPWUdSUlYzVTBqdW0tOF8wMGF2ZUJqbXEtZXBacjNfWUZZTlkyeDV0a2Vua20ydEk4TkgtWXlMaDlFS1l5SFdYc2c?oc=5",
-      "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027? - The Motley Fool",
-      "published_at": "2026-12-27T19:33:01.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPYU9CQktvVExwUE9ja2dUVjFvNFAxYVpFQl9keFd4X1VyVFJzR0J6YnVXV29qV19uR09TWjdMTzBiNG85MU93LXZ5aW5TR0NVSmhXSHBMcWFIMTRQOHhVbTd0N1Nndy0xMXVYT1FHQmRuVDlBWEZPWUdSUlYzVTBqdW0tOF8wMGF2ZUJqbXEtZXBacjNfWUZZTlkyeDV0a2Vua20ydEk4TkgtWXlMaDlFS1l5SFdYc2c?oc=5\" target=\"_blank\">I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "057cdebad48bddc0",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/perspectivex01.bsky.social/post/3n5oeh6ecgm23",
-      "title": "@perspectivex01.bsky.social on Bluesky",
-      "published_at": "2026-12-27T19:31:25.142Z",
-      "raw_excerpt": "The Tower That Caught a Rocket In October 2024, a Starship Super Heavy booster was caught by the launch tower's arms. ▶️ Full film: https://www.youtube.com/watch?v=EEc68z05fPY #Starship #SpaceX",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "336adba7a7202771",
-      "source_name": "Google News: non-US space",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUd5S09IUVFkb2RNV3hSci1QXzFrbjRfVWxnWWNTNWxCdFRkalB3RlZoQWlsWHEzeHZXTFJJeXVOWjRaMElPWS1XckgtUm1HcmlZZkxmM0ZmT2hyYmo4cUNBSVhIbndTZFpzeFUwd2FsQlAzd2hmLWxjWWxrOGZtSUpJczRhd3ZhVDdpd2JNeHNkdE1DNnY4cGxVeVZaMXZUVUNBa09Pbkh1NzhuQU8yX0lPSGdLamk1YTFxVnRVX09HQ1VPaXE4aVBPZ1XSAdIBQVVfeXFMT0dLa2R3OEptdTVjeGc0RmluQkJEVTlGYUEzM294Z2d1TFdyQlkxYXZzT0FNUnNHSHo5UXJKcUlOZW5WSFNhQk5selBsdHhpblRBZWw4ZU5CQlhlekExX1haYWJETEV4YjRjTmNBUzZ6VW9Rd3oyckJEa2tBcmlkSldSdDBkUFl2blBZVXg4YXhfZUxpSFZfX1R5MVJ2MExlUzZjR0txMjFEN1ktSVJqRXFlSjcwdndWc1dUY3J5ejgzMEhTcDIxMEFueTU3WHdzeWFn?oc=5",
-      "title": "With Key Launches, Gaganyaan Mission Tests… ISRO makes significant progress in 2026 - The Hans India",
-      "published_at": "2026-12-27T19:16:34.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUd5S09IUVFkb2RNV3hSci1QXzFrbjRfVWxnWWNTNWxCdFRkalB3RlZoQWlsWHEzeHZXTFJJeXVOWjRaMElPWS1XckgtUm1HcmlZZkxmM0ZmT2hyYmo4cUNBSVhIbndTZFpzeFUwd2FsQlAzd2hmLWxjWWxrOGZtSUpJczRhd3ZhVDdpd2JNeHNkdE1DNnY4cGxVeVZaMXZUVUNBa09Pbkh1NzhuQU8yX0lPSGdLamk1YTFxVnRVX09HQ1VPaXE4aVBPZ1XSAdIBQVVfeXFMT0dLa2R3OEptdTVjeGc0RmluQkJEVTlGYUEzM294Z2d1TFdyQlkxYXZzT0FNUnNHSHo5UXJKcUlOZW5WSFNhQk5selBsdHhpblRBZWw4ZU5CQlhlekExX1haYWJETEV4YjRjTmNBUzZ6VW9Rd3oyckJEa2tBcmlkSldSdDBkUFl2blBZVXg4YXhfZUxpSFZfX1R5MVJ2MExlUzZjR0txMjFEN1ktSVJqRXFlSjcwdndWc1dUY3J5ejgzMEhTcDIxMEFueTU3WHdzeWFn?oc=5\" target=\"_blank\">With Key Launches, Gaganyaan Mission Tests… ISRO makes significant progress in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hans India</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "1fd0317cf74f2dbf",
-      "source_name": "BBC science and environment",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "published_at": "2026-12-27T19:07:14.000Z",
-      "raw_excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "4fcbcae1f3004749",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/faabot.paxex.aero/post/3n5ocuhsyww2v",
-      "title": "@faabot.paxex.aero on Bluesky",
-      "published_at": "2026-12-27T19:03:03.060Z",
-      "raw_excerpt": "🚀 FAA Space Launch Plans - 27/1900 🚀 PLANNED LAUNCH/REENTRY: SPACEX R-9, VANDENBERG SFB, CA PRIMARY: 12/30/26 0120Z-0603Z BACKUP: 12/31/26 0106Z-0549Z SPACEX STARLINK 15-19, VANDENBERG SFB, CA PRIMARY: 01/02/27 1738Z-2221Z FAA Details.",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "f00d62dd52f67978",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PRXUyLXhKU29TM2gzLUpxck02VUpKNnNCZlpLWWZlbW9IT2x2T09mT0xrTlB4WVdBdFROT0pGd0thOGdTU1hmY190Q0tPeEFNS2hBZ09kZ3BqYTdFUkJlTWt2ekNsMHhH?oc=5",
-      "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock - BeInCrypto",
-      "published_at": "2026-12-27T19:00:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PRXUyLXhKU29TM2gzLUpxck02VUpKNnNCZlpLWWZlbW9IT2x2T09mT0xrTlB4WVdBdFROT0pGd0thOGdTU1hmY190Q0tPeEFNS2hBZ09kZ3BqYTdFUkJlTWt2ekNsMHhH?oc=5\" target=\"_blank\">Wall Street Billionaire Sees 25x Upside for SpaceX Stock</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BeInCrypto</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "df7b384b5fda9ce2",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/negdiscountrt.bsky.social/post/3n5oc3jazv22i",
-      "title": "@negdiscountrt.bsky.social on Bluesky",
-      "published_at": "2026-12-27T18:49:08.143Z",
-      "raw_excerpt": "More info here: www.cnbc.com/2026/12/16/d...",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "cd1773bc1151dce6",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/unclequagsire.bsky.social/post/3n5oblzcz2s2g",
-      "title": "@unclequagsire.bsky.social on Bluesky",
-      "published_at": "2026-12-27T18:40:23.149Z",
-      "raw_excerpt": "I think the second season is paid for already and it'd have to have had a SpaceX-level of disastrous launch to cancel that. But I'm unsure on the full seven happening without JKR personally funding large chunks of it.",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "cf7b3089aad42f2b",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTU10QUlOTjVxRTdFbWF3MnVQMXdqLUVoVEZBX2d6UzJjYVM3Yl85eDBYa0dqVFFZdTJyYzFQZGJjWk5aZFU3Q3oyWlREOWtBSXFBYm9QVkNwQy1MWnR6ZVdYbjFBVTBLenJGaG9mdmhRc1RLWTJxeXVYRUU3S1N2WlhEbGpzdnl2cE9JMzF5VFF2Vl9pdGs4QlpfYVJpWktw?oc=5",
-      "title": "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside From Here - Yahoo Finance",
-      "published_at": "2026-12-27T18:20:28.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNTU10QUlOTjVxRTdFbWF3MnVQMXdqLUVoVEZBX2d6UzJjYVM3Yl85eDBYa0dqVFFZdTJyYzFQZGJjWk5aZFU3Q3oyWlREOWtBSXFBYm9QVkNwQy1MWnR6ZVdYbjFBVTBLenJGaG9mdmhRc1RLWTJxeXVYRUU3S1N2WlhEbGpzdnl2cE9JMzF5VFF2Vl9pdGs4QlpfYVJpWktw?oc=5\" target=\"_blank\">SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside From Here</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "904c40bad1ae39ad",
-      "source_name": "Bluesky search: spacex launch",
-      "url": "https://bsky.app/profile/tyleraking.com/post/3n5oafl4y6c2d",
-      "title": "@tyleraking.com on Bluesky",
-      "published_at": "2026-12-27T18:18:56.143Z",
-      "raw_excerpt": "Hence why SpaceX wants to launch a million more Starlink/Starshield satellites. The hardware is already not keeping up with the amount of data US is trying to process.",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "fad8bb970cbff739",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVB4T09CdU5mSmlDVmVhb2J3OUtsNkRsWFN3Rlh2VDVlMFJWVmw2ZDY1cnVtNzQ3R2NIcWtSc2lZT1U1ZkNuVWhmSkI5OVduZHRuQmIwVmdmcDk1YTZ4V3hIUjdHcDdrVWFKb3h3ejRTR2ZDRXNfVGRXZ1RRRlVjMnNwdTNRN3M3VXE3NkpJRzRZMFFfblE?oc=5",
-      "title": "Where Will SpaceX Stock Be in 5 Years? - Yahoo Finance",
-      "published_at": "2026-12-27T18:14:01.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVB4T09CdU5mSmlDVmVhb2J3OUtsNkRsWFN3Rlh2VDVlMFJWVmw2ZDY1cnVtNzQ3R2NIcWtSc2lZT1U1ZkNuVWhmSkI5OVduZHRuQmIwVmdmcDk1YTZ4V3hIUjdHcDdrVWFKb3h3ejRTR2ZDRXNfVGRXZ1RRRlVjMnNwdTNRN3M3VXE3NkpJRzRZMFFfblE?oc=5\" target=\"_blank\">Where Will SpaceX Stock Be in 5 Years?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "93cc6b7961f12b91",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXA5Y1g3Z2xOMmZacmlPVFZIa2RlcGFoLTREN2ZJZFVNaHEzMnd0aDlkcGdaem9oQnQ5Y2ZTRXBkeE9SbHZfOW1mbTAwMXBjbklfLUo2aGc4VzlzMFI3Q1F5QnhUMWpYSVZCY2NKTXNXQzl1WjdKVVZSQU1Rd0RFMzFPYVYyem5wYi1IOG9YX3NUazc1RjA0V1l1V0d4OFJzVlFLdnloazUtNEhXY0FrVmQ5eUo?oc=5",
-      "title": "Elon Musk controls the satellite internet. Democracies are worried - AFR",
-      "published_at": "2026-12-27T18:00:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXA5Y1g3Z2xOMmZacmlPVFZIa2RlcGFoLTREN2ZJZFVNaHEzMnd0aDlkcGdaem9oQnQ5Y2ZTRXBkeE9SbHZfOW1mbTAwMXBjbklfLUo2aGc4VzlzMFI3Q1F5QnhUMWpYSVZCY2NKTXNXQzl1WjdKVVZSQU1Rd0RFMzFPYVYyem5wYi1IOG9YX3NUazc1RjA0V1l1V0d4OFJzVlFLdnloazUtNEhXY0FrVmQ5eUo?oc=5\" target=\"_blank\">Elon Musk controls the satellite internet. Democracies are worried</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AFR</font>",
-      "fetched_at": "2026-12-28T05:16:24.578Z",
-      "consumed": true
-    },
-    {
-      "id": "72d60c0f71b56a40",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWi1Kb0RoNHdZeGU2aFBiaEFJa1pJQ0lPQ0hUNWZVMTRGcVpObVNMbC04YklPMjZMYU4xS19yM2FsRmVVMmhVa2d2amZ0UzlnQlpZbElwNjNuWFJmbWZ3aHZTei1YQlVrTVpmZDFSTlV0QjBUdFg0ZmJRZ2J5c3FPSkNFUmF5NkU?oc=5",
-      "title": "Where Will SpaceX Stock Be in 5 Years? - The Motley Fool",
-      "published_at": "2026-12-27T17:54:01.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQWi1Kb0RoNHdZeGU2aFBiaEFJa1pJQ0lPQ0hUNWZVMTRGcVpObVNMbC04YklPMjZMYU4xS19yM2FsRmVVMmhVa2d2amZ0UzlnQlpZbElwNjNuWFJmbWZ3aHZTei1YQlVrTVpmZDFSTlV0QjBUdFg0ZmJRZ2J5c3FPSkNFUmF5NkU?oc=5\" target=\"_blank\">Where Will SpaceX Stock Be in 5 Years?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "fbd666dbe71c8fa3",
-      "source_name": "Google News: launch",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWtDSXlBR29sRVYxVUJGUS1WOTQ5RUh3aFd2eFc1dGxBc1hQT1k0b2pKSGNiUkN6VWc4aHNGUjhKanlYdEJRQXBlVGpoWEdNQnVKRkZUbTh2MTBkYVdMc21OUEd0ZVREYlZKMllKRGZDQmpLcUFVTEZUUE1iajZxMk9KREU?oc=5",
-      "title": "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible' - Business Insider",
-      "published_at": "2026-12-27T17:51:00.000Z",
-      "raw_excerpt": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWtDSXlBR29sRVYxVUJGUS1WOTQ5RUh3aFd2eFc1dGxBc1hQT1k0b2pKSGNiUkN6VWc4aHNGUjhKanlYdEJRQXBlVGpoWEdNQnVKRkZUbTh2MTBkYVdMc21OUEd0ZVREYlZKMllKRGZDQmpLcUFVTEZUUE1iajZxMk9KREU?oc=5\" target=\"_blank\">Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
-      "consumed": true
-    },
-    {
-      "id": "e9709675d891577f",
-      "source_name": "Futurism",
-      "url": "https://futurism.com/science-energy/pull-carbon-air-useful-plastic",
-      "title": "Scientists Found a Way to Pull Carbon Out of the Air and Make It Into Recyclable Plastic",
-      "published_at": "2026-12-27T17:50:00.000Z",
-      "raw_excerpt": "A team of chemists in Japan has found a clever new way to turn carbon dioxide captured from air into recyclable plastic. As detailed in a new study published this week in the journal Science , the plastic can be produced at room temperature and under atmospheric pressure. The scientific community is excited by the prospect, a breakthrough that could open doors for the wider production of sustainable, plastic-based materials that can be broken down as quickly as they’re made. If scaled up, it could even help close the cycle on the global plastic supply chain, which heavily relies on fossil fuels and releases billions of tons of carbon dioxide in emissions a year. But it’s still far too early to tell whether such a process could make a dent globally — if it’s even possible to produce it on a meaningful scale. However, that doesn’t mean we should pursue this kind of research, which “opens up new opportunities for the development of sustainable polymeric materials,” as Eindhoven University of Technology organic chemistry professor Bert Meijer, who was not involved in the latest study, told The Guardian . The carbon dioxide required to kickstart the process can simply be extracted from any environment. Other ways of producing plastic require pure forms of the gas, heat, and high pressure. The research team from the University of Tokyo and the Riken Center for Emergent Matter Science came up with a process, called supramolecular ionic polymerisation, which is “like connecting magnets through their attractive forces,” as first author and University of Tokyo materials chemist Yang Hong told The Guardian . In contrast, more conventional processes effectively weld pieces together, making them difficult to separate after the fact. That makes the new approach particularly appealing as the resulting plastic can be recycled far more easily. Best of all, the used carbon dioxide isn’t released back into the atmosphere as it’s locked up in the form of calcium carbonate. What’s holdi",
-      "fetched_at": "2026-12-27T22:40:30.014Z",
       "consumed": true
     }
   ]

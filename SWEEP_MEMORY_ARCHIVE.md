@@ -20926,3 +20926,142 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   merger-dilution scenario are neither one a registry-eligible organization fact). `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
 
+## Narrow re-check, ~6.5h gap, unfiltered full source list (2026-11-29)
+
+- 2026-11-29-A: A WaPo "Iran used Elon Musk's Starlink in attacks on U.S. forces" story (a dozen mirrors
+  in the queue: CNBC, TechCrunch, Times of Israel, Jerusalem Post, Newser) traced to a classified US
+  military assessment and leaked internal SpaceX reaction (Musk "enraged," tightened reseller oversight),
+  not any on-record SpaceX or government statement; left entirely out of scope under the standing
+  conflict-analysis/battlefield-OSINT exclusion, same shape as the same-day Jerusalem Post "Ukraine used
+  Israeli tech amid Starlink speed limit" piece (also WSJ-sourced to Ukrainian military personnel, also
+  left out). The exclusion applies even when the operator (SpaceX) is the one reportedly reacting, since
+  the reaction itself was reported secondhand, not stated by SpaceX on the record.
+- 2026-11-29-B: A different investor's 13F on the same company can still dedup-collide on the gate's
+  coarse same-company+category+7-day heuristic: drafting Millennium Management's Q3 13F SpaceX stake cut
+  (filed Nov. 16, same filing date as the already-published Nvidia 13F item) got flagged against FOUR
+  unrelated existing financial items (two analyst price-target commentaries, one analyst-forecast
+  commentary, and the Nvidia 13F) purely on shared company + category + date proximity; all four needed
+  `dedup_distinct` attestations before the gate would accept it as a genuinely new event. Worth
+  remembering that any new SpaceX-financial item within a week of an existing one should pre-emptively
+  carry `dedup_distinct` reasons rather than assuming the dedup check will only fire on true duplicates.
+- 2026-11-29-C: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the four dedup
+  collisions above); merged cleanly on the second attempt ("merged 1 new, 0 updated, 0 held"), 1379 items
+  up from 1378. Confirmed via a direct read of the new item's `snr`/`category`/`impact` fields (SNR 5,
+  official_record ceiling off the SEC EDGAR filing index page itself, trade plus informal corroboration
+  adding no further lift at the ceiling) and a `jq empty` parse check on all six touched data files
+  (items, held, state, source_ledger, sources, candidates); held and registry-candidates were untouched
+  (no held entries; the item's crossfeed facts list was empty with a note, since a 13F share count isn't
+  a crossfeed-eligible organization field). `bun run build` was not attempted, per the 2026-09-09
+  CLAUDE.md procedure update.
+
+## Narrow re-check, ~5h gap, unfiltered full source list (2026-11-29, second)
+
+- 2026-11-29-D: Launch Library's auto-translated "AIRSAT-12 & 13" payload name for a same-day Long March
+  6C launch did not match any Chinese coverage; the actual satellites were reported as "中科卫星12星、13星"
+  (Zhongke-12/13), X-band SAR satellites built by GalaxySpace (银河航天), bringing its cumulative SAR fleet
+  to 20 per Beijing News (via Sina) and Caiwen, confirmed independently by China News Service's generic
+  launch-success wire and the LL2 record itself. Worth remembering LL2's English payload names for Chinese
+  commercial smallsat rideshares are sometimes a rough transliteration (空天 Kongtian/"air-space" → AIRSAT)
+  rather than the name any Chinese outlet actually uses; searching the LL2 name alone misses the story,
+  searching the Chinese designator plus "SAR"/"卫星" finds it.
+- 2026-11-29-E: The same rocket also carried two "天基云技术验证01星、02星" (Tianjicloud Technology
+  Verification 01/02) satellites; every Chinese wire rewrite of the launch (chinanews, thepaper, jiemian,
+  sina) named them but none described their purpose, builder, or operator, despite a surface-level
+  naming resemblance to China's "星云星座计划" (Xingyun/space-cloud constellation plan, unveiled Nov. 9) and
+  a Beijing space-data-center push covered the same week; no source actually ties the two together, so
+  they went undrafted beyond a bare mention rather than assume the connection. Worth re-checking if a
+  later source ever states what these two satellites are for.
+- 2026-11-29-F: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (`draft.coverage: "eo" is
+  not a known category`; coverage must be drawn from the category enum, not from tags) and merged cleanly
+  on the second attempt ("merged 1 new, 0 updated, 0 held"), 1380 items up from 1379. Confirmed via a
+  direct read of the new item's `snr`/`snr_trace`/`category`/`impact`/`tags` fields (SNR 4, mainstream
+  base 3 off Beijing News via Sina, `corroboration_2plus` from 4 distinct sources, no title-collapse
+  triggered despite all four covering one launch) and a `jq empty` parse check on all six touched data
+  files (items, held, state, source_ledger, sources, candidates); held and registry-candidates were
+  untouched (no held entries; the item's crossfeed facts list was empty with a note, since neither
+  GalaxySpace nor the Chinese Academy of Sciences has a registry profile). Signals pass covered 15
+  fetchable channels (one site 403'd, its bluesky substituted) and 6 X-handle searches, all already-known
+  content; discovery pass ran the full 8-query matrix, every candidate already published. `bun run build`
+  was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## ~10.5h gap, unfiltered full source list (2026-11-29, third)
+
+- 2026-11-29-G: The harvested queue (96 candidates) was almost entirely one WaPo "Iran used Starlink"
+  syndication cluster (a dozen outlets) plus the already-published FCC Starmind authorization being
+  re-rewritten by a second wave of outlets and several Dan Ives/analyst SpaceX-AI-hyperscaler prediction
+  pieces; none of it was new. The only queue-sourced item was an ISRO press release (isro.gov.in itself,
+  first-party, found via the Google News non-US-space feed) on a 200-second LME-1100 gas generator test:
+  worth noting the gate's coarse same-company+category+7-day dedup heuristic flagged it against TWO
+  unrelated existing ISRO engine-test items (a GSLV-F19 cryogenic flight-acceptance test, a PSLV
+  third-stage solid-motor ground test) purely on shared actor/category/date proximity; both needed
+  `dedup_distinct` attestations before the gate accepted it as a genuinely new engine program.
+- 2026-11-29-H: Bluesky profile pages (bsky.app/profile/...) return an empty JS shell via WebFetch, same
+  as the 2026-11-28 note; the public API endpoint
+  (`https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=<handle>&limit=10`) reliably
+  returns the actual posts with text and createdAt and is the correct mechanism for every bsky-fetchable
+  signals channel, not just a fallback for one failed site.
+  signals.json entries resolve XRPC `actor` best by `.bsky.social`
+  handle, e.g. `jfoust.bsky.social`, not a display name.
+- 2026-11-29-I: Two further candidates surfaced only through the signals pass, both from Andrew
+  Parsonson's European Spaceflight (a whitelisted signals channel, floored as `whitelist`/`observer`
+  since he was reporting on ArianeGroup and HyImpulse as a third party): a 650-worker, 24-hour IG
+  Metall strike at ArianeGroup's Bremen Ariane-6-upper-stage plant (Nov. 24, company says no delivery
+  impact, scored `noise` since the strike's own reporting says it didn't move anything), and HyImpulse's
+  first hot-fire test of its HyPLOX-90 motor with thrust vector control installed (tested Nov. 16,
+  announced Nov. 27, scored `notable` as a late-stage qualification milestone toward SL1's 2027 debut).
+  A discovery-pass search for "FCC spectrum satellite license decision" also surfaced a real,
+  non-duplicate item (an FCC NPRM on satellite market-access reciprocity, announced Nov. 24, vote set for
+  Dec. 17) that the harvested queue never carried at all; its own `docs.fcc.gov` PDF attachment links
+  returned two different WRONG documents (an April 2026 agenda, then a December 2025 agenda) via WebFetch
+  despite search results citing them as the right URL, so the item was sourced to trade coverage
+  (Orbital Wire, Space Law Journal, Benton Institute, Starpath Global) instead; worth remembering that a
+  docs.fcc.gov attachment URL surfaced by search is not reliably the document the search snippet
+  describes, and should be spot-checked against its own dateline before treating it as first-party.
+- 2026-11-29-J: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the two ISRO dedup
+  collisions above); merged cleanly on the second attempt ("merged 4 new, 0 updated, 0 held"), 1384 items
+  up from 1380. A direct check confirmed all six touched data files (items, held, state, source_ledger,
+  sources, candidates) parsed; held and registry-candidates were untouched (no held entries; all four
+  items' crossfeed facts lists were empty with notes, since none of ISRO's test-subsystem fact,
+  ArianeGroup's site-level strike headcount, the cross-cutting FCC NPRM, or unprofiled HyImpulse touch a
+  registry-eligible organization field). Signals pass covered 12 of 17 fetchable channels (rotating the
+  rest) and 5 X-handle searches; discovery pass ran the full 8-query matrix. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~1h12m gap, unfiltered full source list (2026-11-29, fourth)
+
+- 2026-11-29-K: An X-handle search for Sandra Erwin during the signals pass surfaced an unrelated
+  SpaceNews search hit, "Ford Takes Stake in Revolution Space" (Nov. 23), a legacy automaker with no
+  current space business taking an undisclosed minority stake in spacecraft maker Revolution Space; the
+  queue never carried it and it predates this narrow window by six days, but it is squarely on scope and
+  notable, so it was chased back to its own Nov. 23 announcement date per the predates-window rule rather
+  than dropped as stale. `finalize-sweep` rejects `first_party` for a company with no registry entry even
+  when its own domain (fromtheroad.ford.com) carries the full release verbatim: the anti-spoof check can
+  only verify a domain against a registered entity, so an unprofiled actor's own press page cannot pass as
+  `first_party` no matter how legitimate; leading with the Business Wire copy on Yahoo Finance as `wire_pr`
+  (base tier 4) and reclassifying Ford's own page to `trade` for corroboration cleared it (and
+  correctly wire-rewrite-collapsed against the Business Wire lead at finalize). Worth remembering this is
+  a distinct failure mode from the ESO case (2026-11-27-F, an org whose own domain just isn't in the
+  `official_record` allowlist): here the actor itself (Ford) has no registry profile at all, so
+  `first_party` is categorically unavailable regardless of which exact page or subdomain is cited.
+- 2026-11-29-L: The same-day Cygnus NG-25/CRS-25 ISS cargo launch (Falcon 9 from Cape Canaveral, booster
+  landed at LZ-40, Cygnus XL "Jim Lovell") dominated the queue as a dozen near-identical mirrors; NASA's
+  own blog post had the complete facts (cargo mass, docking time, Canadarm2 capture crew) and served as a
+  clean first-party lead. The gate's coarse same-company+category+7-day dedup heuristic flagged it against
+  TWO unrelated existing SpaceX/launch-category items (the Nov. 22 NROL-136 Vandenberg turnaround-record
+  item, the Nov. 24 Amazon/Falcon-9-after-Vulcan-failure item) purely on shared company and date proximity;
+  both needed `dedup_distinct` attestations before the gate accepted it as a genuinely new, distinct launch
+  event, the same pattern as the 2026-11-29-B/G SpaceX-financial and ISRO-engine-test collisions.
+- 2026-11-29-M: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the two dedup collisions
+  above, plus the Ford `first_party` misclassification); merged cleanly on the second attempt ("merged 2
+  new, 0 updated, 0 held"), 1386 items up from 1384. Confirmed via a direct `jq` read of both new items'
+  `snr`/`snr_trace`/`category`/`impact` fields (Cygnus NG-25: SNR 5, first_party ceiling off nasa.gov;
+  Ford/Revolution Space: SNR 4, wire_pr base off the Business Wire/Yahoo Finance copy, no further lift at
+  the wire_pr ceiling despite three corroboration sources) and the sweep log's wire-rewrite collapse entry
+  (Ford's own page correctly collapsed against the Business Wire lead), plus a `jq empty` parse check on
+  all six touched data files (items, held, state, source_ledger, sources, candidates); held and
+  registry-candidates were untouched (no held entries; neither item's companies, Ford, Revolution Space,
+  Northrop Grumman, SpaceX, nor NASA, had a registry profile with a like-for-like crossfeed metric).
+  Signals pass covered 15 of 17 fetchable channels (rotating out the two duplicate-person URLs) and 4
+  X-handle searches; discovery pass ran the 8-query matrix plus 2 free-slot queries. `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
