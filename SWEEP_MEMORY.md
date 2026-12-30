@@ -3681,3 +3681,32 @@ a newer entry if a lesson changes.
   companies, ISRO and SpaceX among them, had a crossfeed-eligible organization-vitals fact stated by any
   source this run). Signals pass covered 8 of 17 fetchable channels; discovery pass ran the full 8-query
   matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4.7h gap, unfiltered full source list (2026-12-30, third)
+
+- 2026-12-30-I: A near-total-junk ~96-candidate queue (SpaceX stock chatter, the Anthropic-blocked-Grok-training
+  saga, Trump-Account giveaway follow-ups) yielded nothing new: every non-junk lead traced to a story already
+  published in the same-day 15:03 UTC sweep, including two that read as fresh on first pass. The Space in
+  Africa "Senegal Validates Plans for NINKI-NANKA" piece and the Via Satellite "Rocket Lab Ends 2026 With New
+  Record of 26 Electron Launches" recap both restated facts already folded into existing items that same
+  day (the Ninki-Nanka institutional-validation update, the Dec. 27 Electron-record item). A WSJ-sourced
+  "Kremlin privately warned Musk that Starlink satellites could become targets" story (Meduza, Ukrainska
+  Pravda, and others, all independently bylined and citing WSJ) looked like a strong new geopolitical lead
+  but had already been folded into the Dec-23 Starlink-speed-caps item's `what_happened` text, Peskov denial
+  and all, before this run started. A WebSearch result attributing an FCC "Starmind"/orbital-data-center
+  grant to Dec. 28 traced to the same Nov. 25 authorization already published; a second FCC result (the
+  Iridium/Rocket Lab license-transfer grant, actually dated Dec. 15 on direct fetch of the FCC order itself)
+  was already logged as the existing acquisition item's Dec. 16 update. Lesson: when a same-day second (or
+  third) sweep runs on a short gap, expect the discovery pass's own search results to resurface stories the
+  first sweep already covered under a different headline or recap angle; check the existing item's `updates`
+  array by date before treating a plausible-looking lead as new.
+- 2026-12-30-J: An 8-of-17 fetchable-channel signals pass (Parsonson, Foust, Jones, Berger, SpacePolicyOnline,
+  Henry, Farrar, Aschbacher, via the public `getAuthorFeed` API for the bluesky legs) and an 8-query discovery
+  matrix (launch, financial, incident/debris, China, FCC/regulatory, EO contracts, India/Japan, M&A) both
+  came up empty of new material; Eric Berger's bluesky feed again returned only months-stale cached posts
+  (the standing 2026-12-29-V pattern), and Tim Farrar's newest cached post was from July. `bun scripts/
+  finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 0 updated, 0 held"), confirmed via
+  a `jq empty` parse check on all six touched data files (items, held, state, source_ledger, sources,
+  candidates; items and held were byte-identical, as expected for a true zero-item run) and the new sweep
+  log entry's `added`/`updated`/`held` fields all reading 0. `bun run build` was not attempted, per the
+  2026-09-09 CLAUDE.md procedure update.
