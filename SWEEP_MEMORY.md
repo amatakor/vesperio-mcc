@@ -3640,3 +3640,44 @@ a newer entry if a lesson changes.
   10 of 17 fetchable channels; discovery pass ran the full 8-query matrix covering launch, financial,
   incident/regulatory, non-US, EO contracts, M&A, and FCC. `bun run build` was not attempted, per the
   2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5.2h gap, unfiltered full source list (2026-12-30, second)
+
+- 2026-12-30-E: The White House's own Dec. 29 "National Space Security Strategy" PDF rendered as corrupted
+  binary via WebFetch (the standing pattern); Reading the tool's auto-saved local copy worked cleanly and
+  surfaced genuine commercial-relevant content (spaceport regulatory streamlining "informed by engagement
+  with industry," launch-cadence "process and regulatory efficiencies," a 90-day agency implementation-plan
+  deadline) buried inside an otherwise military/ASAT-heavy doctrine document; worth the general reminder
+  that a national-security strategy's own commercial-space section can clear scope on its own terms (per
+  CLAUDE.md's institutions/regulators carve-out) even when most of the document is pure conflict/deterrence
+  doctrine that would fail the standing China/Russia-ASAT exclusion (2026-12-02-D and peers) on its own;
+  wrote the item narrowly on the regulatory/commercial content, same practice as the SpaceX/Iran denial
+  precedent (2026-11-30-A) of keeping a geopolitical item on its in-scope angle without restating the rest.
+  The signals pass's SpacePolicyOnline bluesky leg surfaced it a full day before any queue entry or
+  discovery query did.
+- 2026-12-30-F: A genuinely new ISRO item, the LAT-01 reusable-rocket test-vehicle design finalization, was
+  buried inside ISRO's own year-end "Achievements of Department of Space - 2026" document (isro.gov.in),
+  dated Dec. 25 but not covered by any secondary outlet until Dec. 30 (GKToday and peers); worth the general
+  reminder to check an agency's own dated annual/year-end achievements report directly when several thin
+  secondary write-ups all reference "ISRO finalizes X" without linking a primary source, since the actual
+  primary document is often findable by title search even when no outlet cites it.
+- 2026-12-30-G: A UK European Spaceflight piece on Starshield access assurances had every mirror found
+  (astronews.com.tr, matrixnews.in, spacelaunchschedule.com, byteseu.com) explicitly crediting "European
+  Spaceflight" in the byline or a "appeared first on" footer, correctly landing `crawl: "found_none"` at
+  trade-tier SNR 2 despite the mirror count, the same outlet-credits-another-outlet non-independence pattern
+  seen throughout this file; dated the item on the actual Dec. 21 parliamentary-answer date per the
+  predates-window convention since the UK's no-guarantees answer on Starshield access is a genuine policy
+  gap no prior sweep had drafted.
+- 2026-12-30-H: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (one tagline at 161 chars);
+  merged cleanly on the second attempt ("merged 4 new, 4 updated, 0 held"), 1656 items up from 1652.
+  Confirmed via a direct `jq` read of all four new items' `snr`/`category`/`impact` fields (ISRO LAT-01 and
+  the White House strategy both SNR 5 first-party/official-record ceiling; ISRO's 14-launches-2027 Lok Sabha
+  exchange SNR 4 off `corroboration_2plus`; UK/Starshield SNR 2 off `corroboration_none`) and all four
+  updated items' grown `sources`/`updates` arrays (Ukraine Starlink speed caps: 11 sources/6 updates, SNR
+  unchanged at its first-party ceiling of 5; China launch record: 7 sources/3 updates; Senegal/Ninki-Nanka: 3
+  sources/1 update; Starlink dish exploit: 4 sources/1 update), plus a `jq empty` parse check on all seven
+  touched data files (items, state, held, source_ledger, sources, candidates, registry-candidates); held (0
+  entries) and registry-candidates were both unchanged (no held entries; none of the four new items'
+  companies, ISRO and SpaceX among them, had a crossfeed-eligible organization-vitals fact stated by any
+  source this run). Signals pass covered 8 of 17 fetchable channels; discovery pass ran the full 8-query
+  matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
