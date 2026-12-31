@@ -3680,3 +3680,51 @@ a newer entry if a lesson changes.
   registry profile, had a stated funding/status/HQ fact this run). Signals pass covered all 17 fetchable
   channels (deep-mode requirement); discovery pass ran an 11-query matrix covering the full required
   coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~9.4h gap, unfiltered full source list (2026-12-31, third)
+
+- 2026-12-31-I: A Pentagon AI office no-bid agreement with SpaceX ($20M initial, $915M through April 2028,
+  $2.84B ceiling through 2031, signed Sept. 22 2026 under 10 U.S.C. 4023/NDAA sec. 1831, surfaced via
+  Google News off a Midas Project watchdog finding first reported by The New Republic) was routed to
+  `held` rather than drafted or discarded: the deliverable is undisclosed and WSJ has only linked it to
+  AI data-center compute capacity, leaving it genuinely unclear whether this is a "commercial space
+  service" under CLAUDE.md's procurement scope line or a generic terrestrial AI/cloud deal that happens to
+  name SpaceX as counterparty. No SpaceX or Pentagon on-record confirmation exists. Worth a standing
+  precedent once Florian rules: future SpaceX-adjacent AI/compute/data-center contracts with no stated
+  space-asset deliverable should probably route the same way rather than being drafted or silently dropped.
+- 2026-12-31-J: A BRNOsat (Czech, Brno Observatory/Spacemanic) launch-vehicle switch from a Falcon 9
+  Transporter rideshare to an Avio Vega C rideshare, sourced single-handedly to European Spaceflight
+  (mirrors at spacelaunchschedule.com, nova-maind.com, orbital-wire.com, matrixnews.in all explicitly
+  credited ESF, correctly landing `crawl: found_none`), tripped the same-company-category dedup heuristic
+  against an unrelated `2026-12-26-spacex-starlink-15-21-vandenberg` Starlink batch-launch item purely
+  because "SpaceX" was listed in `companies` as the provider being switched away from; one `dedup_distinct`
+  entry cleared it on the second attempt. Worth flagging: listing a company only as "the provider this item
+  is moving away from" still triggers the heuristic exactly like listing it as the primary actor.
+- 2026-12-31-K: Andrew Parsonson (whitelist "yes", europeanspaceflight.com channel "verified_active") was
+  still classed `trade`, not `whitelist`, for his own site's BRNOsat article, continuing unbroken precedent
+  across this file (e.g. 2026-12-30-G) of treating his published articles as ordinary trade-press output
+  rather than invoking the whitelist floor. CLAUDE.md's whitelist-floor language ("a signals.json person...
+  floors an on-topic factual claim at 4 as an observer") does not explicitly limit itself to social-post
+  finds versus his own bylined site articles, so this is worth Florian's explicit confirmation one way or
+  the other rather than inferring it indefinitely from practice.
+- 2026-12-31-L: An ISRO Chairman V Narayanan press appearance in Bhubaneswar (capacity of 5-7
+  satellites/year vs. a stated 1,000-satellite decade demand, no privatization, 75% of rocket-build budget
+  already going to private vendors) drafted cleanly as `kind: commentary`, `category: procurement`
+  (no category in CLAUDE.md's list fits a government-agency-head's industry-capacity position cleanly;
+  procurement was the closest available). PTI-wire syndication meant the same quotes appeared verbatim
+  across ~10 Indian outlets; used OrissaPost (directly fetched) as lead plus BusinessWorld as corroboration
+  rather than trying to disentangle which outlets were truly independent of the PTI wire.
+- 2026-12-31-M: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the BRNOsat/Vandenberg
+  dedup collision above); merged cleanly on the second attempt ("merged 2 new, 1 updated, 1 held"), 1659
+  items up from 1657. Confirmed via a direct `jq` read of both new items' `snr`/`snr_trace`/`category`/
+  `impact`/`kind` fields (BRNOsat: SNR 2, trade base minus `corroboration_none`; ISRO/Narayanan: SNR 4,
+  mainstream base plus `corroboration_2plus`) and the Starbase Louisiana permit-timeline item's grown
+  `sources` (6, up from 5) and `updates` (3, up from 2) with `snr` unchanged at 4, plus a `jq empty` parse
+  check on all seven touched data files (items, held, state, source_ledger, sources, candidates,
+  registry-candidates); held grew to 21 entries (the new DoD/SpaceX scope-question entry) and
+  registry-candidates were unchanged (BRNOsat's crossfeed facts list was empty with a note; the commentary
+  item carries no crossfeed block). Signals pass covered 7 of 17 fetchable channels (rotated away from
+  the five channels the prior two sweeps today already checked); discovery pass ran a 7-query matrix
+  covering launch, financial, incident/debris, China, EO contracts, FCC regulatory, and M&A, surfacing
+  nothing not already published. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
+  update.
