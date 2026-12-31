@@ -3635,3 +3635,48 @@ a newer entry if a lesson changes.
   uncontested items (ISRO URSC AIT-30 spacecraft EOI: SNR 1 to 2; MDA Chorus India radar contract: SNR 3 to
   4), confirmed via their grown `snr_trace.history` arrays, the only non-sweep-log changes to items.json.
   `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Deep sweep (harvester-escalated, 7-day window), ~5.3h gap (2026-12-31, second)
+
+- 2026-12-31-D: Second consecutive all-zero sweep triggered another harvester deep-sweep escalation; an
+  806-entry queue was almost entirely the same SpaceX/Anthropic AI-training-dispute stock-chatter cycle
+  (now a full week of Motley Fool/Benzinga/24-7 Wall St./Seeking Alpha headlines plus a wall of Bluesky
+  bots) layered over previously_presented reruns of every story already published this run-week (Lunarlink,
+  IRIDE, the China 99-launch record, Starliner-1, ISS Loop B, the White House strategy, Gaganyaan G1 tests,
+  ISRO's 14-launches figure). Reading all ~724 deduplicated titles in one batch before opening any URL
+  (2026-12-28-F's approach) again separated the handful of worth-checking leads from the junk far faster
+  than opening entries one at a time.
+- 2026-12-31-E: Anatoly Zak's russianspaceweb.com front page (not his bluesky leg, which was pure personal
+  banter this run) surfaced a genuine new story the queue never carried: a Roscosmos commission allocating
+  Vostochny Cosmodrome land to the privately developed Voronezh light launcher. Zak's own page is paywalled
+  ("INSIDER CONTENT"), but WebSearch on the Cyrillic rocket/cosmodrome name chain found the actual Dec. 23
+  Vedomosti original (also paywalled, but WebFetch still returned real extracted facts, not a blank/error
+  page, so it was usable as the lead per the 2026-07-05-E curl-workaround precedent extended to WebFetch) plus
+  an independent New Space Economy writeup citing TASS and Skolkovo separately; several other outlets
+  (computerra.ru, abireg.ru, vesti.ru, rambler.ru) all explicitly credited Vedomosti and were correctly left
+  out as rewrites. Worth the general reminder that a whitelisted signal's own front-page headline list is
+  worth checking even when the full article is paywalled on both the signal's site and the original outlet.
+- 2026-12-31-F: The new Voronezh item tripped the same-company-category dedup heuristic against
+  `2026-12-26-roscosmos-soyuz-eks-launch` purely on shared company "Roscosmos" + category "launch" within 7
+  days, despite being a completely unrelated vehicle, cosmodrome, and event class (site allocation vs. an
+  actual launch); one `dedup_distinct` entry cleared it on the first attempt. A reminder that the heuristic
+  fires on `Roscosmos`-as-company alone, not just narrow actor names like "SpaceX."
+- 2026-12-31-G: A Japan Aerospace Vivienne Machi piece ("Japan Leans Into Counterspace Investments In
+  Defense Plan," paywalled) and a CGTN "Eight missions on China's space agenda for 2027" government
+  year-end briefing (Shenzhou-25/26, Mengzhou-1 test flight, Long March-10 verification flight, Lanyue-1
+  lunar-lander test, Chang'e-7) were both left undrafted on the standing tests: pure military counterspace
+  procurement with no named commercial contractor, and a fourth China-specific (now also non-China, with
+  Machi's Japan piece) instance of a government human-spaceflight/defense-space program plan with no
+  commercial prime, contract value, or market-access fact stated, extending 2026-12-26-A/2026-12-28-B/
+  2026-12-29-J. Four data points across three countries now; still worth escalating to Florian directly.
+- 2026-12-31-H: `bun scripts/finalize-sweep.ts` rejected the first two draft attempts (a missing
+  `dedup_distinct` on the Voronezh item per 2026-12-31-F; then a tagline at 147 chars, trimmed twice before
+  clearing at 140); merged cleanly on the third attempt ("merged 1 new, 0 updated, 0 held"), 1657 items up
+  from 1656. Confirmed via a direct `jq` read of the new item's `snr`/`snr_trace` (4: mainstream base 3 off
+  Vedomosti plus `corroboration_2plus` from New Space Economy) and a `jq empty` parse check on all six
+  touched data files (items, state, held, source_ledger, sources, candidates); held (20 entries) and
+  registry-candidates (3 entries) were both unchanged (the new item's crossfeed facts list was empty with a
+  note, since neither Roscosmos's own org-vitals fields nor 3D Research and Development, which has no
+  registry profile, had a stated funding/status/HQ fact this run). Signals pass covered all 17 fetchable
+  channels (deep-mode requirement); discovery pass ran an 11-query matrix covering the full required
+  coverage. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
