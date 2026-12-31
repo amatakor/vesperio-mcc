@@ -21065,3 +21065,105 @@ Append-only; the standing rules and the live window stay in SWEEP_MEMORY.md.
   X-handle searches; discovery pass ran the 8-query matrix plus 2 free-slot queries. `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
 
+## Narrow re-check, ~7.5h gap, unfiltered full source list (2026-11-30)
+
+- 2026-11-30-A: SpaceX's on-record, on-the-X denial of a Washington Post report that Iran used Starlink
+  against US forces ("patently false," demanding a retraction) cleared the conflict-analysis/
+  battlefield-OSINT exclusion that left the SAME underlying WaPo scoop and "leaked internal SpaceX
+  reaction" out of scope just one sweep earlier (2026-11-29-A): once the operator's reaction is itself
+  on the record (quoted directly by CNBC, CBS, TechCrunch) rather than reported secondhand, and a
+  government official (Trump: "it's possible") and a House Intel Committee chair (Himes, pressing SpaceX
+  and renewing a funding-threat letter) are also on the record, the CLAUDE.md geopolitical carve-out
+  applies. Kept the item narrowly on the dispute/statements (SpaceX's denial, Trump's comment, Himes'
+  pressure) and did NOT restate the specific battlefield operational detail TechCrunch's fuller piece
+  carried (a named March 1 drone strike, a Kuwait base, a six-service-member death toll, SpaceX's alleged
+  internal reseller-policy tightening): that detail is still an unattributed-to-the-operator operational-
+  use claim and stays out even when the surrounding dispute is in scope. Worth the general principle: an
+  operator's on-record denial of an operational-use claim can itself be the in-scope event without the
+  underlying claim's operational specifics coming along for the ride.
+- 2026-11-30-B: A Chinese Long March 6C launch's second payload pair (Tianjicloud Technology
+  Verification-01/02, already published two sweeps earlier as "not described further in any source" per
+  2026-11-29-E) had its purpose resolved by two follow-up outlets neither in the original draft's search:
+  a Futunn mirror of a Chinese financial-news wire (科创板日报, empty on direct WebFetch, readable via the
+  `r.jina.ai` proxy) named China Academy of Space Technology as the developer and tied the satellites to
+  a "space-based cloud" / "Tianshu Tiansuan" space-computing-power verification program; a second,
+  independently-bylined Indian tech-news outlet (The420, citing Xinhua/CCTV) corroborated the same
+  framing with different wording. Worth re-running a dedicated search for a story's own previously-flagged
+  open question ("what is X for") a sweep or two later rather than assuming the gap is permanent.
+- 2026-11-30-C: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 3 new, 2
+  updated, 0 held"), 1389 items up from 1386. Confirmed via a direct `jq` read of all three new items'
+  `snr`/`category`/`impact` fields (SpaceX/Iran denial: SNR 4, mainstream base plus
+  `corroboration_4plus`, geopolitical/notable; Astrobase $75M Series A: SNR 2, trade base minus
+  `corroboration_none`, financial/notable; Air New Zealand/Starlink: SNR 4, `wire_pr` base plus
+  mainstream corroboration, partnership/noise) and both updated items' grown `sources`/`updates` arrays
+  (Tesla/SpaceX merger: 15 sources up from 14, 8 updates up from 7; GalaxySpace/Tianjicloud: 6 sources up
+  from 4, 1 update), the sweep log's two unrelated persistence-bump `snr_movements` entries, and a direct
+  parse check on all six touched data files (items, state, source_ledger, sources, candidates, held, the
+  last unchanged). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h gap, unfiltered full source list (2026-11-30, second)
+
+- 2026-11-30-D: The entire 64-entry harvested queue (dominated by SpaceX/Tesla merger wire rewrites,
+  SpaceX/Iran Starlink dispute follow-ups, and Starmind FCC-approval reaction posts) was already fully
+  captured by existing items; nothing in it needed a new item or even an update attach, since the
+  merger and Iran items already carried every fact the new wire pickups repeated. The only genuinely new
+  candidate came from a discovery-pass search on the queue's own top story (SpaceX's USSF-380 launch
+  mentioned only in passing by Bluesky launch-watchers): Falcon 9 booster B1082 flew its 27th mission,
+  extending its own fleet-leading reuse record (set at 26 flights on 2026-10-27) for a classified Space
+  Force Space Data Network payload from Vandenberg. Two independent trade/mainstream sources
+  (Spaceflight Now, KEYT) both stated the exact flight count independently, a clean corroboration.
+- 2026-11-30-E: A discovery-pass hit, "EOS-X Space raises $120M" (Nov. 6, Madrid, $1.2B valuation), is a
+  scope trap worth remembering: EOS-X is a stratospheric-balloon near-space tourism company (a
+  Space-Perspective-style capsule, not an orbital vehicle), so its funding round is a suborbital-tourism
+  routine event, explicitly out of scope per CLAUDE.md (suborbital tourism qualifies only for first
+  flights and incidents). A big dollar figure and a space-sounding name are not enough; check what the
+  company actually flies before drafting a funding item.
+- 2026-11-30-F: The gate's coarse same-company+category+7-day dedup heuristic flagged the USSF-380 item
+  against TWO unrelated existing SpaceX/launch items in one pass (the Nov. 29 Cygnus NG-25/CRS-25 cargo
+  launch, and the Nov. 24 Amazon/Falcon-9-after-Vulcan-failure item): both needed `dedup_distinct`
+  attestations before the gate accepted it, the same pattern now seen on 2026-11-29-B/G/L. Worth no
+  longer being surprised by this: any SpaceX launch item drafted within 7 days of another SpaceX
+  launch-category item should carry `dedup_distinct` preemptively rather than iterating on rejections.
+- 2026-11-30-G: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (missing the Amazon/
+  Vulcan-failure dedup collision above); merged cleanly on the second attempt ("merged 1 new, 0 updated,
+  0 held"), 1390 items up from 1389. Confirmed via a direct `jq` read of the new item's `snr`/
+  `snr_trace`/`category`/`impact`/`tags` fields (SNR 4, trade base off Spaceflight Now,
+  `corroboration_2plus` from KEYT) and a `jq empty` parse check on all six touched data files (items,
+  state, source_ledger, sources, candidates, held); held and registry-candidates were untouched (no held
+  entries; the item's crossfeed facts list was empty with a note, since a per-booster reuse count isn't a
+  tracked registry field). Signals pass covered 14 of 17 fetchable channels (one substack 403'd,
+  substituted with the same person's main site) and 4 X-handle searches; discovery pass ran a 10-query
+  matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~10h gap, unfiltered full source list (2026-11-30, third)
+
+- 2026-11-30-H: A still-open science-category gap: NASA's own mission blog (science.nasa.gov) disclosed
+  Nov. 18 that Voyager 1 stopped sending science/engineering data after Nov. 14 (onboard-computer issue,
+  carrier signal only, diagnosis possibly weeks out), overshadowing the probe's Nov. 18 one-light-day
+  milestone; no prior sweep had drafted it despite it recirculating in Jeff Foust's bluesky feed on Nov.
+  30. Dated it on the actual Nov. 14 onset per the predates-window chase convention, led on NASA's own
+  blog (first_party), and used a `r.jina.ai`-proxied Quartz piece (which itself cites CNN/Reuters, not
+  just NASA) for genuine mainstream corroboration with a quote NASA's post didn't carry. Tripped the
+  standing same-company+category+7-day dedup heuristic against the unrelated Nov. 9 ESCAPADE Earth-flyby
+  item purely on shared company NASA + category science; one `dedup_distinct` entry cleared it.
+- 2026-11-30-I: Payload's "Exclusive: ORBITInsure and Sector88..." space-insurance black-box story had
+  several apparent mirrors (Matrix News, orbital-wire.com) in a corroboration search, but orbital-wire.com's
+  own page explicitly credits Payload by name and date in a "Sources" footer; treated as one source
+  (`crawl: "found_none"`), the same outlet-explicitly-credits-another-outlet non-independence check as
+  2026-11-03-G, now seen on an exclusive product scoop rather than a wire/analysis piece.
+- 2026-11-30-J: Three bluesky signals channels (chenryspace, tmfassociates, sciguyspace) again served
+  months-stale cached feeds via the `public.api.bsky.app` endpoint, continuing the exact pattern flagged on
+  2026-11-26-J/2026-11-28-B/2026-11-29-H; it is reliably the same three accounts every run now, worth a
+  standing note rather than re-discovering it each sweep.
+- 2026-11-30-K: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the ESCAPADE dedup
+  collision above); merged cleanly on the second attempt ("merged 5 new, 0 updated, 0 held"), 1395 items
+  up from 1390. Confirmed via a direct `jq` read of all five new items' `snr`/`category`/`impact` fields
+  (Isar Spectrum Super Heavy: SNR 5, first_party ceiling off isaraerospace.com; Kepler $430M Series D: SNR
+  4, trade base plus mainstream pickup, financial/major off the largest-round-to-date stated-value test;
+  ORBITInsure/Sector88: SNR 2, trade base minus `corroboration_none`; OSC SCC application form: SNR 5,
+  official_record ceiling; Voyager 1 data outage: SNR 5, first_party ceiling off nasa.gov) and a `jq empty`
+  parse check on all seven touched data files (items, state, held, source_ledger, sources, candidates,
+  registry-candidates); held and registry-candidates were untouched (no held entries; none of the five
+  items' companies had a registry profile with a like-for-like crossfeed metric). `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
