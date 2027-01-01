@@ -3732,3 +3732,35 @@ a newer entry if a lesson changes.
   profile). Signals pass covered 11 of 17 fetchable channels, all legs stale relative to `lastSweep`; discovery
   pass ran an 8-query matrix covering the full required coverage, every other hit already published or
   year-stale. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~1h46m gap, unfiltered full source list (2027-01-01, third)
+
+- 2027-01-01-H: A near-total-junk 21-candidate New Year's Day queue (Trump-Account/SpaceX-stock-gift
+  chatter, Jim Cramer trust buys, terrestrial Grok-5-pricing news, bot Bluesky "spacex launch" reposts)
+  and a 10-query discovery matrix both came up empty. Two genuine-looking leads both traced to
+  already-covered ground: a Google News "ESA and ISRO agree on future cooperation" hit (fresh Dec. 31
+  byline) was the same Sept. 10, 2026 five-year extension already published as
+  `2026-09-10-esa-isro-cooperation-extension`, continuing the standing current-dated-recirculation
+  pattern (2026-12-07-B and many peers) specifically for ESA's own cooperation-agreement news; an ABC
+  News "SpaceX completes historic 'double catch'" piece was a year-end recap of the already-published
+  Dec. 22 Flight 16 double catch, not a new event.
+- 2027-01-01-I: Andrew Parsonson's own Jan. 1, 06:45 UTC bluesky post on CONSOB resuming its ICEYE/Avio
+  review exactly restated the fact already merged into the standing item by the prior same-day (15:33
+  UTC) sweep per 2027-01-01-G; worth the general reminder to check an item's own `updates[]` timestamp
+  against a signals post's timestamp before treating a same-day repost as new, not just the headline.
+- 2027-01-01-J: A WebSearch hit ("SpaceX and xAI signed an all-stock deal on January 31...") from
+  betwizzard.com, a betting-odds/prediction-market site, described a FUTURE speculative merger framed
+  as if already closed; traced on a follow-up search to the real, already-long-published Feb. 2, 2026
+  SpaceX/xAI merger (the deal underlying the whole Starmind/orbital-data-center saga). Worth flagging
+  prediction-market and odds-tracking sites as a new stale/speculative-content trap shape, distinct from
+  the standing year-stale-recirculation pattern: here the site was describing a hypothetical future date
+  for an event that, under a different frame, had already actually happened a year earlier.
+- 2027-01-01-K: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 0 new, 0
+  updated, 0 held"), confirmed via a `jq empty` parse check on all six touched data files (items, held,
+  state, source_ledger, sources, candidates; items and held byte-identical, as expected for a true
+  zero-item run) and the new sweep log entry's `added`/`updated`/`held` fields all reading 0. Signals
+  pass covered 10 of 17 fetchable channels via the public `getAuthorFeed` API (rotated out Caleb Henry/
+  Tim Farrar/Eric Berger's chronically-stale bluesky legs and Parsonson's substack/site duplicates); no X
+  handles searched given the narrow gap. Discovery pass ran a 10-query matrix covering the full required
+  coverage plus six rotating slots. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
+  procedure update.
