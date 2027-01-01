@@ -3669,6 +3669,31 @@ a newer entry if a lesson changes.
   duplicates); discovery pass ran an 8-query matrix covering the full required coverage. `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
 
+## Narrow re-check, ~10h gap, unfiltered full source list (2027-01-01, second)
+
+- 2027-01-01-E: The FCC's Dec. 28 "reissued" authorization for SpaceX's Starmind/orbital-data-center
+  constellation (surfaced via Jeff Foust's SpaceNews bluesky leg search corroboration) merely replaces the
+  already-published Nov. 25 million-satellite authorization with the same deployment deadlines unchanged;
+  left undrafted as a non-event rather than an update, since nothing about the grant's substance moved.
+  Worth the reminder for future sweeps not to redraft an FCC "reissuance" as news without checking whether
+  the terms actually changed.
+- 2027-01-01-F: A NASA-led presidential commission's completed report on a proposed U.S. "Space Academy"
+  (sent to Trump Dec. 26, ~25 states bidding to host, Isaacman not disclosing the recommendations or a site)
+  was left undrafted on the same standing test as 2026-12-26-A/2026-12-28-B/2026-12-29-J/2026-12-31-G: a
+  government workforce-training program with no named commercial prime, contract value, or market-access
+  fact stated. Fifth data point across this pattern; still worth Florian's explicit ruling on whether
+  education/workforce programs belong in scope at all.
+- 2027-01-01-G: The standing ICEYE/Avio takeover item's CONSOB suspension (logged 2026-12-17) resolved
+  cleanly: CONSOB ordered the review resumed effective Dec. 31 with a new Jan. 7, 2027 deadline, per
+  European Spaceflight and an independently corroborating LaPresse wire piece (distinct from the ESF-title
+  mirrors at spacelaunchschedule.com/orbital-wire.com/matrixnews.in/byteseu.com, all collapsed as rewrites).
+  The item was already first-party-capped at SNR 5, so the update added sources (8 to 10) with no score
+  change; `bun scripts/finalize-sweep.ts` merged on the first attempt ("merged 0 new, 1 updated, 0 held").
+  Signals pass covered 13 of 17 fetchable legs (the `public.api.bsky.app` getAuthorFeed endpoint, per
+  standing precedent, since bare WebFetch on `bsky.app/profile/*` still renders no posts); discovery pass
+  ran an 8-query matrix, every hit a stale resurfacing or already-published story. `bun run build` was not
+  attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
 ## Narrow re-check, ~5.2h gap, unfiltered full source list (2027-01-01, New Year's Day)
 
 - 2027-01-01-A: A near-total-junk 33-candidate queue (SpaceX/Tesla stock-chatter clickbait, Trump-Account
