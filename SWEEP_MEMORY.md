@@ -93,102 +93,6 @@ a newer entry if a lesson changes.
     of slip isn't mechanically caught -- double-count newItems against
     the summary's claimed count before running finalize-sweep next time.
 
-## Narrow re-check, ~11.8h gap, unfiltered full source list (2026-12-01)
-
-- 2026-12-01-A: A mostly-junk ~60-candidate queue (Starship/Vulcan rehash, SpaceX/Iran-Starlink and
-  SpaceX/Tesla-merger stock chatter, Cyber Monday telescope-deal filler, several dead-end bluesky bot
-  posts) still yielded two genuine finds chased past their headline: a bluesky "US Space Force MEO
-  Satellite Launch Delayed to 2027" repost led to a Nov. 17 GAO report (via DefenseScoop, the actual
-  original) on parts shortages pushing Boeing/Millennium Space Systems' first Epoch 1 missile-warning
-  satellites from FY2026 to FY2027/May 2027, a genuine predates-window gap no prior sweep had drafted;
-  and a bluesky "Airborne, ICEYE Netherlands Sign MOU" repost led to Airborne's own Nov. 19 release on
-  scaling Dutch composite satellite-structure production for ICEYE's constellation. Both companies
-  (Boeing, Airborne) had zero other same-week items, so neither needed a `dedup_distinct` entry despite
-  the standing company+category heuristic.
-- 2026-12-01-B: The 8-query discovery matrix's financial-round query directly surfaced a genuinely new,
-  same-day funding announcement (Satelyx, UK in-orbit-demonstration-as-a-service, Headline Asia-led,
-  undisclosed amount): Satelyx's own `satelyx.com/news/...` press release and a SiliconANGLE write-up
-  gave clean `corroboration_2plus` at the standing no-registry-host `trade` tier (no registry entity
-  exists for Satelyx, so its own domain could not pass `first_party` regardless of how clearly it's the
-  company's own announcement). Every other matrix hit (Exploration Company's "new" $450M Series C via
-  Vestbee, an ITU-lunar-spectrum Via Satellite follow-up, Kepler's $430M round, Isar's Spectrum Super
-  Heavy) traced to stories already published in the immediately preceding same-day sweeps once checked
-  against `items.json`; the Exploration Company one was a genuine stale-recirculation trap, a Vestbee
-  repost misdating the already-published July 26 $450M Series C close to "September 9."
-  mlq.ai (an unfamiliar aggregator domain, no prior classification precedent in this file) 403'd on
-  direct WebFetch but fetched cleanly via the `r.jina.ai/<url>` proxy with detailed, internally
-  consistent facts (exact UTC time, named chief/deputy designers with attributed quotes, a 122-satellite
-  cumulative count matching Andrew Jones's china-in-space.com background piece and NASASpaceflight's
-  independently-fetched preview's "17th flight" count); treated as `trade` on the strength of that
-  cross-source consistency rather than discarded as an unknown domain.
-- 2026-12-01-C: CAS Space's Kinetica-1 flew its first-ever sea launch (Dec. 1, 01:49 UTC, Tiangang-series
-  LEO-PNT navigation-augmentation satellites for Huoyan/MinoSpace), surfaced by the queue's own Launch
-  Library entry and a directly-fetched NASASpaceflight preview naming the same "17th flight" count;
-  china-in-space.com (Andrew Jones) supplied the "first sea launch" framing and named-designator quotes
-  that neither the preview nor Launch Library carried. Sources genuinely disagreed on the launch's exact
-  location (Global Times per a secondary summary said waters off Guangdong; Launch Library's own pad
-  data pointed to the Shandong-based Dongfang Hangtiangang vessel); left the specific province out of the
-  copy entirely rather than pick a side, since no directly-fetched source resolved the conflict.
-- 2026-12-01-D: Re-confirmed the three-stale-bluesky-account pattern (chenryspace/Caleb Henry,
-  tmfassociates/Tim Farrar, sciguyspace/Eric Berger all served cached feeds many months old via
-  `getAuthorFeed`, consistent with 2026-11-26-J/2026-11-28-B/2026-11-29-H/2026-11-30-J) a fifth
-  consecutive run; the other 7 bluesky and 5 site/substack fetchable legs (minus the 2 harvester-duplicate
-  domains, spacepolicyonline.com and europeanspaceflight.com bare sites) all returned content, all already
-  published. A discovery-pass ISRO query surfaced a genuine, independently-sourced enrichment instead: an
-  IANS wire figure (Rs 860 crore) for the existing Nov. 24 HAL-L&T PSLV-N1 item's contract value, the
-  first time any outlet had stated a number for that deal (2026-11-24-O had explicitly left the same
-  figure out for lacking a direct-fetch confirmation); India New England News's own IANS credit line
-  confirmed it as a distinct wire source from the item's existing Tribune/India Strategic leads.
-- 2026-12-01-E: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 4 new, 2
-  updated, 0 held"), 1399 items up from 1395. Confirmed via a direct `jq` read of all four new items'
-  `snr`/`category`/`impact` fields (Satelyx, Airborne/ICEYE, Boeing/Epoch1, CAS Space/Kinetica-1: all SNR
-  4, trade base plus `corroboration_2plus`) and both updated items' grown `sources`/`updates` arrays
-  (ISRO/HAL-L&T: 3 sources, 1 update; FCC Starmind: 7 sources, 3 updates, SNR correctly unchanged at its
-  non-first-party ceiling of 4), plus a `jq empty` parse check on all seven touched data files (items,
-  held, state, source_ledger, sources, candidates, registry-candidates); held and registry-candidates
-  were untouched (no held entries; none of the four new items' companies had a registry profile with a
-  like-for-like crossfeed metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md
-  procedure update.
-
-## Narrow re-check, ~11.8h gap, unfiltered full source list (2026-12-01, second)
-
-- 2026-12-01-F: A GTC Washington DC news day produced NVIDIA's own first-party-shaped "Kyber Galaxy"
-  space-computing launch (in partnership with SpaceX): the same no-registry-entity-means-no-first_party
-  rule from the 2026-11-29-K Ford case applies to NVIDIA too (no `organizations/nvidia.json`), so the
-  item led on the GlobeNewswire wire copy (via a Manila Times mirror, `wire_pr` tier 4) with
-  `nvidianews.nvidia.com` itself reclassified `trade` for corroboration; finalize correctly wire-rewrite
-  collapsed the NVIDIA Newsroom URL against the GlobeNewswire lead since both carry the identical
-  headline. Separately, two Bloomberg-sourced Nov. 30 scoops picked up by this run's queue (SpaceX/Bloom
-  Energy's 4.3GW/$24B Starbase data-center permit, and SpaceX+Firefly's elimination from Golden Dome's
-  first interceptor-prototype milestone) both had a dozen+ mirrors that EVERY ONE explicitly credited
-  Bloomberg as the original reporter, the same non-independence pattern as 2026-11-28-E/2026-11-30-I;
-  both correctly scored `crawl: "found_none"` despite the mirror count.
-- 2026-12-01-G: Three Payload exclusives (K2 Space's Vanguard Mars 2028 reveal, General Galactic's Ark
-  first-flight test, Lockheed Martin Ventures/In-Q-Tel's Proteus Space investment) each had a dozen
-  "pickups" that were all syndication mirrors or wire re-reports explicitly crediting Payload/SpaceNews;
-  none added independent confirmation, so all three correctly scored `crawl: "found_none"` at their
-  trade-tier base despite the apparent mirror count. The exception: Verra Space's $3M pre-seed (also a
-  Payload exclusive) got genuine independent corroboration from UCL Ventures' own portfolio-news page,
-  one of the round's participating investors, which named additional co-investors (Tiny VC, La Ventura,
-  OPRTRS Club) the Payload piece didn't list; worth remembering a participating investor's own site is a
-  legitimate, independent corroboration leg for small funding rounds that otherwise look single-sourced.
-- 2026-12-01-H: Rotated the signals-pass fetchable-channel budget down to 10 of 17 by skipping the three
-  Bluesky accounts (Caleb Henry, Tim Farrar, Eric Berger) that have now served months-stale cached feeds
-  via `getAuthorFeed` for 6 consecutive sweeps (2026-11-26-J through 2026-11-30-J); treating that as an
-  established dead-weight pattern rather than re-fetching them every run freed budget for a genuine find
-  (Marco Langbroek's real-time Bluesky tracking of a Zhuque-2E rocket-stage uncontrolled reentry, which
-  Belgium's Belspo had warned could hit its territory; it actually came down near the Russia-China
-  border, floored `whitelist`/`observer` and drafted as a `noise`-impact incident since no harm resulted).
-- 2026-12-01-I: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (one tagline at 146
-  chars over the 140 limit); merged cleanly on the second attempt ("merged 10 new, 3 updated, 0 held"),
-  1409 items up from 1399. Confirmed via a direct `jq` read of all ten new items' `snr`/`category`/
-  `impact` fields and the three updated items' appended `updates` entries (Poland Starlink-arson
-  extradition, Stoke Space's SEC-grown round size, Iran's on-record "lawful spoils" statement), the sweep
-  log's wire-rewrite collapse entry, and a `jq empty`-equivalent parse check on all five touched data
-  files (items, state, source_ledger, sources, candidates); held and registry-candidates were untouched
-  (no held entries; none of the ten new items' companies had a registry profile with a like-for-like
-  crossfeed metric). `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
-
 ## Narrow re-check, ~10h gap, unfiltered full source list (2026-12-02)
 
 - 2026-12-02-A: A near-total-junk ~114-candidate queue (SpaceX/Tesla-merger stock chatter, dozens of
@@ -3764,3 +3668,42 @@ a newer entry if a lesson changes.
   fetchable channels (rotated out Marcia Smith's and Andrew Parsonson's site/substack legs as harvester RSS
   duplicates); discovery pass ran an 8-query matrix covering the full required coverage. `bun run build` was
   not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~5.2h gap, unfiltered full source list (2027-01-01, New Year's Day)
+
+- 2027-01-01-A: A near-total-junk 33-candidate queue (SpaceX/Tesla stock-chatter clickbait, Trump-Account
+  kids'-shares coverage, joke/bot Bluesky "spacex launch" reposts, already-published ISRO Narayanan/Ericsson/
+  Nvidia-biggest-customer/Gaganyaan-2028 recirculation, a year-stale GSLV-F18/NVS-03 Google News resurfacing)
+  yielded its one genuine find via a queue-adjacent Fox 35 Orlando local-news piece (a Texas homeowner warning
+  Florida residents ahead of Starship's move there) that itself never mentioned the underlying lawsuit: chasing
+  the homeowner's complaint by name surfaced an 80-plaintiff federal suit against SpaceX over Starbase launch
+  damage (Aguilar v. Space Exploration Technologies Corp., No. 1:26-cv-00485, filed April 30, 2026) that no
+  prior sweep had ever drafted, 8 months stale. Published dated on the actual filing date per the standing
+  predates-window convention, led on WISN/WESH (mainstream) with The Next Web, the plaintiffs' own Moore Law
+  Firm page (informal, not first-party since it isn't SpaceX's domain), and today's Fox 35 Orlando piece as
+  corroboration. Worth the general reminder that a forward-looking "here's what Florida should expect" local
+  piece can be the thread that unravels an entirely uncovered lawsuit; chase the complaint by the named
+  plaintiff/case style once a homeowner interview mentions unspecified "repeated damage," not just the
+  article's own framing.
+- 2027-01-01-B: `lawfold.com` is a content-mill generating templated, fake-sounding litigation-tracker pages
+  (titles like "Space Lawsuit West Gloria," "Space Lawsuit East Bruce," one new fabricated page per query
+  variant) that dominate WebSearch results for this exact case; none were used as sources, and a claimed
+  "SpaceX moved to trim claims in July 2026" detail that appeared only on lawfold.com was left out of the
+  draft entirely since no other source corroborated it. Treat lawfold.com as unusable on sight going forward,
+  the same tier as a pure AI-generated content farm.
+- 2027-01-01-C: Three funding-round leads (Northwood Space "$100M Series B," SkyFi "$12.7M Series A," Aule
+  Space "$2M pre-seed") all read as January-2027-fresh on a WebSearch discovery query but each traced directly
+  to a January **2026** announcement, a full year stale; Northwood's Series B in particular predates its own
+  already-published November 2026 Series C, a useful tell (a startup's "Series B" surfacing after its "Series
+  C" is already on the site is itself a sign of a stale resurfacing, not a new round). Extends the standing
+  current-dated-search-recaps-old-content pattern to three funding rounds in one sweep.
+- 2027-01-01-D: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 0 updated,
+  0 held"), 1664 items up from 1663. Confirmed via a direct `jq` read of the new item's `snr`/`snr_trace`/
+  `category`/`impact` fields (SNR 4: mainstream base 3 plus `corroboration_2plus` from 4 distinct sources,
+  regulatory/notable) and a `jq empty` parse check on all seven touched data files (items, held, state,
+  source_ledger, sources, candidates, registry-candidates); held (21 entries, unchanged) and
+  registry-candidates were both untouched (no held entries; the new item's crossfeed facts list was empty
+  with a note, since litigation carries no funding/M&A/status/headcount/HQ fact for SpaceX's registry
+  profile). Signals pass covered 11 of 17 fetchable channels, all legs stale relative to `lastSweep`; discovery
+  pass ran an 8-query matrix covering the full required coverage, every other hit already published or
+  year-stale. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
