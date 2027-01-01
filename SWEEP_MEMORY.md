@@ -3728,3 +3728,39 @@ a newer entry if a lesson changes.
   covering launch, financial, incident/debris, China, EO contracts, FCC regulatory, and M&A, surfacing
   nothing not already published. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure
   update.
+
+## Narrow re-check, ~6.4h gap, unfiltered full source list (2026-12-31, fourth)
+
+- 2026-12-31-N: A 74-candidate queue was almost entirely SpaceX's own Grok 5 AI-model beta launch (out of
+  scope, terrestrial AI) plus Trump-Account SpaceX-share chatter and year-end recap pieces restating
+  already-published facts (SpaceX's 136-Falcon-mission/full-Starship-catch 2026 wrap-up, the Starcloud FCC
+  approval, the Lunarlink FCC filing, the IRIDE/Leonardo NIMBUS launch); none of it yielded a genuinely new
+  item. A Yahoo Finance/24-7-Wall-St "Google can walk away from its $920M-a-month SpaceX deal" piece read as
+  fresh but turned out to analyze a June 5, 2026 regulatory filing's termination clause, seven months stale
+  despite the Dec. 31 byline; left undrafted per the standing current-dated-analysis-of-an-old-filing
+  caution. A SpacePolicyOnline queue entry on Trump signing the NASA Authorization Act into law, and Jeff
+  Foust's bluesky confirming it with a whitehouse.gov link, both turned out to already be folded into the
+  standing Dec. 8 item via an earlier same-day sweep (state.lastSweep was 17:33 UTC, and the item's own
+  Dec. 31 update already cited the White House's release); checking an item's own `updates[]` array by date
+  before treating a same-day queue hit as new, not just by headline, caught the duplicate cleanly.
+- 2026-12-31-O: Anatoly Zak's own Bluesky post ("Meteor M2-2 seemingly joins ranks of 'zombie' satellites")
+  was the sweep's one genuine find: a Russian weather satellite, officially decommissioned by Jan. 2025
+  after a 2019 meteoroid-strike depressurization, was detected transmitting again Dec. 30 by radio observer
+  Scott Tilley. Classed the bluesky post itself `whitelist`/`observer` (he is reporting on a third party,
+  Roscosmos, not himself) per the standing 2026-12-26-E practice for his own direct claim-posts, while his
+  linked russianspaceweb.com page (more background, no independent confirmation) classed `trade` per the
+  2026-12-31-K precedent for his own bylined site content; the found_none corroboration penalty applied but
+  the whitelist floor absorbed it, landing SNR 4. CLAUDE.md's orbital-safety-incident carve-out (publishes
+  regardless of commercial angle or operator) applied cleanly to a satellite-status anomaly, not just
+  debris/reentry/collision events; drafted `category: incident`, `impact: noise`, companies `["Roscosmos"]`,
+  with an empty crossfeed facts list and a note since no org-vitals metric was touched.
+- 2026-12-31-P: `bun scripts/finalize-sweep.ts` merged cleanly on the FIRST attempt ("merged 1 new, 0
+  updated, 0 held"), 1663 items up from 1662. Confirmed via a direct `jq` read of the new item's
+  `snr`/`snr_trace`/`category`/`impact`/`tags`/`companies` fields (SNR 4: whitelist-observer base 3, plus
+  `corroboration_2plus` and the whitelist floor, minus `corroboration_none`) and a parse check on all seven
+  touched data files (items, held, state, source_ledger, sources, candidates, registry-candidates); held (21
+  entries) and registry-candidates were both unchanged (no held entries; the new item's crossfeed facts list
+  was empty with a note despite Roscosmos having a registry profile). Signals pass covered 14 of 17
+  fetchable channels (rotated out Marcia Smith's and Andrew Parsonson's site/substack legs as harvester RSS
+  duplicates); discovery pass ran an 8-query matrix covering the full required coverage. `bun run build` was
+  not attempted, per the 2026-09-09 CLAUDE.md procedure update.
