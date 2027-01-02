@@ -3719,3 +3719,40 @@ a newer entry if a lesson changes.
   held, source_ledger, sources, candidates, registry-candidates); held (0 entries) was unchanged. Signals
   pass covered 10 of 17 fetchable channels, all stale relative to `lastSweep`; discovery pass ran the full
   8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~8.5h gap, unfiltered full source list (2027-01-02, third)
+
+- 2027-01-02-H: A Pentagon Chief Digital and AI Office no-bid deal with SpaceX worth up to $2.84 billion
+  (widely covered: ClashReport, IBTimes UK, Fortune-sourced pickups) was left undrafted even though SpaceX
+  is a tracked company: every outlet, including IBTimes UK's detailed breakdown, states the deliverables are
+  "deliberately vague" and that a WSJ report's "computing capacity for military AI systems" link is
+  explicitly unconfirmed. With no source stating the contract is for launch, satellites, or any other space
+  service, this reads as an AI/compute financial story riding on SpaceX's name rather than a commercial-space
+  procurement event; left out rather than publish a "SpaceX wins $2.84B" item implying a space-services fact
+  no source actually states. Worth Florian's explicit read if this recurs with more detail on deliverables.
+- 2027-01-02-I: A SpaceForest (Polish suborbital rocket builder, no registry profile) funding proposal for a
+  permanent Ustka launch site, found via today's europeanspaceflight.com queue entry, traced to the company's
+  own Dec. 11 parliamentary-committee statement (spaceforest.pl); per the standing no-registry-host workaround
+  (2026-12-13-B and peers), the company's own site classed `trade`, not `first_party`, since SpaceForest has
+  no registry organization profile for the anti-spoof domain check to verify against.
+- 2027-01-02-J: A genuine, never-before-drafted financial/contract find predating the sweep window by over
+  two weeks: the European Commission's Dec. 17 25 million euro IRIS2 quantum-key-distribution demonstrator
+  contract (Thales Alenia Space Espana-led consortium), surfaced only via the discovery pass's Europe query,
+  chased and published dated on the actual award date per the standing notable-gap convention. It shares the
+  Thales Alenia Space company and the Dec. 17 date with the already-published ESA Gateway refuelling-module
+  contract closure, a different contracting body and program entirely; `dedup_distinct` was required and
+  accepted on the first attempt. Four other funding-round leads that read as fresh on generic "space company
+  funding" searches (Blue Origin's $10B Series A, Stoke Space's $1.13B SEC filing, True Anomaly's $650M Series
+  D, Sierra Space's $550M Series C) were all already covered or, for the latter two, predate this site's own
+  2026-07-05 launch by months; none drafted.
+- 2027-01-02-K: `bun scripts/finalize-sweep.ts` rejected the first draft attempt twice, both times on the same
+  field: `explainer.tagline` over the 140-char cap (157 and then 162 chars on the rewrite), confirming the cap
+  is checked post-scoring on the merged item, not just the raw draft string; merged cleanly on the third
+  attempt ("merged 2 new, 1 updated, 0 held"), 1669 items up from 1667. Confirmed via a direct `jq` read of
+  both new items' `snr`/`category`/`impact` fields (SpaceForest: SNR 4, trade base plus a second distinct
+  trade source; IRIS2 quantum: SNR 4, trade base plus a second distinct trade source) and the Starlink
+  Ukraine item's grown `sources` (12, up from 10) and `updates` (7, up from 6) arrays, plus a `jq empty` parse
+  check on all seven touched data files (items, state, held, source_ledger, sources, candidates,
+  registry-candidates); held (1 entry) was unchanged. Signals pass covered 15 of 17 fetchable channels (the
+  public `getAuthorFeed` API, rotating out the two harvester-duplicate main sites); discovery pass ran the
+  full 8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
