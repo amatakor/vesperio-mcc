@@ -3669,3 +3669,53 @@ a newer entry if a lesson changes.
   fetchable channels (skipped spacepolicyonline.com, europeanspaceflight.com, and its substack as duplicates
   of this run's own harvester RSS fetches); discovery pass ran a 12-query matrix. `bun run build` was not
   attempted, per the 2026-09-09 CLAUDE.md procedure update.
+
+## Narrow re-check, ~4h49m gap, unfiltered full source list (2027-01-02, second)
+
+- 2027-01-02-E: `sansad.in` (India's Parliament of India portal, hosting a Rajya Sabha unstarred-question
+  PDF answer from the Department of Telecommunications) fails `finalize-sweep.ts`'s `official_record`
+  anti-spoof check the same way `weare.sa.gov.au` (2026-12-18-G) and `cao.go.jp` (2026-12-20-A) did: no
+  `.gov` TLD and not on `FIXED_OFFICIAL_HOSTS`. Reclassified to `trade` and attached as corroboration
+  rather than switching `source_url` to it (an upgrade to a non-official-record-tier domain is a lateral
+  move, not an upgrade, when the existing lead is already `mainstream`). The PDF itself rendered as
+  corrupted binary via WebFetch, the standing pattern; reading the tool's auto-saved local copy with the
+  Read tool worked cleanly, extending the PDF-local-copy workaround (2026-11-11-F and many peers) to a
+  sansad.in parliamentary-answer PDF.
+  A near-total-junk ~28-candidate queue (bot-shaped Bluesky "spacex launch" reposts, Google News SpaceX/
+  Tesla stock chatter and orbital-AI-data-center-cost pieces, several India PIB/ISRO items that traced to
+  either a year-2022-stale "fireball" retrospective or a vague, non-dateable opinion piece) yielded nothing
+  of its own. The SCMP "Li Shufu becomes second automotive magnate to own a satellite constellation" piece
+  read as a fresh non-US find but restated, fact-for-fact, the already-published Dec. 27 Geespace
+  72-satellite item (12 satellites launched "last month," same 72/240 figures); left undrafted as a
+  comparison feature with no new fact, not a new event.
+- 2027-01-02-F: A `thenextweb.com` "SpaceX wants $42.5B BEAD program scrapped" Bluesky find and a Nasdaq
+  "SpaceX Is Reportedly Nvidia's Biggest Customer" Google News hit both traced, on a direct `items.json`
+  check of the target items' own `updates[]`/copy, to facts already fully captured (the Dec. 18 Mat Dunn
+  "should be cancelled" quote already in the Dec. 7 NRECA/BEAD item; the exact $250B NYT chip-deal report
+  already published Dec. 23); both left unattached. A WebSearch-surfaced "Astroscale/NSIL ISSA-J1" Japan-buys-
+  a-whole-PSLV story read as fresh but its own Eddie Kato quote traced to a September 12, **2025** article,
+  over a year stale, extending the standing year-stale-recirculation pattern to an India/Japan launch-
+  contract story specifically.
+  Two genuine, never-before-drafted finds surfaced only via the discovery pass's financial and Europe
+  queries, both chased past the 7-day window per the standing notable-gap convention: UEL's (Unmanned
+  Exploration Laboratory, a South Korean startup with no registry profile) SCARAB lunar rover booking on
+  Blue Origin's Blue Moon Mark 1 lander, sourced to two independently-bylined Korean outlets (slist.kr,
+  Cheonji Ilbo, neither crediting the other) found via a Korean-language follow-up search after the
+  English-language BigGo Finance/Asia Daily/Archynewsy hits all traced back to the same Chosun Biz/Se Daily
+  originals; and India's Dec. 24 Rajya Sabha confirmation (see 2027-01-02-E) that Starlink, Jio Satellite,
+  and OneWeb have all cleared security/technical compliance, folded into the existing Dec. 4 Starlink item.
+  A Karman Space & Defense "$950M in four 2026 agreements" press release was judged too thin/mixed-scope to
+  draft: only one of the four agreements ($250M, five-year) is stated as "space and launch production" with
+  no customer named, while the other three ($218M THAAD, $300M and $180M solid rocket motor nozzles for
+  unnamed "MAC programs") are missile-defense, not space; left undrafted rather than report the full $950M
+  aggregate as a space-industry financial event.
+- 2027-01-02-G: `bun scripts/finalize-sweep.ts` rejected the first draft attempt (the sansad.in
+  official_record host-mismatch above); merged cleanly on the second attempt ("merged 2 new, 1 updated, 0
+  held"), 1667 items up from 1665. Confirmed via a direct `jq` read of both new items' `snr`/`category`/
+  `impact`/`kind` fields (UEL/Blue Origin: SNR 4, trade base plus mainstream corroboration, science/notable;
+  Hargis/Castelion commentary: SNR 2, informal base plus `corroboration_2plus`, product/notable) and the
+  Starlink India item's grown `sources` (3, up from 2) and `companies` (now including OneWeb and Jio
+  Satellite Communications), plus a `jq empty` parse check on all seven touched data files (items, state,
+  held, source_ledger, sources, candidates, registry-candidates); held (0 entries) was unchanged. Signals
+  pass covered 10 of 17 fetchable channels, all stale relative to `lastSweep`; discovery pass ran the full
+  8-query matrix. `bun run build` was not attempted, per the 2026-09-09 CLAUDE.md procedure update.
